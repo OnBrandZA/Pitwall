@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pitwall · 2026 constructors</title>
+<style>
+:root{color-scheme:dark;--bg:#0e1014;--surface:#181b21;--panel:#20242c;--line:#303640;--fg:#f4f6fa;--muted:#abb4c2;--first:#ff565e;--second:#55d5ff;--gold:#efbd58;--mono:Consolas,'Courier New',monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.45 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+button,select{font:inherit;color:inherit;border:1px solid transparent;background:transparent;border-radius:7px;cursor:pointer;padding:8px 13px;font-weight:600;white-space:nowrap}
+button:hover,select:hover{background:#2a303a;color:#fff}
+button:focus-visible,summary:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--second);outline-offset:2px}
+button:disabled{opacity:.35;cursor:default}h1,h2,h3,p{margin:0}h2{font-size:19px;letter-spacing:-.45px}h3{font-size:16px}
+small,.hint,footer,summary{color:var(--muted);font-size:13px}a{color:var(--second)}
+.wrap{width:min(1392px,94%);margin:auto}.row,nav,.seg,.brand,.keys,.key,.driver,.controls,.legend{display:flex;align-items:center;gap:10px}.row{justify-content:space-between;flex-wrap:wrap}
+header{background:#12151a;border-bottom:1px solid var(--line)}header .wrap{min-height:66px;display:flex;align-items:center;gap:5%}
+.brand{font:bold italic 23px Arial;letter-spacing:-1px}.logo{display:inline-block;transform:skew(-24deg);background:#ff565e;width:8px;height:19px;box-shadow:-11px 0 #ff565e,-22px 0 #ff565e;margin:0 2px 0 25px}
+nav{gap:16px}nav button{color:var(--muted);padding:22px 8px 19px;border:0;border-bottom:3px solid transparent;border-radius:0}
+nav button[aria-pressed=true]{border-bottom-color:var(--first);color:white}#download{margin-left:auto;border-color:#3b414c;display:flex;align-items:center;gap:9px;font-size:13px}
+.hero{display:flex;justify-content:space-between;align-items:center;padding:25px 0 24px;gap:16px}
+.eyebrow,.label,th,.tag{font-size:11px;letter-spacing:1.35px;text-transform:uppercase;font-weight:700;color:var(--muted)}
+.eyebrow{color:#d5dae2;display:flex;align-items:center;gap:10px}.round{color:var(--first)}
+h1{font:italic 800 clamp(33px,3.35vw,53px)/1.1 "Segoe UI",Arial,sans-serif;letter-spacing:-1.9px;margin:5px 0 9px}
+h1 span{color:#8993a3;font-weight:500;font-size:.66em;letter-spacing:-1px}
+.keys{gap:23px;color:var(--muted);font-size:13px}.key{gap:7px}.key b{font-style:italic;font-size:15px}
+.d1{color:var(--first)}.d2{color:var(--second)}.track{display:flex;align-items:center;gap:26px;text-align:right;padding-right:6px}
+.track strong{display:block;font-size:19px;letter-spacing:-.55px}.track p{color:var(--muted);margin:3px 0}.map{width:188px;display:block}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;min-width:0}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 365px;gap:16px}
+.pad{padding:20px 22px}.seg{background:#101217;padding:4px;border-radius:9px;gap:2px}.seg button{font-size:13px;color:#acb5c2;padding:6px 12px}
+.seg button[aria-pressed=true]{background:#343a45;color:white;box-shadow:0 1px 4px #0003}
+select{background:#20252e;border-color:#3a404a;font-size:13px;padding:7px 10px}
+.legend{gap:17px;color:var(--muted);font-size:12px;flex-wrap:wrap;margin:13px 0 2px}.legend .key{gap:6px}
+.legend i{display:inline-block;width:17px;height:3px;background:currentColor;border-radius:1px}.legend i.shade{background:#efbd5844;border:1px solid #efbd5899;width:11px;height:11px}.legend i.pit{height:11px;width:11px;background:#fff2;border:1px dashed #bcc3ce}
+#plot{position:relative;touch-action:pan-y;cursor:crosshair;margin:6px 0 0;min-height:230px;height:clamp(235px,29vh,350px)}
+#plot svg{display:block;overflow:visible}svg text{font:12px var(--mono);fill:var(--muted)}
+#tip{position:absolute;pointer-events:none;background:#0e1014f7;border:1px solid #4d5666;border-radius:8px;box-shadow:0 5px 15px #0003;padding:10px 14px;font-size:13px;top:9px;min-width:152px}
+.controls{border-top:1px solid var(--line);padding-top:12px;gap:7px;margin-top:8px}
+.icon{background:#242932;border:1px solid #383e49;width:32px;height:32px;padding:0;display:grid;place-items:center;font-size:18px}
+input{min-width:0;width:100%;accent-color:var(--first);cursor:pointer;margin:0 8px}#counter{font:600 14px var(--mono);white-space:nowrap}
+.inspect{display:flex;flex-direction:column;gap:13px}.inspect h2{font-size:21px}.inspect .tag{letter-spacing:1px;padding:4px 9px;background:#2a3039;border-radius:5px}
+.driverbox{border-radius:9px;background:#20242c;padding:14px 15px;flex:1;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.driverbox .row{gap:4px}.driver{font-weight:700;font-size:16px;gap:9px}
+.pos{background:color-mix(in srgb,var(--first) 12%,transparent);color:var(--first);padding:4px 7px;border-radius:5px;font:700 17px var(--mono)}
+.d2 .pos{color:var(--second);background:color-mix(in srgb,var(--second) 12%,transparent)}.lapTime{font:700 18px var(--mono);letter-spacing:-.5px}
+.near{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;border-top:1px solid #373d46;padding-top:9px}
+.near div+div{border-left:1px solid #373d46;padding-left:12px}
+.near span,.near strong{display:block}.near b{font-size:12px;color:#cfd4dc}.near span{font:14px var(--mono);margin-top:3px}.near .label{font:600 11px "Segoe UI",sans-serif;letter-spacing:.6px;margin-bottom:2px}
+.tyre{font-size:12px;color:#c2cad6}.faster{font-weight:600;font-size:12px}
+#stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:16px;padding:19px 0}
+.stat{padding:0 24px}.stat+.stat{border-left:1px solid var(--line)}
+.stat strong{font-size:25px;letter-spacing:-.8px;display:block;margin:2px 0}.stat strong span{font-size:17px;margin-right:6px}.stat .label{letter-spacing:1px}
+.note{margin-top:16px;font-size:15px;color:#cdd3dc;display:flex;align-items:center;gap:17px;padding:16px 22px;background:linear-gradient(100deg,#1e2933,#171c23);border:1px solid #303f4d;border-radius:12px}.note b{color:white}.note button{margin-left:auto;background:#2b3844;color:#c4edff;font-size:13px}
+#qualLayout{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.qmap{width:45%;max-height:166px}.sector{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.sector:last-child{border:0}
+#qSummary{display:flex;flex-direction:column;justify-content:space-evenly;gap:12px}#qSummary .lapTime{font-size:23px}
+#qSummary p{color:#cbd0d9}
+.scroll{overflow:auto;max-height:65vh;margin-top:14px}
+table{border-collapse:separate;border-spacing:0;width:100%;text-align:right;white-space:nowrap;font:14px/1.5 var(--mono)}
+th{font-family:"Segoe UI",sans-serif;background:#222730;position:sticky;top:0;z-index:1;letter-spacing:.65px}
+td,th{padding:11px 13px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}
+td .hint{font-size:12px}tr[data-lap]{cursor:pointer}tbody tr:hover,tr.active{background:#2b3039}
+tr.delta{background:#14171c;font-weight:bold}tr.delta td{border-bottom:2px solid #414754}
+#log td{padding:8px 9px;font-size:13px}#log button{padding:3px 7px;background:#303642;font:inherit}
+#log tr:nth-child(odd) td{border-bottom-color:#262b33}#log tr:nth-child(even) td{border-bottom-color:#444955}
+footer{margin:21px 0 40px}summary{cursor:pointer;font-weight:600}details p{margin:10px 0;max-width:960px}
+[hidden]{display:none!important}
+@media(max-width:1100px){.grid{grid-template-columns:minmax(0,1fr) 330px}.pad{padding:16px}.track{gap:12px}.map{width:145px}.stat{padding:0 15px}.seg button{padding:6px 9px}.driverbox{padding:12px}.legend{gap:10px}.near div+div{padding-left:7px}.note{font-size:14px}}
+@media(max-width:925px){.grid,#qualLayout{grid-template-columns:1fr}.inspect{display:grid;grid-template-columns:1fr 1fr}.inspect>.row{grid-column:1/-1}#stats{margin-top:12px}.track .map{display:none}.stat strong{font-size:21px}.hero{padding:19px 0}header .wrap{gap:3%}nav{gap:5px}.key{font-size:12px}}
+@media(max-width:680px){.wrap{width:94%}header .wrap{flex-wrap:wrap;padding-top:13px;gap:3px}.brand{font-size:20px}nav{order:3;width:100%;justify-content:space-between}nav button{padding:11px 8px}.hero{display:block}.track{display:none}.hero:after{content:"Albert Park · Melbourne · 7–8 March";display:block;color:var(--muted);font-size:12px;margin-top:5px}.eyebrow{font-size:10px}.pad{padding:13px}.keys{gap:16px}.seg{max-width:100%;overflow:auto}.seg button{padding:6px 8px;font-size:12px}#windows{width:100%;justify-content:space-between}#plot{height:242px}.legend{gap:8px}.controls{gap:3px}input{margin:0 4px}.icon{flex:none}.inspect{display:flex}#stats{grid-template-columns:1fr;padding:0 15px}.stat{padding:12px 0}.stat+.stat{border-left:0;border-top:1px solid var(--line)}.stat strong{display:block;font-size:20px}.stat small{display:block}.note{flex-wrap:wrap;gap:9px;padding:13px}.note button{margin:0}#qSummary .lapTime{font-size:20px}.qmap{width:43%}.sector{font-size:12px}.scroll{margin-top:10px}td,th{padding:8px}#log td{font-size:12px}#counter{font-size:12px}}
+__CSS__
+</style></head>
+<body><dialog id="teamWarning" aria-labelledby="warningTitle" aria-describedby="warningBody"><form method="dialog"><h2 id="warningTitle">Select a team first</h2><p id="warningBody">Choose a team from the grid, then select a race flag.</p><button autofocus>Got it</button></form></dialog><header><div class="wrap"><div class="brand"><i class="logo"></i>PITWALL</div>
+<label class="seasonPick"><span>Season</span><select id="seasonSwitch" aria-label="Season" autocomplete="off"><option selected>2026</option><option>2025</option></select></label><span id="year">FORMULA 1 &nbsp; / &nbsp; TEAM COMPARISONS</span><button id="home" hidden>‹ &nbsp; Teams</button><select id="teamSwitch" aria-label="Switch team" hidden></select><nav hidden aria-label="Dashboard views"><button aria-pressed="true">Race pace</button><button>Qualifying</button><button>Lap log</button></nav>
+<button id="download" aria-label="Export CSV" hidden><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>Export CSV</button></div></header>
+<main class="wrap"><div id="flags" role="group" aria-label="2026 Grands Prix"></div>
+<section id="landing"><div class="row intro"><div><div id="kicker" class="eyebrow round"></div><h1 id="landingTitle"></h1></div><div id="selection" aria-live="polite"></div></div>
+<div id="teamGrid" role="group" aria-label="Teams by championship position"></div><div id="teamHint"><span>23 Grands Prix &nbsp; · &nbsp; 11 teams &nbsp; · &nbsp; 23 qualifying weekends</span><a href="https://www.formula1.com/en/results/2026/team">Final constructors’ standings ↗</a></div><div id="overview" hidden class="card pad"></div></section>
+<div id="detail" hidden><div class="hero"><div><div class="eyebrow"><span class="round">2026 &nbsp; / &nbsp; ROUND 01</span> · Australian Grand Prix</div>
+<h1>Leclerc <span>vs</span> Hamilton</h1><div class="keys"><span class="key"><b class="d1">16</b> Charles Leclerc</span><span class="key"><b class="d2">44</b> Lewis Hamilton</span></div></div>
+<div class="track"><div><strong>Albert Park</strong><p>Melbourne, Australia</p><small>7–8 March 2026 &nbsp; · &nbsp; 58 laps</small></div><div id="circuit"></div></div></div>
+<div id="result"></div><section id="race"><div class="grid"><article class="card pad">
+<div class="row"><select id="metric" aria-label="Chart metric"><option>Teammate gap</option><option>Lap times</option><option>Race position</option><option>Gap to leader</option><option>Lap delta</option></select>
+<div class="seg" id="windows" aria-label="Lap window"><button aria-pressed="true">Full race</button><button>L1–24</button><button>Pit cycle</button><button>Final 20</button></div></div>
+<div id="legend" class="legend"></div><div id="plot"><svg id="chart" width="100%" height="100%" role="img" aria-label="Race timing chart"></svg><div id="tip" hidden></div></div>
+<div class="controls"><button class="icon" id="play" aria-label="Play laps">▶</button><button class="icon" id="prev" aria-label="Previous lap">‹</button><input type="range" id="scrub" aria-label="Inspect lap" min="1" max="58" value="58"><button class="icon" id="next" aria-label="Next lap">›</button><output id="counter" for="scrub"></output></div>
+</article><aside class="card pad inspect" id="inspect" aria-live="polite"></aside></div>
+<div class="card" id="stats"></div>
+<div class="note"><div id="recap"></div><button id="chase">Explore final 20 &nbsp; →</button></div>
+</section>
+<section id="quali" hidden><div id="qualLayout"><article class="card pad" id="qSummary"></article>
+<article class="card pad"><div class="row"><h2>Sector advantage</h2><div class="seg" id="sessions"><button>Q1</button><button>Q2</button><button aria-pressed="true">Q3</button></div></div><div id="qGraph" class="row" style="margin:14px 0"></div><small id="qCaption">Track colours show the faster driver in each sector.</small></article></div>
+<article class="card pad"><h2>Qualifying times by session</h2><p class="hint">Each sector comes from the driver’s classified lap. The difference rows name the faster driver and their advantage in seconds.</p>
+<div class="scroll"><table><thead><tr><th>Session</th><th>Driver</th><th>Rank</th><th>Lap no.</th><th>Sector 1</th><th>Sector 2</th><th>Sector 3</th><th>Lap time</th></tr></thead><tbody id="qTable"></tbody></table></div></article></section>
+<section id="laplog" hidden><div id="solo" class="note" hidden></div><div class="card pad"><div class="row"><h2>Lap log <small id="count"></small></h2><div class="row">
+<select id="driver" aria-label="Driver"><option value="">Both drivers</option><option>D1</option><option>D2</option></select>
+<select id="phase" aria-label="Lap range"><option>Full race</option><option>Opening · 1–24</option><option>Pit cycle · 25–29</option><option>30–38</option><option>Final 20 · 39–58</option></select>
+<select id="events" aria-label="Lap type"><option>All laps</option><option>Racing laps only</option><option>Pit in / out</option><option>SC / VSC / interruptions</option><option>D1 faster</option><option>D2 faster</option></select><button id="reset">Reset</button></div></div>
+<p id="logStats" style="margin:14px 0 5px"></p><p class="hint">Choose a lap to inspect it on the chart. All intervals are in seconds at the timing line. The last column names the teammate ahead.</p>
+<div class="scroll"><table id="log"><thead><tr><th>Lap</th><th>Car</th><th>Pos</th><th>Lap time</th><th>Tyre</th><th>Event</th><th>Ahead</th><th>Behind</th><th>To leader</th><th>Faster by</th><th>Pair gap</th></tr></thead><tbody></tbody></table></div></div></section>
+<footer><details><summary>Timing method &amp; sources</summary>
+<p>Intervals use the published order and cumulative times at the end of the same numbered lap. Ahead and behind refer to adjacent positions in the classification. These gaps do not measure physical proximity to lapped cars. A leader has no car ahead. Positive teammate gaps and lap deltas favour the first driver shown. Negative values favour the second.</p>
+<p>The comparison uses shared lap numbers. The racing-lap average removes lap 1, both cars’ pit in/out laps and flagged interruptions. During a red flag the clock may include suspension time. A missing neighbour means no adjacent car completed that lap. Tyres use the outgoing set on pit entry. Race positions are measured at the line, before post-race adjustments. Official results decide the season head-to-head.</p>
+<p>Qualifying uses classified times with sectors from the same lap. No advantage is calculated when either driver lacks a time. The outline uses a sampled Leclerc qualifying lap, with approximate sector boundaries. Both drivers must finish the Grand Prix for race comparisons. Only pairs of numeric classifications count towards the season scores. A dash means no recorded result. Sprints are excluded. CSV timing fields are in milliseconds.</p>
+<p>Data from <a id="jolpica" href="https://api.jolpi.ca/ergast/f1/2026/">Jolpica</a> and <a href="https://openf1.org/">OpenF1</a>. Official Formula 1 sources &nbsp; <span id="official"></span>.</p></details></footer></div>
+</main><script>
+const seasons=__DATA__;let season=seasons[2026];let data=null,R=[],Q=[],ranges=[];const $=id=>document.getElementById(id),tags=['D1','D2'];
+let names=[],colors=[],codes=[];
+const code=t=>codes[tags.indexOf(t)]||'TIE';
+const sec=v=>(Math.abs(v)/1000).toFixed(3),time=v=>Math.floor(v/60000)+':'+sec(v%60000).padStart(6,'0'),who=v=>v>0?'D1':v<0?'D2':'TIE';
+const mark=v=>'<b class="'+who(v).toLowerCase()+'">'+code(who(v))+' '+sec(v)+'</b>';
+const letter=(t,s)=>'<span class="'+t.toLowerCase()+'">'+s+'</span>';
+function sectorColor(q,i){
+ const delta=q?.['DeltaS'+(i+1)];
+ return q?.DeltaTime!=null && delta ? colors[delta<0?1:0] : '#a1aaba'
+}
+function map(q,style='map'){
+ return '<svg class="'+style+'" viewBox="-108 -56 216 112" role="img" aria-label="'+data.track+' circuit" >'+data.circuit.map((points,i)=>'<polyline fill="none" stroke="'+sectorColor(q,i)+'" stroke-width="3.2" stroke-linejoin="round" points="'+points.join(' ')+'"/>').join('')+'<circle cx="'+data.circuit[0][0][0]+'" cy="'+data.circuit[0][0][1]+'"  r="4" fill="#fff" stroke="#0e1014" stroke-width="2"/></svg>'
+}
+
+let view=0,mode=0,first=1,last=1,current=1,timer,scaleX;
+function buttons(container,onSelect){
+ const list=[...container.querySelectorAll('button')];
+ list.forEach((b,i)=>b.onclick=()=>{list.forEach((c,j)=>c.setAttribute('aria-pressed',i===j));onSelect(i)});
+ return list
+}
+const nav=buttons(document.querySelector('nav'),i=>{
+ stop();view=i;updateCircuit();['race','quali','laplog'].forEach((id,j)=>$(id).hidden=i!==j);
+ if(!i)draw();if(i===2)logRows()
+});
+const win=buttons($('windows'),i=>{
+ stop();[first,last]=ranges[i];$('scrub').min=first;$('scrub').max=last;selectLap(last);
+});
+$('chase').onclick=()=>{$('metric').selectedIndex=mode=0;win[3].click();$('race').scrollIntoView({block:'nearest'})};
+$('metric').onchange=e=>{mode=e.target.selectedIndex;draw()};
+function stop(){clearInterval(timer);timer=null;$('play').textContent='▶';$('play').setAttribute('aria-label','Play laps')}
+$('play').onclick=()=>{
+ if(timer)return stop();
+ if(current===last)selectLap(first);
+ $('play').textContent='Ⅱ';$('play').setAttribute('aria-label','Pause');
+ timer=setInterval(()=>{selectLap(current+1);if(current===last)stop()},850)
+};
+$('prev').onclick=()=>{stop();selectLap(current-1)};$('next').onclick=()=>{stop();selectLap(current+1)};
+$('scrub').oninput=e=>{stop();selectLap(+e.target.value)};
+function selectLap(n){
+ current=Math.max(first,Math.min(last,n));$('scrub').value=current;$('counter').textContent='L'+current+' / '+last;
+ $('prev').disabled=current===first;$('next').disabled=current===last;
+ const row=R[current-1];
+ $('inspect').innerHTML='<div class="row"><h2>Lap '+current+'</h2><span class="tag">'+(row.Event==='Racing'&&current===data.laps?'Finish':row.Event)+'</span></div><div class="row" style="grid-column:1/-1;font-size:13px;margin-top:-6px"><span class="hint">Teammate gap</span><span>'+mark(row.Gap)+'s ahead</span></div>'+tags.map((t,i)=>{
+ const near=(label,code,ms)=>'<div><strong class="label">'+label+'</strong><b>'+(code||'—')+'</b><span>'+(ms==null?(code?'+'+row[t+'RearLaps']+'L':'—'):ms===0?'Leader':sec(ms)+'s')+'</span></div>';
+ return '<div class="driverbox"><div class="row"><div class="driver '+t.toLowerCase()+'"><span class="pos">P'+row[t+'Pos']+'</span>'+names[i]+'</div><div class="lapTime">'+time(row[t+'Time'])+'</div></div><div class="row"><span class="tyre">'+(({Medium:'🟡',Hard:'⚪',Soft:'🔴',Intermediate:'🟢',Wet:'🔵'})[row[t+'Tyre']]||'')+' '+row[t+'Tyre']+(row[t+'Stop']?' · Pit '+row[t+'Stop'].toLowerCase():'')+'</span><span class="faster">'+(who(row.Delta)===t?letter(t,sec(row.Delta)+'s faster'):'')+'</span></div><div class="near">'+near('Ahead',row[t+'Ahead'],row[t+'ToAhead'])+near('Behind',row[t+'Behind'],row[t+'ToBehind'])+near('To leader',row.Leader,row[t+'ToLead'])+'</div></div>'
+ }).join('');
+ draw()
+}
+function racingAdvantage(){
+ const laps=R.filter(r=>r.Event==='Racing');
+ return laps.reduce((sum,r)=>sum+r.Delta,0)/laps.length
+}
+function stats(rows){
+ const gained=rows.reduce((s,r)=>s+r.Delta,0),gap=rows.at(-1).Gap,wins=rows.filter(r=>r.Delta>0).length;
+ const stat=(a,b,c)=>'<div class="stat"><div class="label">'+a+'</div><strong>'+b+'</strong><small>'+c+'</small></div>';
+ const result=v=>letter(who(v),code(who(v)))+' '+sec(v)+'s';
+ $('stats').innerHTML=stat('Gap at lap '+last,result(gap),names[+(gap<0)]+' ahead at the timing line')+
+ stat('Laps faster',letter('D1',codes[0])+' '+wins+' &nbsp;·&nbsp; '+letter('D2',codes[1])+' '+(rows.filter(r=>r.Delta<0).length),'Laps '+first+'–'+last+' · '+rows.length+' compared'+(rows.some(r=>r.Delta===0)?' · '+rows.filter(r=>r.Delta===0).length+' tied':''))+
+ (rows.length===R.length?stat('Mean pace advantage',result(racingAdvantage()),R.filter(r=>r.Event==='Racing').length+' laps without start, pit or interruption laps'):stat('Net time gained',result(gained),sec(gained/rows.length)+'s per lap on average'))
+}
+function draw(){
+ if(view||!R.length||$('detail').hidden)return;
+ const rows=R.slice(first-1,last),box=$('plot'),w=box.clientWidth,h=box.clientHeight,L=42,T=18,B=h-30,W=w-L-17,H=B-T;
+ const pair=mode===0||mode===4,fields=[['Gap'],['D1Time','D2Time'],['D1Pos','D2Pos'],['D1ToLead','D2ToLead'],['Delta']][mode];
+ const key=(c,s)=>'<span class="key"><i style="color:'+c+'"></i>'+s+'</span>';
+ const flags=rows.some(r=>!!r.Flag),pits=rows.some(r=>r.Event.includes('pit'));
+ const word=mode===0?' ahead':mode===4?' faster':'';
+ $('legend').innerHTML=key(colors[0],codes[0]+word)+key(colors[1],codes[1]+word)+(flags?'<span class="key"><i class="shade"></i>SC / VSC / interruptions</span>':'')+(pits?'<span class="key"><i class="pit"></i>Pit in / out</span>':'')+'<span>'+(mode===2?'Position':'Seconds')+'</span>';
+ stats(rows);
+ const val=(r,k)=>r[k]/(mode===2?1:1000),values=rows.flatMap(r=>fields.map(k=>val(r,k)));
+ let lo=Math.min(...values),hi=Math.max(...values);
+ if(mode!==1&&mode!==2){lo=Math.min(0,lo);hi=Math.max(0,hi)}
+ let step=[.1,.2,.25,.5,1,2,3,4,5,8,10,15,20,25,30,40,50,60,80,100,150,250,500,1000,2000].find(s=>(hi-lo)/s<=6);
+ if(mode===2){lo=Math.max(1,lo-1);hi=Math.max(hi,lo+3);step=Math.max(1,Math.ceil((hi-lo)/7))}
+ if(mode===2)hi=lo+step*Math.ceil((hi-lo)/step);else{lo=Math.floor(lo/step)*step;hi=Math.ceil(hi/step)*step}
+ if(hi===lo)hi=lo+step;
+ const x=n=>L+(n-first)*W/(Math.max(1,last-first)),y=v=>T+H*(mode===2?(v-lo):(hi-v))/(hi-lo);
+ scaleX=px=>Math.max(first,Math.min(last,Math.round(first+(px-L)*(last-first)/W)));
+ const line=(x1,y1,x2,y2,stroke,dash='')=>'<path d="M'+x1+' '+y1+'L'+x2+' '+y2+'" stroke="'+stroke+'" stroke-dasharray="'+dash+'"/>';
+ const txt=(x,y,s,anchor='middle')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'">'+s+'</text>';
+ let svg='<defs>'+colors.map((c,i)=>'<linearGradient id="g'+i+'" x2="0" y1="'+(i?0:1)+'" y2="'+(i?1:0)+'"><stop stop-color="'+c+'" stop-opacity=".025"/><stop offset="1" stop-color="'+c+'" stop-opacity=".31"/></linearGradient>').join('')+'</defs>';
+ for(const r of rows){
+ if(!!r.Flag||r.Event.includes('pit')){
+ const a=Math.max(L,x(r.Lap-.5)),b=Math.min(L+W,x(r.Lap+.5));
+ svg+='<rect x="'+a+'" y="'+T+'" width="'+(b-a)+'" height="'+H+'" fill="'+(r.Flag?'#efbd58':'#ccd1db')+'" opacity=".10"/>';
+ if(r.Event.includes('pit in'))svg+=line(x(r.Lap),T,x(r.Lap),B,'#858d99','4 4')
+ }}
+ for(let v=lo;v<=hi+.0001;v+=step){
+ const z=Math.abs(v)<1e-6;
+ svg+=line(L,y(v),L+W,y(v),z?'#707783':'#353b45',z?'':'3 4')+txt(L-9,y(v)+4,mode===2?'P'+v:+v.toFixed(2),'end')
+ }
+ const tickStep=[1,2,4,5,10,15,20].find(s=>(last-first)/s<=W/44);
+ for(let n=first;n<=last;n++)if(n===first||n===last||(!(n%tickStep)&&x(n)-L>30&&x(last)-x(n)>30))svg+=txt(x(n),B+21,n);
+ fields.forEach((k,i)=>{
+ const pts=rows.map(r=>[x(r.Lap),y(val(r,k))]).flat();
+ const path='M'+pts.join(' ');
+ const curve=c=>'<path d="'+path+'" fill="none" stroke="'+c+'" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>';
+ if(pair){
+ colors.forEach((c,j)=>{
+ const a=j?y(0):T,b=j?B:y(0);
+ if(b-a<.01)return;
+ svg+='<clipPath id="cut'+j+'"><rect x="'+(L-2)+'" y="'+a+'" width="'+(W+4)+'" height="'+(b-a)+'"/></clipPath><g clip-path="url(#cut'+j+')"><path d="'+path+' L'+x(last)+' '+y(0)+' H'+L+' Z" fill="url(#g'+j+')"/>'+curve(c)+'</g>'
+ })
+ }else svg+=curve(colors[i])
+ });
+ svg+=line(x(current),T-5,x(current),B,'#d0d5de','3 3');
+ fields.forEach((k,i)=>{let v=val(R[current-1],k);svg+='<circle cx="'+x(current)+'" cy="'+y(v)+'" r="5" fill="'+colors[pair?+(v<0):i]+'" stroke="#fff" stroke-width="1.7"/>'});
+ $('chart').innerHTML=svg;
+ $('chart').setAttribute('aria-label',$('metric').selectedOptions[0].text+' from lap '+first+' to '+last+'. Select a lap with the slider below.');
+ $('tip').hidden=true
+}
+const pick=e=>scaleX(e.clientX-$('plot').getBoundingClientRect().left);
+$('plot').onpointermove=e=>{
+ if(e.pointerType==='touch')return;
+ const r=R[pick(e)-1],tip=$('tip'),px=e.clientX-$('plot').getBoundingClientRect().left;
+ tip.innerHTML='<b>Lap '+r.Lap+' · '+r.Event+'</b><br>'+tags.map(t=>letter(t,code(t)+' P'+r[t+'Pos']+' &nbsp; '+time(r[t+'Time']))).join('<br>')+'<br>Gap &nbsp; '+mark(r.Gap)+'<br>Faster &nbsp; '+mark(r.Delta)+(mode===3?'<br>To leader &nbsp; '+sec(r.D1ToLead)+' / '+sec(r.D2ToLead):'');
+ tip.hidden=false;tip.style.left=Math.max(0,px+tip.offsetWidth+15>$('plot').clientWidth?px-tip.offsetWidth-8:px+12)+'px'
+};
+$('plot').onpointerleave=()=>$('tip').hidden=true;
+$('plot').onclick=e=>{stop();selectLap(pick(e))};
+new ResizeObserver(()=>draw()).observe($('plot'));
+let filtered=[];
+function logRows(){
+ const phase=$('phase').value,kind=$('events').selectedIndex;
+ filtered=R.filter(r=>(!phase||r.Phase===phase)&&[true,r.Event==='Racing',r.Event.includes('pit'),!!r.Flag,r.Delta>0,r.Delta<0][kind]);
+ $('count').textContent=' · '+filtered.length+' laps';
+ const mean=k=>time(Math.round(filtered.reduce((s,r)=>s+r[k+'Time'],0)/filtered.length));
+ const delta=filtered.reduce((s,r)=>s+r.Delta,0);
+ $('logStats').innerHTML=filtered.length?'Mean lap &nbsp; '+letter('D1',codes[0]+' '+mean('D1'))+' &nbsp; · &nbsp; '+letter('D2',codes[1]+' '+mean('D2'))+' &nbsp; · &nbsp; '+mark(delta/filtered.length)+'s quicker per lap on average':'';
+ const cells=filtered.map(r=>tags.filter(t=>!$('driver').value||$('driver').value===t).map(t=>{
+ const gap=(code,v)=>code?code+' '+(v==null?'+'+r[t+'RearLaps']+'L':sec(v)):'—';
+ return '<tr data-lap="'+r.Lap+'" class="'+(r.Lap===current?'active':'')+'"><td><button aria-label="Inspect lap '+r.Lap+'">'+r.Lap+'</button></td><td>'+letter(t,code(t))+'</td><td>P'+r[t+'Pos']+'</td><td>'+time(r[t+'Time'])+'</td><td>'+r[t+'Tyre']+'</td><td>'+r.Event+'</td><td>'+gap(r[t+'Ahead'],r[t+'ToAhead'])+'</td><td>'+gap(r[t+'Behind'],r[t+'ToBehind'])+'</td><td>'+gap(r.Leader,r[t+'ToLead'])+'</td><td>'+(who(r.Delta)===t?letter(t,sec(r.Delta)):'—')+'</td><td>'+mark(r.Gap)+'</td></tr>'
+ }).join('')).join('');
+ $('log').tBodies[0].innerHTML=cells||'<tr><td colspan="11">No laps match these filters. Clear a filter or select Reset.</td></tr>';
+ $('log').parentElement.scrollTop=0
+}
+$('log').onclick=e=>{const tr=e.target.closest('[data-lap]');if(tr){nav[0].click();win[0].click();selectLap(+tr.dataset.lap);window.scrollTo(0,0)}};
+const controls=['phase','events','driver'].map($);controls.forEach(s=>s.onchange=logRows);
+$('reset').onclick=()=>{controls.forEach(s=>s.selectedIndex=0);logRows()};
+$('download').onclick=()=>{
+ const rows=view===0?(first===1&&last===R.length?data.race:R.slice(first-1,last)):view===1?Q:filtered.slice();
+ if(view===2&&controls.every(s=>s.selectedIndex===0))rows.push(...data.race.slice(R.length));
+ const cols=Object.keys(view===1?Q[0]:R[0]).filter(c=>view!==2||!$('driver').value||!c.startsWith($('driver').value==='D1'?'D2':'D1'));
+ const lines=[cols.map(c=>/(Time|Elapsed|Gap|Delta|ToLead|ToAhead|ToBehind|S[123])$/.test(c)?c+'_ms':c).join(','),...rows.map(r=>cols.map(k=>r[k]??'').join(','))];
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+lines.join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download=codes.join('-')+'-'+season.year+'-R'+pad(data.n)+'-'+data.short+'-'+['race','qualifying','lap-log'][view]+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+};
+__JS__
+</script></body></html>

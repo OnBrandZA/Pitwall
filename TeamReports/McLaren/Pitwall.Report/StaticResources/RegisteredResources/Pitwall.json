@@ -1,0 +1,14 @@
+{
+  "name": "Pitwall",
+  "dataColors": [
+    "#F47600",
+    "#55d5ff",
+    "#E2A130",
+    "#253549",
+    "#7B57A9",
+    "#138478"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#172132",
+  "tableAccent": "#DD3547"
+}

@@ -1,0 +1,494 @@
+﻿Year,Team,Round,Track,Driver1,Driver2,D1Qual,D2Qual,D1Finish,D2Finish,Coverage,Paired,RaceWinner,QualWinner
+2026,Mercedes,1,Albert Park,RUS,ANT,1,2,1,2,Race and qualifying,58,RUS,RUS
+2026,Mercedes,2,Shanghai International,RUS,ANT,2,1,2,1,Race and qualifying,56,ANT,ANT
+2026,Mercedes,3,Suzuka,RUS,ANT,2,1,4,1,Race and qualifying,53,ANT,ANT
+2026,Mercedes,4,Miami International,RUS,ANT,5,1,4,1,Race and qualifying,57,ANT,ANT
+2026,Mercedes,5,Gilles Villeneuve,RUS,ANT,1,2,DNF,1,Race excluded,0,Excluded,RUS
+2026,Mercedes,6,Circuit de Monaco,RUS,ANT,6,1,12,1,Race and qualifying,78,ANT,ANT
+2026,Mercedes,7,Barcelona-Catalunya,RUS,ANT,1,3,2,DNF,Race excluded,0,Excluded,RUS
+2026,Mercedes,8,Red Bull Ring,RUS,ANT,1,4,1,3,Race and qualifying,71,RUS,RUS
+2026,Mercedes,9,Silverstone,RUS,ANT,4,1,2,15,Race and qualifying,52,RUS,ANT
+2026,Mercedes,10,Spa-Francorchamps,RUS,ANT,4,1,DNF,1,Race excluded,0,Excluded,ANT
+2026,Mercedes,11,Hungaroring,RUS,ANT,7,4,7,3,Race and qualifying,70,ANT,ANT
+2026,Mercedes,12,Zandvoort,RUS,ANT,2,3,3,2,Race and qualifying,72,ANT,RUS
+2026,Mercedes,13,Monza,RUS,ANT,2,7,2,1,Race and qualifying,53,ANT,RUS
+2026,Mercedes,14,Madring,RUS,ANT,6,2,5,1,Race and qualifying,57,ANT,ANT
+2026,Mercedes,15,Baku City Circuit,RUS,ANT,1,16,1,5,Race and qualifying,51,RUS,RUS
+2026,Mercedes,16,Sepang International,RUS,ANT,8,4,DNF,2,Race excluded,0,Excluded,ANT
+2026,Mercedes,17,Marina Bay,RUS,ANT,6,4,9,3,Race and qualifying,62,ANT,ANT
+2026,Mercedes,18,Circuit of the Americas,RUS,ANT,6,1,8,1,Race and qualifying,56,ANT,ANT
+2026,Mercedes,19,Hermanos Rodríguez,RUS,ANT,2,5,6,3,Race and qualifying,71,ANT,RUS
+2026,Mercedes,20,Interlagos,RUS,ANT,2,3,4,5,Race and qualifying,71,RUS,RUS
+2026,Mercedes,21,Las Vegas Strip,RUS,ANT,3,1,9,4,Race and qualifying,50,ANT,ANT
+2026,Mercedes,22,Lusail,RUS,ANT,1,2,2,1,Race and qualifying,57,ANT,RUS
+2026,Mercedes,23,Yas Marina,RUS,ANT,3,2,4,3,Race and qualifying,58,ANT,ANT
+2026,Ferrari,1,Albert Park,LEC,HAM,4,7,3,4,Race and qualifying,58,LEC,LEC
+2026,Ferrari,2,Shanghai International,LEC,HAM,4,3,4,3,Race and qualifying,56,HAM,HAM
+2026,Ferrari,3,Suzuka,LEC,HAM,4,6,3,6,Race and qualifying,53,LEC,LEC
+2026,Ferrari,4,Miami International,LEC,HAM,3,6,8,6,Race and qualifying,57,HAM,LEC
+2026,Ferrari,5,Gilles Villeneuve,LEC,HAM,8,5,4,2,Race and qualifying,68,HAM,HAM
+2026,Ferrari,6,Circuit de Monaco,LEC,HAM,4,3,DNF,2,Race excluded,0,Excluded,HAM
+2026,Ferrari,7,Barcelona-Catalunya,LEC,HAM,10,2,DNF,1,Race excluded,0,Excluded,HAM
+2026,Ferrari,8,Red Bull Ring,LEC,HAM,2,3,8,5,Race and qualifying,71,HAM,LEC
+2026,Ferrari,9,Silverstone,LEC,HAM,2,3,1,3,Race and qualifying,52,LEC,LEC
+2026,Ferrari,10,Spa-Francorchamps,LEC,HAM,5,6,2,4,Race and qualifying,44,LEC,LEC
+2026,Ferrari,11,Hungaroring,LEC,HAM,3,2,4,5,Race and qualifying,70,LEC,HAM
+2026,Ferrari,12,Zandvoort,LEC,HAM,6,5,5,4,Race and qualifying,72,HAM,HAM
+2026,Ferrari,13,Monza,LEC,HAM,4,5,DNF,6,Race excluded,0,Excluded,LEC
+2026,Ferrari,14,Madring,LEC,HAM,5,4,4,DNF,Race excluded,0,Excluded,HAM
+2026,Ferrari,15,Baku City Circuit,LEC,HAM,2,6,4,6,Race and qualifying,51,LEC,LEC
+2026,Ferrari,16,Sepang International,LEC,HAM,5,2,4,3,Race and qualifying,55,HAM,HAM
+2026,Ferrari,17,Marina Bay,LEC,HAM,2,3,2,6,Race and qualifying,62,LEC,LEC
+2026,Ferrari,18,Circuit of the Americas,LEC,HAM,4,5,2,4,Race and qualifying,56,LEC,LEC
+2026,Ferrari,19,Hermanos Rodríguez,LEC,HAM,3,1,4,2,Race and qualifying,71,HAM,HAM
+2026,Ferrari,20,Interlagos,LEC,HAM,4,11,8,9,Race and qualifying,70,LEC,LEC
+2026,Ferrari,21,Las Vegas Strip,LEC,HAM,11,12,10,7,Race and qualifying,50,HAM,LEC
+2026,Ferrari,22,Lusail,LEC,HAM,7,9,7,6,Race and qualifying,57,HAM,LEC
+2026,Ferrari,23,Yas Marina,LEC,HAM,8,6,7,6,Race and qualifying,58,HAM,HAM
+2026,Red Bull Racing,1,Albert Park,VER,HAD,—,3,6,DNF,Race excluded,0,Excluded,Excluded
+2026,Red Bull Racing,2,Shanghai International,VER,HAD,8,9,DNF,8,Race excluded,0,Excluded,VER
+2026,Red Bull Racing,3,Suzuka,VER,HAD,11,8,8,12,Race and qualifying,53,VER,HAD
+2026,Red Bull Racing,4,Miami International,VER,HAD,2,DQ,5,DNF,Race excluded,0,Excluded,Excluded
+2026,Red Bull Racing,5,Gilles Villeneuve,VER,HAD,6,7,3,5,Race and qualifying,67,VER,VER
+2026,Red Bull Racing,6,Circuit de Monaco,VER,HAD,2,5,DNF,3,Race excluded,0,Excluded,VER
+2026,Red Bull Racing,7,Barcelona-Catalunya,VER,HAD,5,6,4,6,Race and qualifying,65,VER,VER
+2026,Red Bull Racing,8,Red Bull Ring,VER,HAD,5,8,2,6,Race and qualifying,71,VER,VER
+2026,Red Bull Racing,9,Silverstone,VER,HAD,7,5,DNF,5,Race excluded,0,Excluded,HAD
+2026,Red Bull Racing,10,Spa-Francorchamps,VER,HAD,2,10,3,6,Race and qualifying,44,VER,VER
+2026,Red Bull Racing,11,Hungaroring,VER,HAD,6,8,2,6,Race and qualifying,70,VER,VER
+2026,Red Bull Racing,12,Zandvoort,VER,LAW,7,8,DNF,7,Race excluded,0,Excluded,VER
+2026,Red Bull Racing,13,Monza,VER,LAW,6,14,3,14,Race and qualifying,53,VER,VER
+2026,Red Bull Racing,14,Madring,VER,LAW,3,8,2,6,Race and qualifying,57,VER,VER
+2026,Red Bull Racing,15,Baku City Circuit,VER,HAD,8,4,2,3,Race and qualifying,51,VER,HAD
+2026,Red Bull Racing,16,Sepang International,VER,HAD,1,3,1,5,Race and qualifying,55,VER,VER
+2026,Red Bull Racing,17,Marina Bay,VER,HAD,1,RT,1,10,Race and qualifying,62,VER,Excluded
+2026,Red Bull Racing,18,Circuit of the Americas,VER,HAD,2,3,3,6,Race and qualifying,56,VER,VER
+2026,Red Bull Racing,19,Hermanos Rodríguez,VER,HAD,4,7,1,9,Race and qualifying,71,VER,VER
+2026,Red Bull Racing,20,Interlagos,VER,HAD,16,7,2,3,Race and qualifying,71,VER,HAD
+2026,Red Bull Racing,21,Las Vegas Strip,VER,HAD,2,5,1,15,Race and qualifying,50,VER,VER
+2026,Red Bull Racing,22,Lusail,VER,HAD,6,5,4,8,Race and qualifying,57,VER,HAD
+2026,Red Bull Racing,23,Yas Marina,VER,HAD,4,1,1,8,Race and qualifying,58,VER,HAD
+2026,McLaren,1,Albert Park,NOR,PIA,6,5,5,DNS,Race excluded,0,Excluded,PIA
+2026,McLaren,2,Shanghai International,NOR,PIA,6,5,DNS,DNS,Race excluded,0,Excluded,PIA
+2026,McLaren,3,Suzuka,NOR,PIA,5,3,5,2,Race and qualifying,53,PIA,PIA
+2026,McLaren,4,Miami International,NOR,PIA,4,7,2,3,Race and qualifying,57,NOR,NOR
+2026,McLaren,5,Gilles Villeneuve,NOR,PIA,3,4,DNF,11,Race excluded,0,Excluded,NOR
+2026,McLaren,6,Circuit de Monaco,NOR,PIA,8,7,DNF,4,Race excluded,0,Excluded,PIA
+2026,McLaren,7,Barcelona-Catalunya,NOR,PIA,4,7,3,5,Race and qualifying,66,NOR,NOR
+2026,McLaren,8,Red Bull Ring,NOR,PIA,6,7,7,4,Race and qualifying,71,PIA,NOR
+2026,McLaren,9,Silverstone,NOR,PIA,6,8,4,11,Race and qualifying,52,NOR,NOR
+2026,McLaren,10,Spa-Francorchamps,NOR,PIA,3,7,7,5,Race and qualifying,44,PIA,NOR
+2026,McLaren,11,Hungaroring,NOR,PIA,1,5,1,DNF,Race excluded,0,Excluded,NOR
+2026,McLaren,12,Zandvoort,NOR,PIA,1,4,1,6,Race and qualifying,72,NOR,NOR
+2026,McLaren,13,Monza,NOR,PIA,9,3,4,5,Race and qualifying,53,NOR,PIA
+2026,McLaren,14,Madring,NOR,PIA,1,7,3,8,Race and qualifying,57,NOR,NOR
+2026,McLaren,15,Baku City Circuit,NOR,PIA,5,3,DNF,13,Race excluded,0,Excluded,PIA
+2026,McLaren,16,Sepang International,NOR,PIA,6,7,9,6,Race and qualifying,55,PIA,NOR
+2026,McLaren,17,Marina Bay,NOR,PIA,5,7,4,5,Race and qualifying,62,NOR,NOR
+2026,McLaren,18,Circuit of the Americas,NOR,PIA,8,7,5,7,Race and qualifying,56,NOR,PIA
+2026,McLaren,19,Hermanos Rodríguez,NOR,PIA,6,12,5,13,Race and qualifying,71,NOR,NOR
+2026,McLaren,20,Interlagos,NOR,PIA,1,12,1,6,Race and qualifying,71,NOR,NOR
+2026,McLaren,21,Las Vegas Strip,NOR,PIA,4,7,2,3,Race and qualifying,50,NOR,NOR
+2026,McLaren,22,Lusail,NOR,PIA,3,4,5,3,Race and qualifying,57,PIA,NOR
+2026,McLaren,23,Yas Marina,NOR,PIA,7,5,5,2,Race and qualifying,58,PIA,PIA
+2026,Racing Bulls,1,Albert Park,LIN,LAW,9,8,8,13,Race and qualifying,57,LIN,LAW
+2026,Racing Bulls,2,Shanghai International,LIN,LAW,15,14,12,7,Race and qualifying,55,LAW,LAW
+2026,Racing Bulls,3,Suzuka,LIN,LAW,10,14,14,9,Race and qualifying,53,LAW,LIN
+2026,Racing Bulls,4,Miami International,LIN,LAW,16,11,14,DNF,Race excluded,0,Excluded,LAW
+2026,Racing Bulls,5,Gilles Villeneuve,LIN,LAW,9,12,DNS,7,Race excluded,0,Excluded,LIN
+2026,Racing Bulls,6,Circuit de Monaco,LIN,LAW,15,10,6,5,Race and qualifying,78,LAW,LAW
+2026,Racing Bulls,7,Barcelona-Catalunya,LIN,LAW,11,8,9,8,Race and qualifying,65,LAW,LAW
+2026,Racing Bulls,8,Red Bull Ring,LIN,LAW,10,9,10,9,Race and qualifying,70,LAW,LAW
+2026,Racing Bulls,9,Silverstone,LIN,LAW,9,10,7,6,Race and qualifying,52,LAW,LIN
+2026,Racing Bulls,10,Spa-Francorchamps,LIN,LAW,8,11,9,12,Race and qualifying,44,LIN,LIN
+2026,Racing Bulls,11,Hungaroring,LIN,LAW,9,11,10,8,Race and qualifying,69,LAW,LIN
+2026,Racing Bulls,12,Zandvoort,LIN,TSU,10,12,12,11,Race and qualifying,71,TSU,LIN
+2026,Racing Bulls,13,Monza,LIN,TSU,10,17,8,10,Race and qualifying,53,LIN,LIN
+2026,Racing Bulls,14,Madring,LIN,TSU,10,15,9,14,Race and qualifying,56,LIN,LIN
+2026,Racing Bulls,15,Baku City Circuit,LIN,LAW,15,12,7,12,Race and qualifying,51,LIN,LAW
+2026,Racing Bulls,16,Sepang International,LIN,LAW,16,11,10,7,Race and qualifying,55,LAW,LAW
+2026,Racing Bulls,17,Marina Bay,LIN,LAW,10,9,15,7,Race and qualifying,61,LAW,LAW
+2026,Racing Bulls,18,Circuit of the Americas,LIN,LAW,9,10,12,9,Race and qualifying,55,LAW,LIN
+2026,Racing Bulls,19,Hermanos Rodríguez,LIN,LAW,8,DQ,DNF,7,Race excluded,0,Excluded,Excluded
+2026,Racing Bulls,20,Interlagos,LIN,LAW,14,5,11,7,Race and qualifying,70,LAW,LAW
+2026,Racing Bulls,21,Las Vegas Strip,LIN,LAW,6,8,DNF,14,Race excluded,0,Excluded,LIN
+2026,Racing Bulls,22,Lusail,LIN,LAW,8,10,DNF,9,Race excluded,0,Excluded,LIN
+2026,Racing Bulls,23,Yas Marina,LIN,LAW,9,10,DNF,13,Race excluded,0,Excluded,LIN
+2026,Alpine,1,Albert Park,GAS,COL,14,16,10,14,Race and qualifying,56,GAS,GAS
+2026,Alpine,2,Shanghai International,GAS,COL,7,12,6,10,Race and qualifying,55,GAS,GAS
+2026,Alpine,3,Suzuka,GAS,COL,7,15,7,16,Race and qualifying,53,GAS,GAS
+2026,Alpine,4,Miami International,GAS,COL,9,8,DNF,7,Race excluded,0,Excluded,COL
+2026,Alpine,5,Gilles Villeneuve,GAS,COL,14,10,8,6,Race and qualifying,67,COL,COL
+2026,Alpine,6,Circuit de Monaco,GAS,COL,9,14,7,14,Race and qualifying,78,GAS,GAS
+2026,Alpine,7,Barcelona-Catalunya,GAS,COL,14,13,7,10,Race and qualifying,65,GAS,COL
+2026,Alpine,8,Red Bull Ring,GAS,COL,11,16,13,15,Race and qualifying,70,GAS,GAS
+2026,Alpine,9,Silverstone,GAS,COL,12,19,10,9,Race and qualifying,52,COL,GAS
+2026,Alpine,10,Spa-Francorchamps,GAS,COL,12,13,11,10,Race and qualifying,44,COL,GAS
+2026,Alpine,11,Hungaroring,GAS,COL,12,13,12,15,Race and qualifying,68,GAS,GAS
+2026,Alpine,12,Zandvoort,GAS,COL,11,14,10,14,Race and qualifying,70,GAS,GAS
+2026,Alpine,13,Monza,GAS,COL,1,8,7,9,Race and qualifying,53,GAS,GAS
+2026,Alpine,14,Madring,GAS,COL,14,9,12,7,Race and qualifying,56,COL,COL
+2026,Alpine,15,Baku City Circuit,GAS,COL,7,10,DNF,DNF,Race excluded,0,Excluded,GAS
+2026,Alpine,16,Sepang International,GAS,COL,9,15,16,13,Race and qualifying,55,COL,GAS
+2026,Alpine,17,Marina Bay,GAS,COL,8,16,11,DNF,Race excluded,0,Excluded,GAS
+2026,Alpine,18,Circuit of the Americas,GAS,COL,11,14,10,DNF,Race excluded,0,Excluded,GAS
+2026,Alpine,19,Hermanos Rodríguez,GAS,COL,9,11,17,15,Race and qualifying,71,COL,GAS
+2026,Alpine,20,Interlagos,GAS,COL,18,17,14,13,Race and qualifying,70,COL,COL
+2026,Alpine,21,Las Vegas Strip,GAS,COL,9,10,5,6,Race and qualifying,50,GAS,GAS
+2026,Alpine,22,Lusail,GAS,COL,12,14,14,13,Race and qualifying,56,COL,GAS
+2026,Alpine,23,Yas Marina,GAS,COL,11,13,9,11,Race and qualifying,58,GAS,GAS
+2026,Haas F1 Team,1,Albert Park,BEA,OCO,12,13,7,11,Race and qualifying,57,BEA,BEA
+2026,Haas F1 Team,2,Shanghai International,BEA,OCO,10,13,5,14,Race and qualifying,55,BEA,BEA
+2026,Haas F1 Team,3,Suzuka,BEA,OCO,18,12,DNF,10,Race excluded,0,Excluded,OCO
+2026,Haas F1 Team,4,Miami International,BEA,OCO,12,14,11,13,Race and qualifying,56,BEA,BEA
+2026,Haas F1 Team,5,Gilles Villeneuve,BEA,OCO,16,17,10,14,Race and qualifying,66,BEA,BEA
+2026,Haas F1 Team,6,Circuit de Monaco,BEA,OCO,19,17,DNF,9,Race excluded,0,Excluded,OCO
+2026,Haas F1 Team,7,Barcelona-Catalunya,BEA,OCO,15,17,DNF,13,Race excluded,0,Excluded,BEA
+2026,Haas F1 Team,8,Red Bull Ring,BEA,OCO,13,15,14,16,Race and qualifying,69,BEA,BEA
+2026,Haas F1 Team,9,Silverstone,BEA,OCO,14,17,12,13,Race and qualifying,52,BEA,BEA
+2026,Haas F1 Team,10,Spa-Francorchamps,BEA,OCO,16,18,14,17,Race and qualifying,44,BEA,BEA
+2026,Haas F1 Team,11,Hungaroring,BEA,OCO,17,15,19,16,Race and qualifying,68,OCO,OCO
+2026,Haas F1 Team,12,Zandvoort,BEA,OCO,20,15,DNF,DNF,Race excluded,0,Excluded,OCO
+2026,Haas F1 Team,13,Monza,BEA,OCO,12,16,15,16,Race and qualifying,52,BEA,BEA
+2026,Haas F1 Team,14,Madring,BEA,OCO,—,13,16,11,Race and qualifying,56,OCO,Excluded
+2026,Haas F1 Team,15,Baku City Circuit,BEA,OCO,11,14,9,8,Race and qualifying,51,OCO,BEA
+2026,Haas F1 Team,16,Sepang International,BEA,OCO,18,19,14,15,Race and qualifying,55,BEA,BEA
+2026,Haas F1 Team,17,Marina Bay,BEA,OCO,12,13,12,13,Race and qualifying,61,BEA,BEA
+2026,Haas F1 Team,18,Circuit of the Americas,BEA,OCO,16,17,DNF,14,Race excluded,0,Excluded,BEA
+2026,Haas F1 Team,19,Hermanos Rodríguez,BEA,HIR,14,18,DNF,10,Race excluded,0,Excluded,BEA
+2026,Haas F1 Team,20,Interlagos,BEA,CAM,8,13,17,20,Race and qualifying,69,BEA,BEA
+2026,Haas F1 Team,21,Las Vegas Strip,BEA,CAM,NC,17,13,16,Race and qualifying,50,BEA,Excluded
+2026,Haas F1 Team,22,Lusail,BEA,CAM,11,15,11,16,Race and qualifying,56,BEA,BEA
+2026,Haas F1 Team,23,Yas Marina,BEA,CAM,14,18,10,15,Race and qualifying,57,BEA,BEA
+2026,Audi,1,Albert Park,HUL,BOR,11,10,DNS,9,Race excluded,0,Excluded,BOR
+2026,Audi,2,Shanghai International,HUL,BOR,11,16,11,DNS,Race excluded,0,Excluded,HUL
+2026,Audi,3,Suzuka,HUL,BOR,13,9,11,13,Race and qualifying,53,HUL,BOR
+2026,Audi,4,Miami International,HUL,BOR,10,21,DNF,12,Race excluded,0,Excluded,HUL
+2026,Audi,5,Gilles Villeneuve,HUL,BOR,11,13,12,13,Race and qualifying,66,HUL,HUL
+2026,Audi,6,Circuit de Monaco,HUL,BOR,13,16,13,11,Race and qualifying,78,BOR,HUL
+2026,Audi,7,Barcelona-Catalunya,HUL,BOR,9,12,DNF,11,Race excluded,0,Excluded,HUL
+2026,Audi,8,Red Bull Ring,HUL,BOR,14,12,12,11,Race and qualifying,70,BOR,BOR
+2026,Audi,9,Silverstone,HUL,BOR,13,11,DNF,8,Race excluded,0,Excluded,BOR
+2026,Audi,10,Spa-Francorchamps,HUL,BOR,14,9,13,8,Race and qualifying,44,BOR,BOR
+2026,Audi,11,Hungaroring,HUL,BOR,10,14,9,11,Race and qualifying,69,HUL,HUL
+2026,Audi,12,Zandvoort,HUL,BOR,13,9,8,13,Race and qualifying,71,HUL,BOR
+2026,Audi,13,Monza,HUL,BOR,13,11,12,11,Race and qualifying,53,BOR,BOR
+2026,Audi,14,Madring,HUL,BOR,11,12,10,13,Race and qualifying,56,HUL,HUL
+2026,Audi,15,Baku City Circuit,HUL,BOR,18,17,11,15,Race and qualifying,51,HUL,BOR
+2026,Audi,16,Sepang International,HUL,BOR,17,10,11,18,Race and qualifying,55,HUL,BOR
+2026,Audi,17,Marina Bay,HUL,BOR,11,15,8,DNF,Race excluded,0,Excluded,HUL
+2026,Audi,18,Circuit of the Americas,HUL,BOR,12,13,11,13,Race and qualifying,55,HUL,HUL
+2026,Audi,19,Hermanos Rodríguez,HUL,BOR,10,13,14,8,Race and qualifying,71,BOR,HUL
+2026,Audi,20,Interlagos,HUL,BOR,6,22,10,16,Race and qualifying,70,HUL,HUL
+2026,Audi,21,Las Vegas Strip,HUL,BOR,13,15,11,12,Race and qualifying,50,HUL,HUL
+2026,Audi,22,Lusail,HUL,BOR,16,13,12,10,Race and qualifying,56,BOR,BOR
+2026,Audi,23,Yas Marina,HUL,BOR,12,16,12,DNF,Race excluded,0,Excluded,HUL
+2026,Williams,1,Albert Park,ALB,SAI,15,—,12,15,Race and qualifying,56,ALB,Excluded
+2026,Williams,2,Shanghai International,ALB,SAI,18,17,DNS,9,Race excluded,0,Excluded,SAI
+2026,Williams,3,Suzuka,ALB,SAI,17,16,20,15,Race and qualifying,51,SAI,SAI
+2026,Williams,4,Miami International,ALB,SAI,15,13,10,9,Race and qualifying,57,SAI,SAI
+2026,Williams,5,Gilles Villeneuve,ALB,SAI,18,15,DNF,9,Race excluded,0,Excluded,SAI
+2026,Williams,6,Circuit de Monaco,ALB,SAI,11,12,8,DNF,Race excluded,0,Excluded,ALB
+2026,Williams,7,Barcelona-Catalunya,ALB,SAI,18,16,NC,12,Race and qualifying,55,Excluded,SAI
+2026,Williams,8,Red Bull Ring,ALB,SAI,18,17,17,DNF,Race excluded,0,Excluded,SAI
+2026,Williams,9,Silverstone,ALB,SAI,16,15,DNF,17,Race excluded,0,Excluded,SAI
+2026,Williams,10,Spa-Francorchamps,ALB,SAI,17,15,15,16,Race and qualifying,44,ALB,SAI
+2026,Williams,11,Hungaroring,ALB,SAI,19,18,17,18,Race and qualifying,68,ALB,SAI
+2026,Williams,12,Zandvoort,ALB,SAI,16,17,DNF,16,Race excluded,0,Excluded,ALB
+2026,Williams,13,Monza,ALB,SAI,18,15,17,13,Race and qualifying,52,SAI,SAI
+2026,Williams,14,Madring,ALB,SAI,16,17,15,DNF,Race excluded,0,Excluded,ALB
+2026,Williams,15,Baku City Circuit,ALB,SAI,13,9,DNF,10,Race excluded,0,Excluded,SAI
+2026,Williams,16,Sepang International,ALB,SAI,20,13,DNF,17,Race excluded,0,Excluded,SAI
+2026,Williams,17,Marina Bay,ALB,SAI,18,14,DNF,14,Race excluded,0,Excluded,SAI
+2026,Williams,18,Circuit of the Americas,ALB,SAI,20,19,17,18,Race and qualifying,55,ALB,SAI
+2026,Williams,19,Hermanos Rodríguez,ALB,SAI,16,15,11,12,Race and qualifying,71,ALB,SAI
+2026,Williams,20,Interlagos,ALB,SAI,10,15,15,19,Race and qualifying,69,ALB,ALB
+2026,Williams,21,Las Vegas Strip,ALB,SAI,16,14,DNS,8,Race excluded,0,Excluded,SAI
+2026,Williams,22,Lusail,ALB,SAI,18,17,17,15,Race and qualifying,55,SAI,SAI
+2026,Williams,23,Yas Marina,ALB,SAI,17,15,17,14,Race and qualifying,57,SAI,SAI
+2026,Aston Martin,1,Albert Park,ALO,STR,17,—,DNF,NC,Race excluded,0,Excluded,Excluded
+2026,Aston Martin,2,Shanghai International,ALO,STR,19,21,DNF,DNF,Race excluded,0,Excluded,ALO
+2026,Aston Martin,3,Suzuka,ALO,STR,21,22,18,DNF,Race excluded,0,Excluded,ALO
+2026,Aston Martin,4,Miami International,ALO,STR,17,18,15,17,Race and qualifying,56,ALO,ALO
+2026,Aston Martin,5,Gilles Villeneuve,ALO,STR,19,21,DNF,15,Race excluded,0,Excluded,ALO
+2026,Aston Martin,6,Circuit de Monaco,ALO,STR,21,22,10,DNF,Race excluded,0,Excluded,ALO
+2026,Aston Martin,7,Barcelona-Catalunya,ALO,STR,22,21,DNF,DNF,Race excluded,0,Excluded,STR
+2026,Aston Martin,8,Red Bull Ring,ALO,STR,21,22,18,DNF,Race excluded,0,Excluded,ALO
+2026,Aston Martin,9,Silverstone,ALO,STR,22,21,18,19,Race and qualifying,51,ALO,STR
+2026,Aston Martin,10,Spa-Francorchamps,ALO,STR,21,22,19,DNF,Race excluded,0,Excluded,ALO
+2026,Aston Martin,11,Hungaroring,ALO,STR,16,20,14,13,Race and qualifying,69,STR,ALO
+2026,Aston Martin,12,Zandvoort,ALO,STR,18,19,9,DNF,Race excluded,0,Excluded,ALO
+2026,Aston Martin,13,Monza,ALO,STR,21,22,DNF,DNF,Race excluded,0,Excluded,ALO
+2026,Aston Martin,14,Madring,ALO,STR,18,—,17,DNF,Race excluded,0,Excluded,Excluded
+2026,Aston Martin,15,Baku City Circuit,ALO,STR,19,21,DNF,DNF,Race excluded,0,Excluded,ALO
+2026,Aston Martin,16,Sepang International,ALO,STR,12,14,8,12,Race and qualifying,55,ALO,ALO
+2026,Aston Martin,17,Marina Bay,ALO,STR,17,19,16,DNF,Race excluded,0,Excluded,ALO
+2026,Aston Martin,18,Circuit of the Americas,ALO,STR,15,18,16,15,Race and qualifying,55,STR,ALO
+2026,Aston Martin,19,Hermanos Rodríguez,ALO,STR,17,19,DNF,DNF,Race excluded,0,Excluded,ALO
+2026,Aston Martin,20,Interlagos,ALO,STR,9,19,12,DNF,Race excluded,0,Excluded,ALO
+2026,Aston Martin,21,Las Vegas Strip,ALO,STR,19,20,DNF,17,Race excluded,0,Excluded,ALO
+2026,Aston Martin,22,Lusail,ALO,STR,19,20,DNF,DNF,Race excluded,0,Excluded,ALO
+2026,Aston Martin,23,Yas Marina,ALO,STR,19,20,16,18,Race and qualifying,57,ALO,ALO
+2026,Cadillac,1,Albert Park,PER,BOT,18,19,16,DNF,Race excluded,0,Excluded,PER
+2026,Cadillac,2,Shanghai International,PER,BOT,22,20,15,13,Race and qualifying,55,BOT,BOT
+2026,Cadillac,3,Suzuka,PER,BOT,19,20,17,19,Race and qualifying,52,PER,PER
+2026,Cadillac,4,Miami International,PER,BOT,20,19,16,18,Race and qualifying,55,PER,BOT
+2026,Cadillac,5,Gilles Villeneuve,PER,BOT,20,22,DNF,16,Race excluded,0,Excluded,PER
+2026,Cadillac,6,Circuit de Monaco,PER,BOT,18,20,15,DNF,Race excluded,0,Excluded,PER
+2026,Cadillac,7,Barcelona-Catalunya,PER,BOT,19,20,14,DNF,Race excluded,0,Excluded,PER
+2026,Cadillac,8,Red Bull Ring,PER,BOT,19,20,DNF,DNF,Race excluded,0,Excluded,PER
+2026,Cadillac,9,Silverstone,PER,BOT,20,18,14,16,Race and qualifying,52,PER,BOT
+2026,Cadillac,10,Spa-Francorchamps,PER,BOT,20,19,DNF,18,Race excluded,0,Excluded,BOT
+2026,Cadillac,11,Hungaroring,PER,BOT,22,21,DNF,DNF,Race excluded,0,Excluded,BOT
+2026,Cadillac,12,Zandvoort,PER,BOT,22,21,15,DNF,Race excluded,0,Excluded,BOT
+2026,Cadillac,13,Monza,PER,BOT,20,19,18,19,Race and qualifying,51,PER,BOT
+2026,Cadillac,14,Madring,PER,BOT,19,20,DNF,18,Race excluded,0,Excluded,PER
+2026,Cadillac,15,Baku City Circuit,PER,BOT,20,22,14,DNF,Race excluded,0,Excluded,PER
+2026,Cadillac,16,Sepang International,PER,BOT,22,21,19,DNF,Race excluded,0,Excluded,BOT
+2026,Cadillac,17,Marina Bay,PER,BOT,20,21,17,19,Race and qualifying,59,PER,PER
+2026,Cadillac,18,Circuit of the Americas,PER,BOT,21,22,19,DNF,Race excluded,0,Excluded,PER
+2026,Cadillac,19,Hermanos Rodríguez,PER,BOT,20,21,16,DNF,Race excluded,0,Excluded,PER
+2026,Cadillac,20,Interlagos,PER,BOT,21,20,18,DNS,Race excluded,0,Excluded,BOT
+2026,Cadillac,21,Las Vegas Strip,PER,BOT,18,21,DNF,18,Race excluded,0,Excluded,PER
+2026,Cadillac,22,Lusail,PER,BOT,22,21,18,19,Race and qualifying,54,PER,BOT
+2026,Cadillac,23,Yas Marina,PER,BOT,22,21,19,DNF,Race excluded,0,Excluded,BOT
+2025,McLaren,1,Albert Park,NOR,PIA,1,2,1,9,Race and qualifying,57,NOR,NOR
+2025,McLaren,2,Shanghai International,NOR,PIA,3,1,2,1,Race and qualifying,56,PIA,PIA
+2025,McLaren,3,Suzuka,NOR,PIA,2,3,2,3,Race and qualifying,53,NOR,NOR
+2025,McLaren,4,Bahrain International,NOR,PIA,6,1,3,1,Race and qualifying,57,PIA,PIA
+2025,McLaren,5,Jeddah Corniche,NOR,PIA,10,2,4,1,Race and qualifying,50,PIA,PIA
+2025,McLaren,6,Miami International,NOR,PIA,2,4,2,1,Race and qualifying,57,PIA,NOR
+2025,McLaren,7,Imola,NOR,PIA,4,1,2,3,Race and qualifying,63,NOR,PIA
+2025,McLaren,8,Circuit de Monaco,NOR,PIA,1,3,1,3,Race and qualifying,78,NOR,NOR
+2025,McLaren,9,Barcelona-Catalunya,NOR,PIA,2,1,2,1,Race and qualifying,66,PIA,PIA
+2025,McLaren,10,Gilles Villeneuve,NOR,PIA,7,3,DNF,4,Race excluded,0,Excluded,PIA
+2025,McLaren,11,Red Bull Ring,NOR,PIA,1,3,1,2,Race and qualifying,70,NOR,NOR
+2025,McLaren,12,Silverstone,NOR,PIA,3,2,1,2,Race and qualifying,52,NOR,PIA
+2025,McLaren,13,Spa-Francorchamps,NOR,PIA,1,2,2,1,Race and qualifying,44,PIA,NOR
+2025,McLaren,14,Hungaroring,NOR,PIA,3,2,1,2,Race and qualifying,70,NOR,PIA
+2025,McLaren,15,Zandvoort,NOR,PIA,2,1,DNF,1,Race excluded,0,Excluded,PIA
+2025,McLaren,16,Monza,NOR,PIA,2,3,2,3,Race and qualifying,53,NOR,NOR
+2025,McLaren,17,Baku City Circuit,NOR,PIA,7,9,7,DNF,Race excluded,0,Excluded,NOR
+2025,McLaren,18,Marina Bay,NOR,PIA,5,3,3,4,Race and qualifying,62,NOR,PIA
+2025,McLaren,19,Circuit of the Americas,NOR,PIA,2,6,2,5,Race and qualifying,56,NOR,NOR
+2025,McLaren,20,Hermanos Rodríguez,NOR,PIA,1,8,1,5,Race and qualifying,71,NOR,NOR
+2025,McLaren,21,Interlagos,NOR,PIA,1,4,1,5,Race and qualifying,71,NOR,NOR
+2025,McLaren,22,Las Vegas Strip,NOR,PIA,1,5,DSQ,DSQ,Race excluded,0,Excluded,NOR
+2025,McLaren,23,Lusail,NOR,PIA,2,1,4,2,Race and qualifying,57,PIA,PIA
+2025,McLaren,24,Yas Marina,NOR,PIA,2,3,3,2,Race and qualifying,58,PIA,NOR
+2025,Mercedes,1,Albert Park,RUS,ANT,4,16,3,4,Race and qualifying,57,RUS,RUS
+2025,Mercedes,2,Shanghai International,RUS,ANT,2,8,3,6,Race and qualifying,56,RUS,RUS
+2025,Mercedes,3,Suzuka,RUS,ANT,5,6,5,6,Race and qualifying,53,RUS,RUS
+2025,Mercedes,4,Bahrain International,RUS,ANT,2,4,2,11,Race and qualifying,57,RUS,RUS
+2025,Mercedes,5,Jeddah Corniche,RUS,ANT,3,5,5,6,Race and qualifying,50,RUS,RUS
+2025,Mercedes,6,Miami International,RUS,ANT,5,3,3,6,Race and qualifying,57,RUS,ANT
+2025,Mercedes,7,Imola,RUS,ANT,3,13,7,DNF,Race excluded,0,Excluded,RUS
+2025,Mercedes,8,Circuit de Monaco,RUS,ANT,14,15,11,18,Race and qualifying,75,RUS,RUS
+2025,Mercedes,9,Barcelona-Catalunya,RUS,ANT,4,6,4,DNF,Race excluded,0,Excluded,RUS
+2025,Mercedes,10,Gilles Villeneuve,RUS,ANT,1,4,1,3,Race and qualifying,70,RUS,RUS
+2025,Mercedes,11,Red Bull Ring,RUS,ANT,5,9,5,DNF,Race excluded,0,Excluded,RUS
+2025,Mercedes,12,Silverstone,RUS,ANT,4,7,10,DNF,Race excluded,0,Excluded,RUS
+2025,Mercedes,13,Spa-Francorchamps,RUS,ANT,6,18,5,16,Race and qualifying,44,RUS,RUS
+2025,Mercedes,14,Hungaroring,RUS,ANT,4,15,3,10,Race and qualifying,69,RUS,RUS
+2025,Mercedes,15,Zandvoort,RUS,ANT,5,11,4,16,Race and qualifying,72,RUS,RUS
+2025,Mercedes,16,Monza,RUS,ANT,6,7,5,9,Race and qualifying,53,RUS,RUS
+2025,Mercedes,17,Baku City Circuit,RUS,ANT,5,4,2,4,Race and qualifying,51,RUS,ANT
+2025,Mercedes,18,Marina Bay,RUS,ANT,1,4,1,5,Race and qualifying,62,RUS,RUS
+2025,Mercedes,19,Circuit of the Americas,RUS,ANT,4,7,6,13,Race and qualifying,56,RUS,RUS
+2025,Mercedes,20,Hermanos Rodríguez,RUS,ANT,4,6,7,6,Race and qualifying,71,ANT,RUS
+2025,Mercedes,21,Interlagos,RUS,ANT,6,2,4,2,Race and qualifying,71,ANT,ANT
+2025,Mercedes,22,Las Vegas Strip,RUS,ANT,4,17,2,3,Race and qualifying,50,RUS,RUS
+2025,Mercedes,23,Lusail,RUS,ANT,4,5,6,5,Race and qualifying,57,ANT,RUS
+2025,Mercedes,24,Yas Marina,RUS,ANT,4,14,5,15,Race and qualifying,58,RUS,RUS
+2025,Red Bull Racing,1,Albert Park,VER,LAW,3,18,2,DNF,Race excluded,0,Excluded,VER
+2025,Red Bull Racing,2,Shanghai International,VER,LAW,4,20,4,12,Race and qualifying,56,VER,VER
+2025,Red Bull Racing,3,Suzuka,VER,TSU,1,15,1,12,Race and qualifying,53,VER,VER
+2025,Red Bull Racing,4,Bahrain International,VER,TSU,7,10,6,9,Race and qualifying,57,VER,VER
+2025,Red Bull Racing,5,Jeddah Corniche,VER,TSU,1,8,2,DNF,Race excluded,0,Excluded,VER
+2025,Red Bull Racing,6,Miami International,VER,TSU,1,10,4,10,Race and qualifying,57,VER,VER
+2025,Red Bull Racing,7,Imola,VER,TSU,2,NC,1,10,Race and qualifying,63,VER,Excluded
+2025,Red Bull Racing,8,Circuit de Monaco,VER,TSU,5,12,4,17,Race and qualifying,76,VER,VER
+2025,Red Bull Racing,9,Barcelona-Catalunya,VER,TSU,3,20,10,13,Race and qualifying,66,VER,VER
+2025,Red Bull Racing,10,Gilles Villeneuve,VER,TSU,2,11,2,12,Race and qualifying,69,VER,VER
+2025,Red Bull Racing,11,Red Bull Ring,VER,TSU,7,18,DNF,16,Race excluded,0,Excluded,VER
+2025,Red Bull Racing,12,Silverstone,VER,TSU,1,12,5,15,Race and qualifying,51,VER,VER
+2025,Red Bull Racing,13,Spa-Francorchamps,VER,TSU,4,7,4,13,Race and qualifying,44,VER,VER
+2025,Red Bull Racing,14,Hungaroring,VER,TSU,8,16,9,17,Race and qualifying,69,VER,VER
+2025,Red Bull Racing,15,Zandvoort,VER,TSU,3,12,2,9,Race and qualifying,72,VER,VER
+2025,Red Bull Racing,16,Monza,VER,TSU,1,10,1,13,Race and qualifying,53,VER,VER
+2025,Red Bull Racing,17,Baku City Circuit,VER,TSU,1,6,1,6,Race and qualifying,51,VER,VER
+2025,Red Bull Racing,18,Marina Bay,VER,TSU,2,13,2,12,Race and qualifying,61,VER,VER
+2025,Red Bull Racing,19,Circuit of the Americas,VER,TSU,1,13,1,7,Race and qualifying,56,VER,VER
+2025,Red Bull Racing,20,Hermanos Rodríguez,VER,TSU,5,11,3,11,Race and qualifying,71,VER,VER
+2025,Red Bull Racing,21,Interlagos,VER,TSU,16,19,3,17,Race and qualifying,71,VER,VER
+2025,Red Bull Racing,22,Las Vegas Strip,VER,TSU,2,19,1,12,Race and qualifying,50,VER,VER
+2025,Red Bull Racing,23,Lusail,VER,TSU,3,16,1,10,Race and qualifying,57,VER,VER
+2025,Red Bull Racing,24,Yas Marina,VER,TSU,1,10,1,14,Race and qualifying,58,VER,VER
+2025,Ferrari,1,Albert Park,LEC,HAM,7,8,8,10,Race and qualifying,57,LEC,LEC
+2025,Ferrari,2,Shanghai International,LEC,HAM,6,5,DSQ,DSQ,Race excluded,0,Excluded,HAM
+2025,Ferrari,3,Suzuka,LEC,HAM,4,8,4,7,Race and qualifying,53,LEC,LEC
+2025,Ferrari,4,Bahrain International,LEC,HAM,3,9,4,5,Race and qualifying,57,LEC,LEC
+2025,Ferrari,5,Jeddah Corniche,LEC,HAM,4,7,3,7,Race and qualifying,50,LEC,LEC
+2025,Ferrari,6,Miami International,LEC,HAM,8,12,7,8,Race and qualifying,57,LEC,LEC
+2025,Ferrari,7,Imola,LEC,HAM,11,12,6,4,Race and qualifying,63,HAM,LEC
+2025,Ferrari,8,Circuit de Monaco,LEC,HAM,2,4,2,5,Race and qualifying,78,LEC,LEC
+2025,Ferrari,9,Barcelona-Catalunya,LEC,HAM,7,5,3,6,Race and qualifying,66,LEC,HAM
+2025,Ferrari,10,Gilles Villeneuve,LEC,HAM,8,5,5,6,Race and qualifying,70,LEC,HAM
+2025,Ferrari,11,Red Bull Ring,LEC,HAM,2,4,3,4,Race and qualifying,70,LEC,LEC
+2025,Ferrari,12,Silverstone,LEC,HAM,6,5,14,4,Race and qualifying,52,HAM,HAM
+2025,Ferrari,13,Spa-Francorchamps,LEC,HAM,3,16,3,7,Race and qualifying,44,LEC,LEC
+2025,Ferrari,14,Hungaroring,LEC,HAM,1,12,4,12,Race and qualifying,69,LEC,LEC
+2025,Ferrari,15,Zandvoort,LEC,HAM,6,7,DNF,DNF,Race excluded,0,Excluded,LEC
+2025,Ferrari,16,Monza,LEC,HAM,4,5,4,6,Race and qualifying,53,LEC,LEC
+2025,Ferrari,17,Baku City Circuit,LEC,HAM,10,12,9,8,Race and qualifying,51,HAM,LEC
+2025,Ferrari,18,Marina Bay,LEC,HAM,7,6,6,8,Race and qualifying,62,LEC,HAM
+2025,Ferrari,19,Circuit of the Americas,LEC,HAM,3,5,3,4,Race and qualifying,56,LEC,LEC
+2025,Ferrari,20,Hermanos Rodríguez,LEC,HAM,2,3,2,8,Race and qualifying,71,LEC,LEC
+2025,Ferrari,21,Interlagos,LEC,HAM,3,13,DNF,DNF,Race excluded,0,Excluded,LEC
+2025,Ferrari,22,Las Vegas Strip,LEC,HAM,9,20,4,8,Race and qualifying,50,LEC,LEC
+2025,Ferrari,23,Lusail,LEC,HAM,10,18,8,12,Race and qualifying,57,LEC,LEC
+2025,Ferrari,24,Yas Marina,LEC,HAM,5,16,4,8,Race and qualifying,58,LEC,LEC
+2025,Williams,1,Albert Park,ALB,SAI,6,10,5,DNF,Race excluded,0,Excluded,ALB
+2025,Williams,2,Shanghai International,ALB,SAI,10,15,7,10,Race and qualifying,56,ALB,ALB
+2025,Williams,3,Suzuka,ALB,SAI,9,12,9,14,Race and qualifying,53,ALB,ALB
+2025,Williams,4,Bahrain International,ALB,SAI,15,8,12,DNF,Race excluded,0,Excluded,SAI
+2025,Williams,5,Jeddah Corniche,ALB,SAI,11,6,9,8,Race and qualifying,50,SAI,SAI
+2025,Williams,6,Miami International,ALB,SAI,7,6,5,9,Race and qualifying,57,ALB,SAI
+2025,Williams,7,Imola,ALB,SAI,7,6,5,8,Race and qualifying,63,ALB,SAI
+2025,Williams,8,Circuit de Monaco,ALB,SAI,10,11,9,10,Race and qualifying,76,ALB,ALB
+2025,Williams,9,Barcelona-Catalunya,ALB,SAI,11,18,DNF,14,Race excluded,0,Excluded,ALB
+2025,Williams,10,Gilles Villeneuve,ALB,SAI,10,17,DNF,10,Race excluded,0,Excluded,ALB
+2025,Williams,11,Red Bull Ring,ALB,SAI,12,19,DNF,DNS,Race excluded,0,Excluded,ALB
+2025,Williams,12,Silverstone,ALB,SAI,14,11,8,12,Race and qualifying,52,ALB,SAI
+2025,Williams,13,Spa-Francorchamps,ALB,SAI,5,15,6,18,Race and qualifying,44,ALB,ALB
+2025,Williams,14,Hungaroring,ALB,SAI,20,13,15,14,Race and qualifying,69,SAI,SAI
+2025,Williams,15,Zandvoort,ALB,SAI,15,9,5,13,Race and qualifying,72,ALB,SAI
+2025,Williams,16,Monza,ALB,SAI,14,13,7,11,Race and qualifying,53,ALB,SAI
+2025,Williams,17,Baku City Circuit,ALB,SAI,19,2,13,3,Race and qualifying,51,SAI,SAI
+2025,Williams,18,Marina Bay,ALB,SAI,DQ,DQ,14,10,Race and qualifying,61,SAI,Excluded
+2025,Williams,19,Circuit of the Americas,ALB,SAI,19,9,14,DNF,Race excluded,0,Excluded,SAI
+2025,Williams,20,Hermanos Rodríguez,ALB,SAI,17,7,12,DNF,Race excluded,0,Excluded,SAI
+2025,Williams,21,Interlagos,ALB,SAI,12,15,11,13,Race and qualifying,71,ALB,ALB
+2025,Williams,22,Las Vegas Strip,ALB,SAI,16,3,DNF,5,Race excluded,0,Excluded,SAI
+2025,Williams,23,Lusail,ALB,SAI,15,7,11,3,Race and qualifying,57,SAI,SAI
+2025,Williams,24,Yas Marina,ALB,SAI,17,12,16,13,Race and qualifying,58,SAI,SAI
+2025,Racing Bulls,1,Albert Park,HAD,TSU,11,5,DNS,12,Race excluded,0,Excluded,TSU
+2025,Racing Bulls,2,Shanghai International,HAD,TSU,7,9,11,16,Race and qualifying,55,HAD,HAD
+2025,Racing Bulls,3,Suzuka,HAD,LAW,7,14,8,17,Race and qualifying,53,HAD,HAD
+2025,Racing Bulls,4,Bahrain International,HAD,LAW,12,17,13,16,Race and qualifying,57,HAD,HAD
+2025,Racing Bulls,5,Jeddah Corniche,HAD,LAW,14,12,10,12,Race and qualifying,50,HAD,LAW
+2025,Racing Bulls,6,Miami International,HAD,LAW,11,15,11,DNF,Race excluded,0,Excluded,HAD
+2025,Racing Bulls,7,Imola,HAD,LAW,9,16,9,14,Race and qualifying,63,HAD,HAD
+2025,Racing Bulls,8,Circuit de Monaco,HAD,LAW,6,9,6,8,Race and qualifying,77,HAD,HAD
+2025,Racing Bulls,9,Barcelona-Catalunya,HAD,LAW,9,13,7,11,Race and qualifying,66,HAD,HAD
+2025,Racing Bulls,10,Gilles Villeneuve,HAD,LAW,9,19,16,DNF,Race excluded,0,Excluded,HAD
+2025,Racing Bulls,11,Red Bull Ring,HAD,LAW,13,6,12,6,Race and qualifying,69,LAW,LAW
+2025,Racing Bulls,12,Silverstone,HAD,LAW,13,16,DNF,DNF,Race excluded,0,Excluded,HAD
+2025,Racing Bulls,13,Spa-Francorchamps,HAD,LAW,8,9,20,8,Race and qualifying,43,LAW,HAD
+2025,Racing Bulls,14,Hungaroring,HAD,LAW,10,9,11,8,Race and qualifying,69,LAW,LAW
+2025,Racing Bulls,15,Zandvoort,HAD,LAW,4,8,3,12,Race and qualifying,72,HAD,HAD
+2025,Racing Bulls,16,Monza,HAD,LAW,16,20,10,14,Race and qualifying,53,HAD,HAD
+2025,Racing Bulls,17,Baku City Circuit,HAD,LAW,8,3,10,5,Race and qualifying,51,LAW,LAW
+2025,Racing Bulls,18,Marina Bay,HAD,LAW,8,12,11,15,Race and qualifying,61,HAD,HAD
+2025,Racing Bulls,19,Circuit of the Americas,HAD,LAW,NC,12,16,11,Race and qualifying,56,LAW,Excluded
+2025,Racing Bulls,20,Hermanos Rodríguez,HAD,LAW,9,15,13,DNF,Race excluded,0,Excluded,HAD
+2025,Racing Bulls,21,Interlagos,HAD,LAW,5,7,8,7,Race and qualifying,71,LAW,HAD
+2025,Racing Bulls,22,Las Vegas Strip,HAD,LAW,8,6,6,14,Race and qualifying,49,HAD,LAW
+2025,Racing Bulls,23,Lusail,HAD,LAW,6,12,DNF,9,Race excluded,0,Excluded,HAD
+2025,Racing Bulls,24,Yas Marina,HAD,LAW,9,13,17,18,Race and qualifying,57,HAD,HAD
+2025,Aston Martin,1,Albert Park,ALO,STR,12,13,DNF,6,Race excluded,0,Excluded,ALO
+2025,Aston Martin,2,Shanghai International,ALO,STR,13,14,DNF,9,Race excluded,0,Excluded,ALO
+2025,Aston Martin,3,Suzuka,ALO,STR,13,20,11,20,Race and qualifying,52,ALO,ALO
+2025,Aston Martin,4,Bahrain International,ALO,STR,13,19,15,17,Race and qualifying,57,ALO,ALO
+2025,Aston Martin,5,Jeddah Corniche,ALO,STR,13,16,11,16,Race and qualifying,49,ALO,ALO
+2025,Aston Martin,6,Miami International,ALO,STR,17,19,15,16,Race and qualifying,56,ALO,ALO
+2025,Aston Martin,7,Imola,ALO,STR,5,8,11,15,Race and qualifying,63,ALO,ALO
+2025,Aston Martin,8,Circuit de Monaco,ALO,STR,7,19,DNF,15,Race excluded,0,Excluded,ALO
+2025,Aston Martin,9,Barcelona-Catalunya,ALO,STR,10,14,9,DNS,Race excluded,0,Excluded,ALO
+2025,Aston Martin,10,Gilles Villeneuve,ALO,STR,6,18,7,17,Race and qualifying,69,ALO,ALO
+2025,Aston Martin,11,Red Bull Ring,ALO,STR,11,16,7,14,Race and qualifying,69,ALO,ALO
+2025,Aston Martin,12,Silverstone,ALO,STR,9,18,9,7,Race and qualifying,52,STR,ALO
+2025,Aston Martin,13,Spa-Francorchamps,ALO,STR,19,20,17,14,Race and qualifying,44,STR,ALO
+2025,Aston Martin,14,Hungaroring,ALO,STR,5,6,5,7,Race and qualifying,70,ALO,ALO
+2025,Aston Martin,15,Zandvoort,ALO,STR,10,NC,8,7,Race and qualifying,72,STR,Excluded
+2025,Aston Martin,16,Monza,ALO,STR,9,17,DNF,18,Race excluded,0,Excluded,ALO
+2025,Aston Martin,17,Baku City Circuit,ALO,STR,11,14,15,17,Race and qualifying,51,ALO,ALO
+2025,Aston Martin,18,Marina Bay,ALO,STR,10,15,7,13,Race and qualifying,61,ALO,ALO
+2025,Aston Martin,19,Circuit of the Americas,ALO,STR,10,18,10,12,Race and qualifying,56,ALO,ALO
+2025,Aston Martin,20,Hermanos Rodríguez,ALO,STR,14,19,DNF,14,Race excluded,0,Excluded,ALO
+2025,Aston Martin,21,Interlagos,ALO,STR,11,14,14,16,Race and qualifying,71,ALO,ALO
+2025,Aston Martin,22,Las Vegas Strip,ALO,STR,7,12,11,DNF,Race excluded,0,Excluded,ALO
+2025,Aston Martin,23,Lusail,ALO,STR,8,19,7,DNF,Race excluded,0,Excluded,ALO
+2025,Aston Martin,24,Yas Marina,ALO,STR,6,15,6,10,Race and qualifying,58,ALO,ALO
+2025,Haas F1 Team,1,Albert Park,BEA,OCO,NC,19,14,13,Race and qualifying,57,OCO,Excluded
+2025,Haas F1 Team,2,Shanghai International,BEA,OCO,17,11,8,5,Race and qualifying,56,OCO,OCO
+2025,Haas F1 Team,3,Suzuka,BEA,OCO,10,18,10,18,Race and qualifying,53,BEA,BEA
+2025,Haas F1 Team,4,Bahrain International,BEA,OCO,20,14,10,8,Race and qualifying,57,OCO,OCO
+2025,Haas F1 Team,5,Jeddah Corniche,BEA,OCO,15,19,13,14,Race and qualifying,50,BEA,BEA
+2025,Haas F1 Team,6,Miami International,BEA,OCO,20,9,DNF,12,Race excluded,0,Excluded,OCO
+2025,Haas F1 Team,7,Imola,BEA,OCO,19,18,17,DNF,Race excluded,0,Excluded,OCO
+2025,Haas F1 Team,8,Circuit de Monaco,BEA,OCO,17,8,12,7,Race and qualifying,76,OCO,OCO
+2025,Haas F1 Team,9,Barcelona-Catalunya,BEA,OCO,15,17,17,16,Race and qualifying,66,OCO,BEA
+2025,Haas F1 Team,10,Gilles Villeneuve,BEA,OCO,14,15,11,9,Race and qualifying,69,OCO,BEA
+2025,Haas F1 Team,11,Red Bull Ring,BEA,OCO,15,17,11,10,Race and qualifying,69,OCO,BEA
+2025,Haas F1 Team,12,Silverstone,BEA,OCO,8,15,11,13,Race and qualifying,52,BEA,BEA
+2025,Haas F1 Team,13,Spa-Francorchamps,BEA,OCO,12,11,11,15,Race and qualifying,44,BEA,OCO
+2025,Haas F1 Team,14,Hungaroring,BEA,OCO,11,18,DNF,16,Race excluded,0,Excluded,BEA
+2025,Haas F1 Team,15,Zandvoort,BEA,OCO,19,18,6,10,Race and qualifying,72,BEA,OCO
+2025,Haas F1 Team,16,Monza,BEA,OCO,11,15,12,15,Race and qualifying,52,BEA,BEA
+2025,Haas F1 Team,17,Baku City Circuit,BEA,OCO,15,DQ,12,14,Race and qualifying,51,BEA,Excluded
+2025,Haas F1 Team,18,Marina Bay,BEA,OCO,9,17,9,18,Race and qualifying,61,BEA,BEA
+2025,Haas F1 Team,19,Circuit of the Americas,BEA,OCO,8,17,9,15,Race and qualifying,56,BEA,BEA
+2025,Haas F1 Team,20,Hermanos Rodríguez,BEA,OCO,10,12,4,9,Race and qualifying,71,BEA,BEA
+2025,Haas F1 Team,21,Interlagos,BEA,OCO,8,17,6,12,Race and qualifying,71,BEA,BEA
+2025,Haas F1 Team,22,Las Vegas Strip,BEA,OCO,14,13,10,9,Race and qualifying,50,OCO,OCO
+2025,Haas F1 Team,23,Lusail,BEA,OCO,13,17,DNF,15,Race excluded,0,Excluded,BEA
+2025,Haas F1 Team,24,Yas Marina,BEA,OCO,11,8,12,7,Race and qualifying,58,OCO,OCO
+2025,Kick Sauber,1,Albert Park,HUL,BOR,17,15,7,DNF,Race excluded,0,Excluded,BOR
+2025,Kick Sauber,2,Shanghai International,HUL,BOR,12,19,15,14,Race and qualifying,55,BOR,HUL
+2025,Kick Sauber,3,Suzuka,HUL,BOR,16,17,16,19,Race and qualifying,53,HUL,HUL
+2025,Kick Sauber,4,Bahrain International,HUL,BOR,16,18,DSQ,18,Race excluded,0,Excluded,HUL
+2025,Kick Sauber,5,Jeddah Corniche,HUL,BOR,18,20,15,18,Race and qualifying,49,HUL,HUL
+2025,Kick Sauber,6,Miami International,HUL,BOR,16,13,14,DNF,Race excluded,0,Excluded,BOR
+2025,Kick Sauber,7,Imola,HUL,BOR,17,14,12,18,Race and qualifying,63,HUL,BOR
+2025,Kick Sauber,8,Circuit de Monaco,HUL,BOR,13,16,16,14,Race and qualifying,76,BOR,HUL
+2025,Kick Sauber,9,Barcelona-Catalunya,HUL,BOR,16,12,5,12,Race and qualifying,66,HUL,BOR
+2025,Kick Sauber,10,Gilles Villeneuve,HUL,BOR,13,16,8,14,Race and qualifying,69,HUL,HUL
+2025,Kick Sauber,11,Red Bull Ring,HUL,BOR,20,8,9,8,Race and qualifying,69,BOR,BOR
+2025,Kick Sauber,12,Silverstone,HUL,BOR,19,17,3,DNF,Race excluded,0,Excluded,BOR
+2025,Kick Sauber,13,Spa-Francorchamps,HUL,BOR,14,10,12,9,Race and qualifying,44,BOR,BOR
+2025,Kick Sauber,14,Hungaroring,HUL,BOR,19,7,13,6,Race and qualifying,69,BOR,BOR
+2025,Kick Sauber,15,Zandvoort,HUL,BOR,17,13,14,15,Race and qualifying,72,HUL,BOR
+2025,Kick Sauber,16,Monza,HUL,BOR,12,8,DNS,8,Race excluded,0,Excluded,BOR
+2025,Kick Sauber,17,Baku City Circuit,HUL,BOR,17,13,16,11,Race and qualifying,51,BOR,BOR
+2025,Kick Sauber,18,Marina Bay,HUL,BOR,11,14,20,17,Race and qualifying,61,BOR,HUL
+2025,Kick Sauber,19,Circuit of the Americas,HUL,BOR,11,16,8,18,Race and qualifying,55,HUL,HUL
+2025,Kick Sauber,20,Hermanos Rodríguez,HUL,BOR,13,16,DNF,10,Race excluded,0,Excluded,HUL
+2025,Kick Sauber,21,Interlagos,HUL,BOR,10,—,9,DNF,Race excluded,0,Excluded,Excluded
+2025,Kick Sauber,22,Las Vegas Strip,HUL,BOR,11,18,7,DNF,Race excluded,0,Excluded,HUL
+2025,Kick Sauber,23,Lusail,HUL,BOR,11,14,DNF,13,Race excluded,0,Excluded,HUL
+2025,Kick Sauber,24,Yas Marina,HUL,BOR,18,7,9,11,Race and qualifying,58,HUL,BOR
+2025,Alpine,1,Albert Park,GAS,DOO,9,14,11,DNF,Race excluded,0,Excluded,GAS
+2025,Alpine,2,Shanghai International,GAS,DOO,16,18,DSQ,13,Race excluded,0,Excluded,GAS
+2025,Alpine,3,Suzuka,GAS,DOO,11,19,13,15,Race and qualifying,53,GAS,GAS
+2025,Alpine,4,Bahrain International,GAS,DOO,5,11,7,14,Race and qualifying,57,GAS,GAS
+2025,Alpine,5,Jeddah Corniche,GAS,DOO,9,17,DNF,17,Race excluded,0,Excluded,GAS
+2025,Alpine,6,Miami International,GAS,DOO,18,14,13,DNF,Race excluded,0,Excluded,DOO
+2025,Alpine,7,Imola,GAS,COL,10,15,13,16,Race and qualifying,63,GAS,GAS
+2025,Alpine,8,Circuit de Monaco,GAS,COL,18,20,DNF,13,Race excluded,0,Excluded,GAS
+2025,Alpine,9,Barcelona-Catalunya,GAS,COL,8,19,8,15,Race and qualifying,66,GAS,GAS
+2025,Alpine,10,Gilles Villeneuve,GAS,COL,20,12,15,13,Race and qualifying,69,COL,COL
+2025,Alpine,11,Red Bull Ring,GAS,COL,10,14,13,15,Race and qualifying,69,GAS,GAS
+2025,Alpine,12,Silverstone,GAS,COL,10,20,6,DNS,Race excluded,0,Excluded,GAS
+2025,Alpine,13,Spa-Francorchamps,GAS,COL,13,17,10,19,Race and qualifying,44,GAS,GAS
+2025,Alpine,14,Hungaroring,GAS,COL,17,14,19,18,Race and qualifying,69,COL,COL
+2025,Alpine,15,Zandvoort,GAS,COL,14,16,17,11,Race and qualifying,72,COL,GAS
+2025,Alpine,16,Monza,GAS,COL,19,18,16,17,Race and qualifying,52,GAS,COL
+2025,Alpine,17,Baku City Circuit,GAS,COL,18,16,18,19,Race and qualifying,50,GAS,COL
+2025,Alpine,18,Marina Bay,GAS,COL,18,16,19,16,Race and qualifying,61,COL,COL
+2025,Alpine,19,Circuit of the Americas,GAS,COL,14,15,19,17,Race and qualifying,55,COL,GAS
+2025,Alpine,20,Hermanos Rodríguez,GAS,COL,18,20,15,16,Race and qualifying,70,GAS,GAS
+2025,Alpine,21,Interlagos,GAS,COL,9,18,10,15,Race and qualifying,71,GAS,GAS
+2025,Alpine,22,Las Vegas Strip,GAS,COL,10,15,13,15,Race and qualifying,49,GAS,GAS
+2025,Alpine,23,Lusail,GAS,COL,9,20,16,14,Race and qualifying,56,COL,GAS
+2025,Alpine,24,Yas Marina,GAS,COL,19,20,19,20,Race and qualifying,57,GAS,GAS

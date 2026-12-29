@@ -1,0 +1,135 @@
+DEFINE
+MEASURE 'Race'[Laps compared] =
+    COUNTROWS('Race') + 0
+
+MEASURE 'Race'[D1 quicker] =
+    COUNTROWS(FILTER('Race', 'Race'[Delta] > 0)) + 0
+
+MEASURE 'Race'[D2 quicker] =
+    COUNTROWS(FILTER('Race', 'Race'[Delta] < 0)) + 0
+
+MEASURE 'Race'[D2 gain (s)] =
+    -DIVIDE(SUM('Race'[Delta]), 1000)
+
+MEASURE 'Race'[Gap at line (s)] =
+    VAR EndLap = MAX('Race'[Lap])
+    RETURN IF(HASONEVALUE('Race'[Year]) && HASONEVALUE('Race'[Track]) && HASONEVALUE('Race'[Team]), DIVIDE(CALCULATE(MAX('Race'[Gap]), 'Race'[Lap] = EndLap), 1000))
+
+MEASURE 'Race'[Lap advantage D1 (s)] =
+    DIVIDE(AVERAGE('Race'[Delta]), 1000)
+
+MEASURE 'Race'[Faster driver] =
+    VAR Diff = SUM('Race'[Delta])
+    RETURN IF(NOT ISBLANK(Diff), SWITCH(TRUE(), Diff > 0, "D1", Diff < 0, "D2", "Tie"))
+
+MEASURE 'Race'[D2 gain racing laps (s)] =
+    CALCULATE([D2 gain (s)], KEEPFILTERS('Race'[Event] = "Racing"))
+
+MEASURE 'Race'[D1 pace (s)] =
+    DIVIDE(AVERAGE('Race'[D1Time]), 1000)
+
+MEASURE 'Race'[D1 to first (s)] =
+    DIVIDE(AVERAGE('Race'[D1ToLead]), 1000)
+
+MEASURE 'Race'[D1 position] =
+    SELECTEDVALUE('Race'[D1Pos])
+
+MEASURE 'Race'[D2 pace (s)] =
+    DIVIDE(AVERAGE('Race'[D2Time]), 1000)
+
+MEASURE 'Race'[D2 to first (s)] =
+    DIVIDE(AVERAGE('Race'[D2ToLead]), 1000)
+
+MEASURE 'Race'[D2 position] =
+    SELECTEDVALUE('Race'[D2Pos])
+
+MEASURE 'Race'[Selected drivers] =
+    SELECTEDVALUE('Race'[Driver1], "D1") & " vs " & SELECTEDVALUE('Race'[Driver2], "D2")
+
+MEASURE 'Race'[Laps tied] =
+    COUNTROWS(FILTER('Race', 'Race'[Delta] == 0)) + 0
+
+MEASURE 'Intervals'[Lap (s)] =
+    DIVIDE(SELECTEDVALUE('Intervals'[Time]), 1000)
+
+MEASURE 'Intervals'[Front (s)] =
+    DIVIDE(SELECTEDVALUE('Intervals'[ToAhead]), 1000)
+
+MEASURE 'Intervals'[Rear (s)] =
+    DIVIDE(SELECTEDVALUE('Intervals'[ToBehind]), 1000)
+
+MEASURE 'Intervals'[Leader (s)] =
+    DIVIDE(SELECTEDVALUE('Intervals'[ToLead]), 1000)
+
+MEASURE 'Intervals'[Mean lap (s)] =
+    DIVIDE(AVERAGE('Intervals'[Time]), 1000)
+
+MEASURE 'Intervals'[Best lap (s)] =
+    DIVIDE(MIN('Intervals'[Time]), 1000)
+
+MEASURE 'Qualifying'[Sessions won D1] =
+    COUNTROWS(FILTER('Qualifying', 'Qualifying'[DeltaTime] > 0)) + 0
+
+MEASURE 'Qualifying'[Sessions won D2] =
+    COUNTROWS(FILTER('Qualifying', 'Qualifying'[DeltaTime] < 0)) + 0
+
+MEASURE 'Qualifying'[D1 lap (s)] =
+    DIVIDE(SELECTEDVALUE('Qualifying'[D1Time]), 1000)
+
+MEASURE 'Qualifying'[Lap margin (s)] =
+    IF(ISINSCOPE('Qualifying'[Track]) && NOT ISINSCOPE('Qualifying'[Session]), BLANK(), DIVIDE(AVERAGE('Qualifying'[DeltaTime]), 1000))
+
+MEASURE 'Qualifying'[D1 S1 (s)] =
+    DIVIDE(SELECTEDVALUE('Qualifying'[D1S1]), 1000)
+
+MEASURE 'Qualifying'[S1 margin (s)] =
+    IF(ISINSCOPE('Qualifying'[Track]) && NOT ISINSCOPE('Qualifying'[Session]), BLANK(), DIVIDE(AVERAGE('Qualifying'[DeltaS1]), 1000))
+
+MEASURE 'Qualifying'[D1 S2 (s)] =
+    DIVIDE(SELECTEDVALUE('Qualifying'[D1S2]), 1000)
+
+MEASURE 'Qualifying'[S2 margin (s)] =
+    IF(ISINSCOPE('Qualifying'[Track]) && NOT ISINSCOPE('Qualifying'[Session]), BLANK(), DIVIDE(AVERAGE('Qualifying'[DeltaS2]), 1000))
+
+MEASURE 'Qualifying'[D1 S3 (s)] =
+    DIVIDE(SELECTEDVALUE('Qualifying'[D1S3]), 1000)
+
+MEASURE 'Qualifying'[S3 margin (s)] =
+    IF(ISINSCOPE('Qualifying'[Track]) && NOT ISINSCOPE('Qualifying'[Session]), BLANK(), DIVIDE(AVERAGE('Qualifying'[DeltaS3]), 1000))
+
+MEASURE 'Qualifying'[D1 classified] =
+    VAR T = SELECTEDVALUE('Qualifying'[D1Time])
+    RETURN IF(NOT ISBLANK(T), FORMAT(INT(T / 60000), "0") & ":" & FORMAT(MOD(T, 60000) / 1000, "00.000"))
+
+MEASURE 'Qualifying'[D2 lap (s)] =
+    DIVIDE(SELECTEDVALUE('Qualifying'[D2Time]), 1000)
+
+MEASURE 'Qualifying'[D2 S1 (s)] =
+    DIVIDE(SELECTEDVALUE('Qualifying'[D2S1]), 1000)
+
+MEASURE 'Qualifying'[D2 S2 (s)] =
+    DIVIDE(SELECTEDVALUE('Qualifying'[D2S2]), 1000)
+
+MEASURE 'Qualifying'[D2 S3 (s)] =
+    DIVIDE(SELECTEDVALUE('Qualifying'[D2S3]), 1000)
+
+MEASURE 'Qualifying'[D2 classified] =
+    VAR T = SELECTEDVALUE('Qualifying'[D2Time])
+    RETURN IF(NOT ISBLANK(T), FORMAT(INT(T / 60000), "0") & ":" & FORMAT(MOD(T, 60000) / 1000, "00.000"))
+
+MEASURE 'Season'[D1 races ahead] =
+    COUNTROWS(FILTER('Season', 'Season'[RaceWinner] = 'Season'[Driver1])) + 0
+
+MEASURE 'Season'[D1 qualifying wins] =
+    COUNTROWS(FILTER('Season', 'Season'[QualWinner] = 'Season'[Driver1])) + 0
+
+MEASURE 'Season'[D2 races ahead] =
+    COUNTROWS(FILTER('Season', 'Season'[RaceWinner] = 'Season'[Driver2])) + 0
+
+MEASURE 'Season'[D2 qualifying wins] =
+    COUNTROWS(FILTER('Season', 'Season'[QualWinner] = 'Season'[Driver2])) + 0
+
+MEASURE 'Season'[Shared laps] =
+    SUM('Season'[Paired])
+
+EVALUATE VALUES('Season')

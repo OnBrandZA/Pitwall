@@ -1,0 +1,79 @@
+
+#home{display:flex;align-items:center;gap:8px;color:#d5dae3;border-color:#393f4a;padding:7px 13px;font-size:13px}
+#home:hover{color:white}header .wrap{gap:28px}#year{margin-left:auto;color:var(--muted);letter-spacing:1.7px;font-weight:700;font-size:11px}
+#flags{display:grid;grid-template-columns:repeat(var(--rounds,23),minmax(0,1fr));gap:4px;padding:15px 0 13px;border-bottom:1px solid var(--line)}
+.flag{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;border-radius:7px;padding:7px 0 6px;font:700 11px var(--mono);letter-spacing:.5px;color:#adb5c2}
+.flag img{width:70%;max-width:39px;aspect-ratio:1.56;object-fit:fill;border-radius:3px;box-shadow:0 0 0 1px #fff2;transition:transform .17s}
+.flag:hover img{transform:translateY(-2px) scale(1.09)}
+.flag[aria-pressed=true]{color:white;background:#332228;border:1px solid #df555e}
+#landing{max-width:1040px;margin:clamp(18px,3vh,38px) auto 36px}
+.intro{margin-bottom:20px;min-height:75px;align-items:center}
+.intro h1{font-size:clamp(29px,3vw,39px);margin:4px 0;letter-spacing:-1.2px}
+#teamGrid{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(12px,1.9vh,20px)}
+.team,.team:hover{grid-column:span 2;display:grid;grid-template-columns:1fr 1.65fr 1fr;grid-template-rows:1fr auto;height:clamp(108px,15vh,158px);position:relative;align-items:start;justify-items:center;padding:14px 17px 13px;
+background:radial-gradient(ellipse at 50% -15%,color-mix(in srgb,var(--team) 23%,transparent),transparent 88%),linear-gradient(115deg,#1d2129,#171a20);border:1px solid color-mix(in srgb,var(--team) 29%,#30343d);border-radius:12px;transition:filter .22s,opacity .24s,transform .22s,border-color .22s,box-shadow .22s}
+.team:nth-child(10){grid-column:2/span 2}
+.team img{height:clamp(53px,8vh,88px);width:100%;object-fit:contain;align-self:center;filter:drop-shadow(0 4px 7px #0003)}
+.team .rk{font:italic 800 20px Arial;justify-self:start;letter-spacing:-1px;color:#d7dee8}
+.team .pts{justify-self:end;font:600 13px var(--mono);color:#e0e6ed;padding-top:4px}
+.pts small{font:700 9px "Segoe UI";letter-spacing:.5px}
+.tname{grid-column:1/-1;font-weight:650;font-size:15px;letter-spacing:.1px}
+.team[aria-pressed=true]:hover{border-color:#ffed9b}#teamGrid.picked .team[aria-pressed=false] img{filter:brightness(1.45)}.team:before{content:"";position:absolute;top:-1px;left:36%;right:36%;height:3px;background:var(--team);border-radius:5px}
+.team:hover{transform:translateY(-2px);border-color:var(--team)}
+#teamGrid.picked .team[aria-pressed=false]{filter:grayscale(1);opacity:.52}
+#teamGrid.picked .team[aria-pressed=false]:hover{opacity:.86}
+.team[aria-pressed=true]{border-color:#ffed9b;outline:1px solid #ffed9b;filter:saturate(1.55) brightness(1.17);box-shadow:0 7px 22px #0006,0 0 20px #f7dd651a;z-index:2;transform:scale(1.035);animation:pop .33s ease-out}
+@keyframes pop{0%{transform:scale(1)}62%{transform:scale(1.058)}100%{transform:scale(1.035)}}
+#selection{display:flex;align-items:center;gap:20px;text-align:right;max-width:60%;color:#bec7d4;font-size:14px}
+#selection button{background:#f2df87;color:#1c1e24}
+.compare{display:flex;align-items:center;gap:18px}
+.compare div{font:700 21px var(--mono);text-align:center}
+.compare small{display:block;font:600 12px 'Segoe UI';margin-bottom:4px}
+#result{margin:0 0 14px;color:#d3dbe7;font-size:14px;background:#212630;padding:11px 16px;border-radius:8px;border-left:3px solid var(--gold)}
+#result:empty{display:none}
+.track strong{font-size:clamp(15px,1.4vw,19px)}
+.tag{max-width:68%;white-space:normal}
+#inspect .tag{font-size:10px}
+#qGraph .sector{gap:5px}
+#teamHint{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;margin-top:18px;font-size:12px;color:var(--muted)}
+#teamHint a{color:inherit}
+#flags .flag:focus-visible{outline-offset:0}
+#solo{margin:10px 0}
+@media(max-width:1100px){#flags{gap:2px}.flag img{width:80%}header .wrap{gap:17px}}
+@media(max-width:925px){#flags{grid-template-columns:repeat(12,1fr);padding:8px 0}.flag{gap:4px;padding:5px 0}.flag img{max-width:35px}.team{padding:12px}.team .rk{font-size:16px}.team .pts{font-size:11px}header .wrap{gap:12px}#home{padding:6px 9px}.intro{margin-bottom:15px}.compare{gap:10px}#selection{gap:10px}.team img{max-height:72px}}
+@media(max-width:680px){#flags{grid-template-columns:repeat(8,1fr)}.flag img{max-width:32px}.flag{font-size:10px;letter-spacing:0}.team{grid-template-columns:1fr 1fr;height:105px;padding:7px 6px;border-radius:8px;grid-template-rows:auto 1fr auto}.team img{grid-row:2;grid-column:1/-1;height:47px}.team .rk{font-size:13px}.team .pts{grid-row:1;grid-column:2;font-size:10px;padding-top:1px}.pts small{display:none}.tname{font-size:clamp(10px,2.5vw,13px);white-space:normal;line-height:1.2}.team[aria-pressed=true]:hover{border-color:#ffed9b}#teamGrid.picked .team[aria-pressed=false] img{filter:brightness(1.45)}.team:before{height:2px}#teamGrid{gap:9px}#selection{max-width:100%;font-size:12px;text-align:left;justify-content:space-between;width:100%;min-height:36px}.compare div{font-size:15px}.compare small{font-size:10px}.intro{gap:3px}.intro h1{margin-bottom:0}#year{font-size:10px;letter-spacing:1px}header .wrap{gap:9px;padding-bottom:0}header .wrap:has(#year:not([hidden])){padding-bottom:12px}#download{font-size:12px;padding:7px}#home{font-size:12px}#year{max-width:50%}.hero:after{content:attr(data-caption)}.note{font-size:13px}.track{display:none}#landing{margin-top:16px}}
+@media(prefers-reduced-motion:reduce){.team,.flag img,.team[aria-pressed=true]{animation:none;transition:none}}
+
+#overview{margin-top:24px}#overview tr[data-r]{cursor:pointer}#overview button{padding:2px 5px;color:#d8e1eb}#overview .scroll{max-height:75vh}
+
+#teamWarning{width:min(390px,90vw);border:1px solid #414651;border-top:3px solid #ffdf82;border-radius:13px;color:var(--fg);background:var(--surface);padding:24px;box-shadow:0 20px 80px #0009}
+#teamWarning::backdrop{background:#07090dcc}
+#teamWarning p{margin:8px 0 20px;color:var(--muted)}
+#teamWarning button{display:block;margin-left:auto;background:#ffdf82;color:#181b21}
+#teamSwitch{color:var(--first);max-width:165px}
+#solo{flex-direction:column;align-items:start;gap:6px}
+#landingTitle span.d1,#landingTitle span.d2{font-size:1em;font-weight:800;letter-spacing:-1.3px}
+#lineup{font:bold italic .74em 'Segoe UI',Arial;color:var(--second);vertical-align:middle;max-width:45%}
+.driverbox .driver{font-size:15px}
+#openFirst{min-width:75px}
+#selection{flex-wrap:wrap}
+.compare div{white-space:nowrap}
+#teamHint .d1,#teamHint .d2{font-weight:bold}
+@media(max-width:1040px){header .wrap{gap:8px;flex-wrap:wrap}header nav{gap:3px}#teamSwitch{max-width:130px}#selection{max-width:100%}}
+@media(max-width:1000px){header .wrap:has(#teamSwitch:not([hidden])){padding-top:11px}header nav{order:4;width:100%;justify-content:space-evenly}header nav button{padding-top:10px;padding-bottom:10px}}
+@media(max-width:590px){#teamSwitch{order:3;max-width:100%;width:100%;text-align:center}#landingTitle{font-size:clamp(21px,6.4vw,29px)}.hero h1{font-size:clamp(24px,7.4vw,33px)}.hero .keys{flex-wrap:wrap;gap:8px 13px}.key{font-size:11px}#home{margin-left:auto}#download{margin-left:0}#openFirst{font-size:11px;padding:8px}#selection{gap:7px}.compare{gap:7px}.compare div{font-size:14px}.compare small{font-size:10px}.intro{gap:10px}.track .map{display:none}}
+
+
+#lineup{max-width:none;padding:6px 9px}
+@media(max-width:590px){#lineup{font-size:16px;padding:5px;max-width:143px}}
+@media(max-width:370px){#lineup{font-size:14px}}
+#teamGrid.picked .team[data-name="Haas F1 Team"][aria-pressed=false] img{filter:grayscale(1) brightness(3)}
+
+.team:nth-child(10):last-child{grid-column:3/span 2}
+.seasonPick{display:flex;align-items:center;gap:10px;font-size:11px;text-transform:uppercase;letter-spacing:1.4px;font-weight:700;color:var(--muted)}
+#seasonSwitch{font:700 14px var(--mono);padding:8px 10px;border-radius:7px;color:#f5f7fa;background:#20242b;border:1px solid #444b57;cursor:pointer}
+#seasonSwitch:hover{border-color:#aeb6c3}
+@media(max-width:1160px){header .wrap{gap:12px}.seasonPick span{display:none}}
+@media(max-width:680px){#year{display:none}header .wrap:has(#year:not([hidden])) .seasonPick{margin-left:auto}}
+@media(max-width:590px){#download{font-size:0;gap:0;padding:7px}#seasonSwitch{padding:7px 5px}header .wrap{gap:7px}}
+@media(max-width:365px){.brand{font-size:16px}#home{padding:6px 4px}}
