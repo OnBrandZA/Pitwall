@@ -68,8 +68,9 @@ function visibility(landing){
 }
 function home(){
  stop();visibility(true);chooseTeam(team);
+ showSection(sectionIndex);
  [...flags.children].forEach(el=>el.setAttribute('aria-pressed',false));
- document.title='Pitwall · '+season.year+' constructors';
+
  window.scrollTo(0,0)
 }
 $('home').onclick=home;
@@ -103,7 +104,7 @@ function openRace(n){
  stop();
  const t=loadTeam(team);
  picker.selectedIndex=team;
- visibility(false);data=t.events[n-1];Q=data.qualifying;R=data.race.filter(r=>r.Delta!=null);
+ $('summaryPage').hidden=$('rankPage').hidden=true;visibility(false);data=t.events[n-1];Q=data.qualifying;R=data.race.filter(r=>r.Delta!=null);
  codes=data.drivers.map(d=>d.tag);names=data.drivers.map(d=>d.surname);
  document.querySelector('.hero h1').innerHTML=names[0]+' <span>vs</span> '+names[1];
  document.querySelector('.keys').innerHTML=data.drivers.map((d,i)=>'<span class="key"><b class="d'+(i+1)+'">'+d.num+'</b> '+d.name+'</span>').join('');
@@ -175,11 +176,12 @@ function overview(t,events){
   return '<tr data-r="'+e.n+'"><td><button>'+pad(e.n)+' &nbsp; '+e.track+' ↗</button></td><td>'+head(...codes)+'</td><td>'+head(...codes.map(c=>position(e.qFinish[c])))+'</td>'+qualifying+result+'</tr>'
  }).join('');
  $('overview').innerHTML='<h2>'+t.name+' · Round by round</h2><p class="hint">Head-to-head scores count pairs of classified results. Margins show the quicker driver in seconds. Mean pace excludes the start, pit laps and interruptions.</p><div class="scroll"><table><thead><tr><th>Open circuit</th><th>Drivers</th><th>Qualifying</th><th>Q1</th><th>Q2</th><th>Q3</th><th>Finish</th><th>Mean pace</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+
  $('overview').onclick=e=>{const row=e.target.closest('tr[data-r]');if(row)openRace(+row.dataset.r)}
 }
 function changeSeason(year){
  stop();
- team=null;data=null;R=[];Q=[];filtered=[];ranges=[];
+ rankRound=0;compound='';team=null;data=null;R=[];Q=[];filtered=[];ranges=[];
  season=seasons[year];
  $('seasonSwitch').value=String(year);
  flags.style.setProperty('--rounds',season.maps.length);
@@ -191,7 +193,7 @@ function changeSeason(year){
  teamGrid.innerHTML=season.teams.map(t=>'<button class="team" data-name="'+t.name+'" style="--team:'+t.color+'" aria-pressed="false" aria-label="'+t.name+', position '+t.rank+', '+t.points+' points"><span class="rk">'+pad(t.rank)+'</span><img alt="" src="'+t.logo+'"><span class="pts">'+t.points+' <small>PTS</small></span><span class="tname">'+t.name+'</span></button>').join('');
  picker.innerHTML=season.teams.map(t=>'<option style="color:'+t.color+';background-color:#181b21">'+t.name+'</option>').join('');
  [...teamGrid.children].forEach((el,i)=>el.onclick=()=>chooseTeam(team===i?null:i));
- [...flags.children].forEach((el,i)=>el.onclick=()=>{openRace(i+1)});
+ [...flags.children].forEach((el,i)=>el.onclick=()=>{if(sectionIndex===2){rankRound=i+1;rankings();return}const keep=sectionIndex===1||team!==null&&!$('detail').hidden&&view===3;openRace(i+1);if(team!==null&&keep)nav[3].click()});
  home()
 }
 $('seasonSwitch').onchange=e=>changeSeason(e.target.value);

@@ -2096,6 +2096,471 @@
             }
           }
         ]
+      },
+      {
+        "name": "Corners",
+        "columns": [
+          {
+            "name": "Year",
+            "dataType": "string",
+            "sourceColumn": "Year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Team",
+            "dataType": "string",
+            "sourceColumn": "Team",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Round",
+            "dataType": "int64",
+            "sourceColumn": "Round",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Track",
+            "dataType": "string",
+            "sourceColumn": "Track",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Driver1",
+            "dataType": "string",
+            "sourceColumn": "Driver1",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Driver2",
+            "dataType": "string",
+            "sourceColumn": "Driver2",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Session",
+            "dataType": "string",
+            "sourceColumn": "Session",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Zone",
+            "dataType": "int64",
+            "sourceColumn": "Zone",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Metres",
+            "dataType": "int64",
+            "sourceColumn": "Metres",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Band",
+            "dataType": "string",
+            "sourceColumn": "Band",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Speed1",
+            "dataType": "int64",
+            "sourceColumn": "Speed1",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Speed2",
+            "dataType": "int64",
+            "sourceColumn": "Speed2",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "D1 mean minimum km/h",
+            "expression": "AVERAGE('Corners'[Speed1])",
+            "formatString": "0.000"
+          },
+          {
+            "name": "D2 mean minimum km/h",
+            "expression": "AVERAGE('Corners'[Speed2])",
+            "formatString": "0.000"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Corners",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = #table(type table [Year=nullable text, Team=nullable text, Round=Int64.Type, Track=nullable text, Driver1=nullable text, Driver2=nullable text, Session=nullable text, Zone=Int64.Type, Metres=Int64.Type, Band=nullable text, Speed1=Int64.Type, Speed2=Int64.Type], {",
+                "    {\"2026\", \"Cadillac\", 1, \"Albert Park\", \"PER\", \"BOT\", \"Q1\", 1, 365, \"Medium\", 154, 145},",
+                "    {\"2026\", \"Cadillac\", 1, \"Albert Park\", \"PER\", \"BOT\", \"Q1\", 2, 1090, \"Low\", 94, 93},",
+                "    {\"2026\", \"Cadillac\", 1, \"Albert Park\", \"PER\", \"BOT\", \"Q1\", 3, 1215, \"Medium\", 147, 139},",
+                "    {\"2026\", \"Cadillac\", 1, \"Albert Park\", \"PER\", \"BOT\", \"Q1\", 4, 1430, \"High\", 228, 218},",
+                "    {\"2026\", \"Cadillac\", 1, \"Albert Park\", \"PER\", \"BOT\", \"Q1\", 5, 1850, \"High\", 192, 193},",
+                "    {\"2026\", \"Cadillac\", 1, \"Albert Park\", \"PER\", \"BOT\", \"Q1\", 6, 2125, \"High\", 272, 271},",
+                "    {\"2026\", \"Cadillac\", 1, \"Albert Park\", \"PER\", \"BOT\", \"Q1\", 7, 2740, \"High\", 318, 307},",
+                "    {\"2026\", \"Cadillac\", 1, \"Albert Park\", \"PER\", \"BOT\", \"Q1\", 8, 3370, \"High\", 211, 205},",
+                "    {\"2026\", \"Cadillac\", 1, \"Albert Park\", \"PER\", \"BOT\", \"Q1\", 9, 4100, \"Low\", 114, 108},",
+                "    {\"2026\", \"Cadillac\", 1, \"Albert Park\", \"PER\", \"BOT\", \"Q1\", 10, 4365, \"High\", 199, 200},",
+                "    {\"2026\", \"Cadillac\", 1, \"Albert Park\", \"PER\", \"BOT\", \"Q1\", 11, 4620, \"Low\", 92, 93},",
+                "    {\"2026\", \"Cadillac\", 3, \"Suzuka\", \"PER\", \"BOT\", \"Q1\", 1, 655, \"High\", 261, 272},",
+                "    {\"2026\", \"Cadillac\", 3, \"Suzuka\", \"PER\", \"BOT\", \"Q1\", 2, 830, \"Medium\", 155, 154},",
+                "    {\"2026\", \"Cadillac\", 3, \"Suzuka\", \"PER\", \"BOT\", \"Q1\", 4, 1320, \"High\", 191, 190},",
+                "    {\"2026\", \"Cadillac\", 3, \"Suzuka\", \"PER\", \"BOT\", \"Q1\", 5, 1550, \"Medium\", 159, 163},",
+                "    {\"2026\", \"Cadillac\", 3, \"Suzuka\", \"PER\", \"BOT\", \"Q1\", 6, 1700, \"High\", 209, 205},",
+                "    {\"2026\", \"Cadillac\", 3, \"Suzuka\", \"PER\", \"BOT\", \"Q1\", 8, 2240, \"High\", 230, 221},",
+                "    {\"2026\", \"Cadillac\", 3, \"Suzuka\", \"PER\", \"BOT\", \"Q1\", 10, 2725, \"High\", 227, 234},",
+                "    {\"2026\", \"Cadillac\", 3, \"Suzuka\", \"PER\", \"BOT\", \"Q1\", 11, 2895, \"Low\", 76, 76},",
+                "    {\"2026\", \"Cadillac\", 3, \"Suzuka\", \"PER\", \"BOT\", \"Q1\", 12, 3135, \"High\", 248, 238},",
+                "    {\"2026\", \"Cadillac\", 3, \"Suzuka\", \"PER\", \"BOT\", \"Q1\", 13, 3515, \"High\", 286, 289},",
+                "    {\"2026\", \"Cadillac\", 3, \"Suzuka\", \"PER\", \"BOT\", \"Q1\", 14, 3755, \"High\", 204, 199},",
+                "    {\"2026\", \"Cadillac\", 3, \"Suzuka\", \"PER\", \"BOT\", \"Q1\", 15, 3960, \"Medium\", 158, 152},",
+                "    {\"2026\", \"Cadillac\", 3, \"Suzuka\", \"PER\", \"BOT\", \"Q1\", 16, 4915, \"High\", 298, 299},",
+                "    {\"2026\", \"Cadillac\", 3, \"Suzuka\", \"PER\", \"BOT\", \"Q1\", 17, 5375, \"Low\", 89, 95},",
+                "    {\"2026\", \"Cadillac\", 3, \"Suzuka\", \"PER\", \"BOT\", \"Q1\", 18, 5605, \"High\", 179, 191},",
+                "    {\"2026\", \"Cadillac\", 4, \"Miami International\", \"PER\", \"BOT\", \"Q1\", 1, 395, \"Low\", 93, 89},",
+                "    {\"2026\", \"Cadillac\", 4, \"Miami International\", \"PER\", \"BOT\", \"Q1\", 2, 775, \"High\", 260, 260},",
+                "    {\"2026\", \"Cadillac\", 4, \"Miami International\", \"PER\", \"BOT\", \"Q1\", 3, 1120, \"High\", 242, 241},",
+                "    {\"2026\", \"Cadillac\", 4, \"Miami International\", \"PER\", \"BOT\", \"Q1\", 4, 1260, \"High\", 202, 207},",
+                "    {\"2026\", \"Cadillac\", 4, \"Miami International\", \"PER\", \"BOT\", \"Q1\", 5, 1415, \"High\", 215, 218},",
+                "    {\"2026\", \"Cadillac\", 4, \"Miami International\", \"PER\", \"BOT\", \"Q1\", 6, 1625, \"Medium\", 120, 118},",
+                "    {\"2026\", \"Cadillac\", 4, \"Miami International\", \"PER\", \"BOT\", \"Q1\", 9, 3415, \"Low\", 58, 85},",
+                "    {\"2026\", \"Cadillac\", 4, \"Miami International\", \"PER\", \"BOT\", \"Q1\", 10, 3520, \"Low\", 64, 73},",
+                "    {\"2026\", \"Cadillac\", 4, \"Miami International\", \"PER\", \"BOT\", \"Q1\", 11, 4845, \"Low\", 64, 70},",
+                "    {\"2026\", \"Cadillac\", 4, \"Miami International\", \"PER\", \"BOT\", \"Q1\", 12, 5195, \"High\", 264, 260},",
+                "    {\"2026\", \"Cadillac\", 5, \"Gilles Villeneuve\", \"PER\", \"BOT\", \"Q1\", 1, 315, \"Low\", 76, 67},",
+                "    {\"2026\", \"Cadillac\", 5, \"Gilles Villeneuve\", \"PER\", \"BOT\", \"Q1\", 2, 710, \"Medium\", 129, 124},",
+                "    {\"2026\", \"Cadillac\", 5, \"Gilles Villeneuve\", \"PER\", \"BOT\", \"Q1\", 3, 965, \"High\", 241, 235},",
+                "    {\"2026\", \"Cadillac\", 5, \"Gilles Villeneuve\", \"PER\", \"BOT\", \"Q1\", 4, 1230, \"Low\", 98, 98},",
+                "    {\"2026\", \"Cadillac\", 5, \"Gilles Villeneuve\", \"PER\", \"BOT\", \"Q1\", 5, 1975, \"Medium\", 122, 121},",
+                "    {\"2026\", \"Cadillac\", 5, \"Gilles Villeneuve\", \"PER\", \"BOT\", \"Q1\", 6, 2660, \"Low\", 59, 57},",
+                "    {\"2026\", \"Cadillac\", 5, \"Gilles Villeneuve\", \"PER\", \"BOT\", \"Q1\", 7, 3865, \"Medium\", 132, 119},",
+                "    {\"2026\", \"Cadillac\", 6, \"Circuit de Monaco\", \"PER\", \"BOT\", \"Q1\", 1, 185, \"Low\", 105, 103},",
+                "    {\"2026\", \"Cadillac\", 6, \"Circuit de Monaco\", \"PER\", \"BOT\", \"Q1\", 2, 770, \"Medium\", 149, 142},",
+                "    {\"2026\", \"Cadillac\", 6, \"Circuit de Monaco\", \"PER\", \"BOT\", \"Q1\", 3, 875, \"Medium\", 133, 132},",
+                "    {\"2026\", \"Cadillac\", 6, \"Circuit de Monaco\", \"PER\", \"BOT\", \"Q1\", 4, 1110, \"Low\", 72, 74},",
+                "    {\"2026\", \"Cadillac\", 6, \"Circuit de Monaco\", \"PER\", \"BOT\", \"Q1\", 5, 1230, \"Low\", 48, 46},",
+                "    {\"2026\", \"Cadillac\", 6, \"Circuit de Monaco\", \"PER\", \"BOT\", \"Q1\", 6, 1390, \"Low\", 80, 80},",
+                "    {\"2026\", \"Cadillac\", 6, \"Circuit de Monaco\", \"PER\", \"BOT\", \"Q1\", 7, 1690, \"High\", 259, 257},",
+                "    {\"2026\", \"Cadillac\", 6, \"Circuit de Monaco\", \"PER\", \"BOT\", \"Q1\", 8, 2075, \"Low\", 61, 68},",
+                "    {\"2026\", \"Cadillac\", 6, \"Circuit de Monaco\", \"PER\", \"BOT\", \"Q1\", 10, 2685, \"Low\", 119, 115},",
+                "    {\"2026\", \"Cadillac\", 6, \"Circuit de Monaco\", \"PER\", \"BOT\", \"Q1\", 11, 2865, \"Low\", 59, 61},",
+                "    {\"2026\", \"Cadillac\", 7, \"Barcelona-Catalunya\", \"PER\", \"BOT\", \"Q1\", 3, 1385, \"High\", 263, 266},",
+                "    {\"2026\", \"Cadillac\", 7, \"Barcelona-Catalunya\", \"PER\", \"BOT\", \"Q1\", 4, 1715, \"Medium\", 136, 137},",
+                "    {\"2026\", \"Cadillac\", 7, \"Barcelona-Catalunya\", \"PER\", \"BOT\", \"Q1\", 5, 2110, \"Low\", 96, 93},",
+                "    {\"2026\", \"Cadillac\", 7, \"Barcelona-Catalunya\", \"PER\", \"BOT\", \"Q1\", 6, 2330, \"High\", 234, 235},",
+                "    {\"2026\", \"Cadillac\", 7, \"Barcelona-Catalunya\", \"PER\", \"BOT\", \"Q1\", 7, 2540, \"Medium\", 137, 133},",
+                "    {\"2026\", \"Cadillac\", 7, \"Barcelona-Catalunya\", \"PER\", \"BOT\", \"Q1\", 8, 2905, \"High\", 218, 223},",
+                "    {\"2026\", \"Cadillac\", 7, \"Barcelona-Catalunya\", \"PER\", \"BOT\", \"Q1\", 9, 3500, \"Low\", 105, 100},",
+                "    {\"2026\", \"Cadillac\", 7, \"Barcelona-Catalunya\", \"PER\", \"BOT\", \"Q1\", 10, 3765, \"Low\", 116, 119},",
+                "    {\"2026\", \"Cadillac\", 7, \"Barcelona-Catalunya\", \"PER\", \"BOT\", \"Q1\", 11, 4015, \"High\", 238, 240},",
+                "    {\"2026\", \"Cadillac\", 7, \"Barcelona-Catalunya\", \"PER\", \"BOT\", \"Q1\", 12, 4325, \"High\", 230, 233},",
+                "    {\"2026\", \"Cadillac\", 9, \"Silverstone\", \"PER\", \"BOT\", \"Q1\", 1, 385, \"High\", 299, 298},",
+                "    {\"2026\", \"Cadillac\", 9, \"Silverstone\", \"PER\", \"BOT\", \"Q1\", 2, 625, \"High\", 273, 272},",
+                "    {\"2026\", \"Cadillac\", 9, \"Silverstone\", \"PER\", \"BOT\", \"Q1\", 3, 905, \"Low\", 107, 100},",
+                "    {\"2026\", \"Cadillac\", 9, \"Silverstone\", \"PER\", \"BOT\", \"Q1\", 4, 1035, \"Low\", 86, 86},",
+                "    {\"2026\", \"Cadillac\", 9, \"Silverstone\", \"PER\", \"BOT\", \"Q1\", 5, 2000, \"Medium\", 150, 153},",
+                "    {\"2026\", \"Cadillac\", 9, \"Silverstone\", \"PER\", \"BOT\", \"Q1\", 6, 2165, \"Low\", 108, 107},",
+                "    {\"2026\", \"Cadillac\", 9, \"Silverstone\", \"PER\", \"BOT\", \"Q1\", 7, 2520, \"High\", 281, 280},",
+                "    {\"2026\", \"Cadillac\", 9, \"Silverstone\", \"PER\", \"BOT\", \"Q1\", 8, 3125, \"High\", 254, 261},",
+                "    {\"2026\", \"Cadillac\", 9, \"Silverstone\", \"PER\", \"BOT\", \"Q1\", 9, 3680, \"High\", 268, 270},",
+                "    {\"2026\", \"Cadillac\", 9, \"Silverstone\", \"PER\", \"BOT\", \"Q1\", 10, 3840, \"High\", 228, 229},",
+                "    {\"2026\", \"Cadillac\", 9, \"Silverstone\", \"PER\", \"BOT\", \"Q1\", 11, 3980, \"Medium\", 195, 186},",
+                "    {\"2026\", \"Cadillac\", 9, \"Silverstone\", \"PER\", \"BOT\", \"Q1\", 12, 4140, \"High\", 233, 239},",
+                "    {\"2026\", \"Cadillac\", 9, \"Silverstone\", \"PER\", \"BOT\", \"Q1\", 13, 5020, \"High\", 202, 200},",
+                "    {\"2026\", \"Cadillac\", 9, \"Silverstone\", \"PER\", \"BOT\", \"Q1\", 14, 5480, \"Low\", 104, 98},",
+                "    {\"2026\", \"Cadillac\", 10, \"Spa-Francorchamps\", \"PER\", \"BOT\", \"Q1\", 1, 380, \"Low\", 81, 80},",
+                "    {\"2026\", \"Cadillac\", 10, \"Spa-Francorchamps\", \"PER\", \"BOT\", \"Q1\", 2, 1010, \"High\", 314, 315},",
+                "    {\"2026\", \"Cadillac\", 10, \"Spa-Francorchamps\", \"PER\", \"BOT\", \"Q1\", 3, 1190, \"High\", 291, 295},",
+                "    {\"2026\", \"Cadillac\", 10, \"Spa-Francorchamps\", \"PER\", \"BOT\", \"Q1\", 4, 2475, \"Medium\", 152, 144},",
+                "    {\"2026\", \"Cadillac\", 10, \"Spa-Francorchamps\", \"PER\", \"BOT\", \"Q1\", 5, 3040, \"Low\", 115, 117},",
+                "    {\"2026\", \"Cadillac\", 10, \"Spa-Francorchamps\", \"PER\", \"BOT\", \"Q1\", 6, 3820, \"High\", 258, 258},",
+                "    {\"2026\", \"Cadillac\", 10, \"Spa-Francorchamps\", \"PER\", \"BOT\", \"Q1\", 7, 3960, \"High\", 264, 265},",
+                "    {\"2026\", \"Cadillac\", 10, \"Spa-Francorchamps\", \"PER\", \"BOT\", \"Q1\", 8, 4510, \"Medium\", 158, 161},",
+                "    {\"2026\", \"Cadillac\", 10, \"Spa-Francorchamps\", \"PER\", \"BOT\", \"Q1\", 9, 4920, \"Medium\", 159, 165},",
+                "    {\"2026\", \"Cadillac\", 10, \"Spa-Francorchamps\", \"PER\", \"BOT\", \"Q1\", 10, 5125, \"High\", 244, 250},",
+                "    {\"2026\", \"Cadillac\", 10, \"Spa-Francorchamps\", \"PER\", \"BOT\", \"Q1\", 11, 6155, \"High\", 273, 278},",
+                "    {\"2026\", \"Cadillac\", 10, \"Spa-Francorchamps\", \"PER\", \"BOT\", \"Q1\", 12, 6750, \"Low\", 77, 76},",
+                "    {\"2026\", \"Cadillac\", 11, \"Hungaroring\", \"PER\", \"BOT\", \"Q1\", 1, 635, \"Low\", 88, 90},",
+                "    {\"2026\", \"Cadillac\", 11, \"Hungaroring\", \"PER\", \"BOT\", \"Q1\", 2, 1145, \"Low\", 111, 113},",
+                "    {\"2026\", \"Cadillac\", 11, \"Hungaroring\", \"PER\", \"BOT\", \"Q1\", 3, 1315, \"High\", 201, 205},",
+                "    {\"2026\", \"Cadillac\", 11, \"Hungaroring\", \"PER\", \"BOT\", \"Q1\", 4, 1820, \"High\", 208, 208},",
+                "    {\"2026\", \"Cadillac\", 11, \"Hungaroring\", \"PER\", \"BOT\", \"Q1\", 5, 2055, \"Medium\", 137, 137},",
+                "    {\"2026\", \"Cadillac\", 11, \"Hungaroring\", \"PER\", \"BOT\", \"Q1\", 6, 2370, \"Low\", 103, 105},",
+                "    {\"2026\", \"Cadillac\", 11, \"Hungaroring\", \"PER\", \"BOT\", \"Q1\", 7, 2595, \"Medium\", 153, 155},",
+                "    {\"2026\", \"Cadillac\", 11, \"Hungaroring\", \"PER\", \"BOT\", \"Q1\", 8, 2710, \"Medium\", 144, 145},",
+                "    {\"2026\", \"Cadillac\", 11, \"Hungaroring\", \"PER\", \"BOT\", \"Q1\", 9, 2915, \"High\", 233, 239},",
+                "    {\"2026\", \"Cadillac\", 11, \"Hungaroring\", \"PER\", \"BOT\", \"Q1\", 10, 3085, \"High\", 200, 206},",
+                "    {\"2026\", \"Cadillac\", 11, \"Hungaroring\", \"PER\", \"BOT\", \"Q1\", 11, 3515, \"Low\", 105, 106},",
+                "    {\"2026\", \"Cadillac\", 11, \"Hungaroring\", \"PER\", \"BOT\", \"Q1\", 12, 3780, \"Low\", 93, 94},",
+                "    {\"2026\", \"Cadillac\", 11, \"Hungaroring\", \"PER\", \"BOT\", \"Q1\", 13, 4055, \"Medium\", 128, 125},",
+                "    {\"2026\", \"Cadillac\", 12, \"Zandvoort\", \"PER\", \"BOT\", \"Q1\", 1, 355, \"Low\", 109, 105},",
+                "    {\"2026\", \"Cadillac\", 12, \"Zandvoort\", \"PER\", \"BOT\", \"Q1\", 2, 545, \"High\", 215, 213},",
+                "    {\"2026\", \"Cadillac\", 12, \"Zandvoort\", \"PER\", \"BOT\", \"Q1\", 3, 825, \"Medium\", 128, 122},",
+                "    {\"2026\", \"Cadillac\", 12, \"Zandvoort\", \"PER\", \"BOT\", \"Q1\", 4, 1230, \"High\", 285, 286},",
+                "    {\"2026\", \"Cadillac\", 12, \"Zandvoort\", \"PER\", \"BOT\", \"Q1\", 5, 1385, \"High\", 294, 293},",
+                "    {\"2026\", \"Cadillac\", 12, \"Zandvoort\", \"PER\", \"BOT\", \"Q1\", 6, 1690, \"High\", 235, 230},",
+                "    {\"2026\", \"Cadillac\", 12, \"Zandvoort\", \"PER\", \"BOT\", \"Q1\", 7, 1990, \"High\", 200, 195},",
+                "    {\"2026\", \"Cadillac\", 12, \"Zandvoort\", \"PER\", \"BOT\", \"Q1\", 8, 2255, \"Low\", 115, 116},",
+                "    {\"2026\", \"Cadillac\", 12, \"Zandvoort\", \"PER\", \"BOT\", \"Q1\", 9, 2500, \"Low\", 110, 112},",
+                "    {\"2026\", \"Cadillac\", 12, \"Zandvoort\", \"PER\", \"BOT\", \"Q1\", 10, 3145, \"Low\", 89, 97},",
+                "    {\"2026\", \"Cadillac\", 12, \"Zandvoort\", \"PER\", \"BOT\", \"Q1\", 11, 3480, \"Medium\", 170, 166},",
+                "    {\"2026\", \"Cadillac\", 13, \"Monza\", \"PER\", \"BOT\", \"Q1\", 1, 945, \"Low\", 71, 72},",
+                "    {\"2026\", \"Cadillac\", 13, \"Monza\", \"PER\", \"BOT\", \"Q1\", 2, 2120, \"Low\", 103, 105},",
+                "    {\"2026\", \"Cadillac\", 13, \"Monza\", \"PER\", \"BOT\", \"Q1\", 3, 2520, \"High\", 186, 186},",
+                "    {\"2026\", \"Cadillac\", 13, \"Monza\", \"PER\", \"BOT\", \"Q1\", 4, 2850, \"Medium\", 181, 177},",
+                "    {\"2026\", \"Cadillac\", 13, \"Monza\", \"PER\", \"BOT\", \"Q1\", 5, 3935, \"Medium\", 171, 172},",
+                "    {\"2026\", \"Cadillac\", 13, \"Monza\", \"PER\", \"BOT\", \"Q1\", 6, 4100, \"High\", 226, 222},",
+                "    {\"2026\", \"Cadillac\", 13, \"Monza\", \"PER\", \"BOT\", \"Q1\", 7, 5150, \"High\", 193, 196},",
+                "    {\"2026\", \"Cadillac\", 14, \"Madring\", \"PER\", \"BOT\", \"Q1\", 1, 490, \"Low\", 105, 104},",
+                "    {\"2026\", \"Cadillac\", 14, \"Madring\", \"PER\", \"BOT\", \"Q1\", 2, 1535, \"Low\", 108, 98},",
+                "    {\"2026\", \"Cadillac\", 14, \"Madring\", \"PER\", \"BOT\", \"Q1\", 3, 1900, \"Low\", 93, 86},",
+                "    {\"2026\", \"Cadillac\", 14, \"Madring\", \"PER\", \"BOT\", \"Q1\", 4, 2325, \"High\", 197, 187},",
+                "    {\"2026\", \"Cadillac\", 14, \"Madring\", \"PER\", \"BOT\", \"Q1\", 5, 2545, \"High\", 235, 231},",
+                "    {\"2026\", \"Cadillac\", 14, \"Madring\", \"PER\", \"BOT\", \"Q1\", 6, 2715, \"High\", 253, 243},",
+                "    {\"2026\", \"Cadillac\", 14, \"Madring\", \"PER\", \"BOT\", \"Q1\", 7, 3260, \"Medium\", 135, 137},",
+                "    {\"2026\", \"Cadillac\", 14, \"Madring\", \"PER\", \"BOT\", \"Q1\", 8, 3430, \"High\", 212, 212},",
+                "    {\"2026\", \"Cadillac\", 14, \"Madring\", \"PER\", \"BOT\", \"Q1\", 9, 3695, \"High\", 253, 253},",
+                "    {\"2026\", \"Cadillac\", 14, \"Madring\", \"PER\", \"BOT\", \"Q1\", 11, 4200, \"High\", 188, 191},",
+                "    {\"2026\", \"Cadillac\", 14, \"Madring\", \"PER\", \"BOT\", \"Q1\", 12, 4365, \"High\", 212, 206},",
+                "    {\"2026\", \"Cadillac\", 14, \"Madring\", \"PER\", \"BOT\", \"Q1\", 13, 4725, \"Low\", 76, 75},",
+                "    {\"2026\", \"Cadillac\", 14, \"Madring\", \"PER\", \"BOT\", \"Q1\", 14, 4875, \"Low\", 108, 103},",
+                "    {\"2026\", \"Cadillac\", 14, \"Madring\", \"PER\", \"BOT\", \"Q1\", 15, 5175, \"Medium\", 125, 118},",
+                "    {\"2026\", \"Cadillac\", 15, \"Baku City Circuit\", \"PER\", \"BOT\", \"Q1\", 1, 295, \"Low\", 112, 104},",
+                "    {\"2026\", \"Cadillac\", 15, \"Baku City Circuit\", \"PER\", \"BOT\", \"Q1\", 2, 635, \"Low\", 99, 91},",
+                "    {\"2026\", \"Cadillac\", 15, \"Baku City Circuit\", \"PER\", \"BOT\", \"Q1\", 3, 1495, \"Low\", 100, 92},",
+                "    {\"2026\", \"Cadillac\", 15, \"Baku City Circuit\", \"PER\", \"BOT\", \"Q1\", 4, 1725, \"Low\", 86, 80},",
+                "    {\"2026\", \"Cadillac\", 15, \"Baku City Circuit\", \"PER\", \"BOT\", \"Q1\", 5, 2110, \"Low\", 86, 90},",
+                "    {\"2026\", \"Cadillac\", 15, \"Baku City Circuit\", \"PER\", \"BOT\", \"Q1\", 6, 2510, \"Low\", 67, 68},",
+                "    {\"2026\", \"Cadillac\", 15, \"Baku City Circuit\", \"PER\", \"BOT\", \"Q1\", 7, 2805, \"Low\", 88, 93},",
+                "    {\"2026\", \"Cadillac\", 15, \"Baku City Circuit\", \"PER\", \"BOT\", \"Q1\", 8, 3250, \"High\", 271, 265},",
+                "    {\"2026\", \"Cadillac\", 15, \"Baku City Circuit\", \"PER\", \"BOT\", \"Q1\", 9, 3710, \"Low\", 89, 89},",
+                "    {\"2026\", \"Cadillac\", 15, \"Baku City Circuit\", \"PER\", \"BOT\", \"Q1\", 10, 4060, \"Low\", 122, 116},",
+                "    {\"2026\", \"Cadillac\", 15, \"Baku City Circuit\", \"PER\", \"BOT\", \"Q1\", 11, 4510, \"High\", 285, 279},",
+                "    {\"2026\", \"Cadillac\", 15, \"Baku City Circuit\", \"PER\", \"BOT\", \"Q1\", 12, 4645, \"High\", 289, 286},",
+                "    {\"2026\", \"Cadillac\", 16, \"Sepang International\", \"PER\", \"BOT\", \"Q1\", 1, 655, \"Low\", 69, 71},",
+                "    {\"2026\", \"Cadillac\", 16, \"Sepang International\", \"PER\", \"BOT\", \"Q1\", 2, 755, \"Low\", 77, 77},",
+                "    {\"2026\", \"Cadillac\", 16, \"Sepang International\", \"PER\", \"BOT\", \"Q1\", 3, 1040, \"High\", 246, 249},",
+                "    {\"2026\", \"Cadillac\", 16, \"Sepang International\", \"PER\", \"BOT\", \"Q1\", 4, 1550, \"Low\", 98, 103},",
+                "    {\"2026\", \"Cadillac\", 16, \"Sepang International\", \"PER\", \"BOT\", \"Q1\", 5, 1945, \"High\", 233, 232},",
+                "    {\"2026\", \"Cadillac\", 16, \"Sepang International\", \"PER\", \"BOT\", \"Q1\", 6, 2110, \"High\", 227, 228},",
+                "    {\"2026\", \"Cadillac\", 16, \"Sepang International\", \"PER\", \"BOT\", \"Q1\", 7, 2555, \"Medium\", 179, 181},",
+                "    {\"2026\", \"Cadillac\", 16, \"Sepang International\", \"PER\", \"BOT\", \"Q1\", 8, 3115, \"Low\", 75, 75},",
+                "    {\"2026\", \"Cadillac\", 16, \"Sepang International\", \"PER\", \"BOT\", \"Q1\", 9, 3460, \"Medium\", 147, 145},",
+                "    {\"2026\", \"Cadillac\", 16, \"Sepang International\", \"PER\", \"BOT\", \"Q1\", 10, 3775, \"High\", 251, 255},",
+                "    {\"2026\", \"Cadillac\", 16, \"Sepang International\", \"PER\", \"BOT\", \"Q1\", 11, 4155, \"Low\", 100, 105},",
+                "    {\"2026\", \"Cadillac\", 16, \"Sepang International\", \"PER\", \"BOT\", \"Q1\", 12, 5090, \"Low\", 80, 79},",
+                "    {\"2026\", \"Cadillac\", 17, \"Marina Bay\", \"PER\", \"BOT\", \"Q1\", 1, 415, \"Medium\", 130, 123},",
+                "    {\"2026\", \"Cadillac\", 17, \"Marina Bay\", \"PER\", \"BOT\", \"Q1\", 2, 550, \"Low\", 85, 86},",
+                "    {\"2026\", \"Cadillac\", 17, \"Marina Bay\", \"PER\", \"BOT\", \"Q1\", 3, 950, \"Medium\", 139, 134},",
+                "    {\"2026\", \"Cadillac\", 17, \"Marina Bay\", \"PER\", \"BOT\", \"Q1\", 4, 1775, \"Low\", 118, 109},",
+                "    {\"2026\", \"Cadillac\", 17, \"Marina Bay\", \"PER\", \"BOT\", \"Q1\", 5, 1985, \"Low\", 76, 79},",
+                "    {\"2026\", \"Cadillac\", 17, \"Marina Bay\", \"PER\", \"BOT\", \"Q1\", 6, 2175, \"Medium\", 128, 125},",
+                "    {\"2026\", \"Cadillac\", 17, \"Marina Bay\", \"PER\", \"BOT\", \"Q1\", 7, 2615, \"Medium\", 131, 126},",
+                "    {\"2026\", \"Cadillac\", 17, \"Marina Bay\", \"PER\", \"BOT\", \"Q1\", 8, 2755, \"Low\", 103, 103},",
+                "    {\"2026\", \"Cadillac\", 17, \"Marina Bay\", \"PER\", \"BOT\", \"Q1\", 9, 3020, \"Low\", 65, 63},",
+                "    {\"2026\", \"Cadillac\", 17, \"Marina Bay\", \"PER\", \"BOT\", \"Q1\", 10, 3555, \"Low\", 86, 88},",
+                "    {\"2026\", \"Cadillac\", 17, \"Marina Bay\", \"PER\", \"BOT\", \"Q1\", 11, 3805, \"High\", 245, 244},",
+                "    {\"2026\", \"Cadillac\", 17, \"Marina Bay\", \"PER\", \"BOT\", \"Q1\", 12, 4295, \"Low\", 100, 103},",
+                "    {\"2026\", \"Cadillac\", 17, \"Marina Bay\", \"PER\", \"BOT\", \"Q1\", 13, 4650, \"Medium\", 173, 177},",
+                "    {\"2026\", \"Cadillac\", 18, \"Circuit of the Americas\", \"PER\", \"BOT\", \"Q1\", 1, 645, \"Low\", 84, 83},",
+                "    {\"2026\", \"Cadillac\", 18, \"Circuit of the Americas\", \"PER\", \"BOT\", \"Q1\", 3, 1110, \"High\", 275, 276},",
+                "    {\"2026\", \"Cadillac\", 18, \"Circuit of the Americas\", \"PER\", \"BOT\", \"Q1\", 5, 1510, \"High\", 201, 204},",
+                "    {\"2026\", \"Cadillac\", 18, \"Circuit of the Americas\", \"PER\", \"BOT\", \"Q1\", 6, 1855, \"Medium\", 126, 132},",
+                "    {\"2026\", \"Cadillac\", 18, \"Circuit of the Americas\", \"PER\", \"BOT\", \"Q1\", 7, 2130, \"High\", 245, 245},",
+                "    {\"2026\", \"Cadillac\", 18, \"Circuit of the Americas\", \"PER\", \"BOT\", \"Q1\", 8, 2540, \"Low\", 75, 76},",
+                "    {\"2026\", \"Cadillac\", 18, \"Circuit of the Americas\", \"PER\", \"BOT\", \"Q1\", 9, 3730, \"Low\", 85, 86},",
+                "    {\"2026\", \"Cadillac\", 18, \"Circuit of the Americas\", \"PER\", \"BOT\", \"Q1\", 10, 3960, \"Low\", 93, 92},",
+                "    {\"2026\", \"Cadillac\", 18, \"Circuit of the Americas\", \"PER\", \"BOT\", \"Q1\", 11, 4225, \"Low\", 85, 80},",
+                "    {\"2026\", \"Cadillac\", 18, \"Circuit of the Americas\", \"PER\", \"BOT\", \"Q1\", 12, 4530, \"High\", 237, 238},",
+                "    {\"2026\", \"Cadillac\", 18, \"Circuit of the Americas\", \"PER\", \"BOT\", \"Q1\", 13, 4745, \"High\", 263, 262},",
+                "    {\"2026\", \"Cadillac\", 18, \"Circuit of the Americas\", \"PER\", \"BOT\", \"Q1\", 14, 5000, \"Medium\", 169, 174},",
+                "    {\"2026\", \"Cadillac\", 18, \"Circuit of the Americas\", \"PER\", \"BOT\", \"Q1\", 15, 5280, \"Low\", 95, 96},",
+                "    {\"2026\", \"Cadillac\", 19, \"Hermanos Rodríguez\", \"PER\", \"BOT\", \"Q1\", 1, 1280, \"Low\", 95, 96},",
+                "    {\"2026\", \"Cadillac\", 19, \"Hermanos Rodríguez\", \"PER\", \"BOT\", \"Q1\", 2, 2085, \"Low\", 69, 63},",
+                "    {\"2026\", \"Cadillac\", 19, \"Hermanos Rodríguez\", \"PER\", \"BOT\", \"Q1\", 3, 2225, \"Low\", 81, 76},",
+                "    {\"2026\", \"Cadillac\", 19, \"Hermanos Rodríguez\", \"PER\", \"BOT\", \"Q1\", 4, 2560, \"Medium\", 157, 160},",
+                "    {\"2026\", \"Cadillac\", 19, \"Hermanos Rodríguez\", \"PER\", \"BOT\", \"Q1\", 5, 2755, \"High\", 211, 216},",
+                "    {\"2026\", \"Cadillac\", 19, \"Hermanos Rodríguez\", \"PER\", \"BOT\", \"Q1\", 6, 2940, \"Medium\", 162, 150},",
+                "    {\"2026\", \"Cadillac\", 19, \"Hermanos Rodríguez\", \"PER\", \"BOT\", \"Q1\", 7, 3590, \"Medium\", 131, 122},",
+                "    {\"2026\", \"Cadillac\", 19, \"Hermanos Rodríguez\", \"PER\", \"BOT\", \"Q1\", 8, 3770, \"Low\", 61, 69},",
+                "    {\"2026\", \"Cadillac\", 20, \"Interlagos\", \"PER\", \"BOT\", \"Q1\", 1, 365, \"Low\", 76, 80},",
+                "    {\"2026\", \"Cadillac\", 20, \"Interlagos\", \"PER\", \"BOT\", \"Q1\", 2, 1410, \"Low\", 111, 107},",
+                "    {\"2026\", \"Cadillac\", 20, \"Interlagos\", \"PER\", \"BOT\", \"Q1\", 3, 2070, \"Medium\", 130, 133},",
+                "    {\"2026\", \"Cadillac\", 20, \"Interlagos\", \"PER\", \"BOT\", \"Q1\", 4, 2320, \"Low\", 66, 66},",
+                "    {\"2026\", \"Cadillac\", 20, \"Interlagos\", \"PER\", \"BOT\", \"Q1\", 5, 2435, \"Low\", 83, 79},",
+                "    {\"2026\", \"Cadillac\", 20, \"Interlagos\", \"PER\", \"BOT\", \"Q1\", 6, 2725, \"Low\", 66, 63},",
+                "    {\"2026\", \"Cadillac\", 20, \"Interlagos\", \"PER\", \"BOT\", \"Q1\", 7, 3215, \"Low\", 85, 87},",
+                "    {\"2026\", \"Cadillac\", 20, \"Interlagos\", \"PER\", \"BOT\", \"Q1\", 8, 3590, \"High\", 235, 227},",
+                "    {\"2026\", \"Cadillac\", 21, \"Las Vegas Strip\", \"PER\", \"BOT\", \"Q1\", 1, 310, \"Low\", 110, 108},",
+                "    {\"2026\", \"Cadillac\", 21, \"Las Vegas Strip\", \"PER\", \"BOT\", \"Q1\", 2, 530, \"High\", 194, 196},",
+                "    {\"2026\", \"Cadillac\", 21, \"Las Vegas Strip\", \"PER\", \"BOT\", \"Q1\", 3, 1555, \"Low\", 106, 102},",
+                "    {\"2026\", \"Cadillac\", 21, \"Las Vegas Strip\", \"PER\", \"BOT\", \"Q1\", 4, 1785, \"High\", 229, 227},",
+                "    {\"2026\", \"Cadillac\", 21, \"Las Vegas Strip\", \"PER\", \"BOT\", \"Q1\", 5, 2090, \"Low\", 93, 92},",
+                "    {\"2026\", \"Cadillac\", 21, \"Las Vegas Strip\", \"PER\", \"BOT\", \"Q1\", 6, 2215, \"Low\", 95, 90},",
+                "    {\"2026\", \"Cadillac\", 21, \"Las Vegas Strip\", \"PER\", \"BOT\", \"Q1\", 7, 2665, \"High\", 273, 272},",
+                "    {\"2026\", \"Cadillac\", 21, \"Las Vegas Strip\", \"PER\", \"BOT\", \"Q1\", 9, 3210, \"Low\", 98, 95},",
+                "    {\"2026\", \"Cadillac\", 21, \"Las Vegas Strip\", \"PER\", \"BOT\", \"Q1\", 10, 5160, \"Low\", 89, 88},",
+                "    {\"2026\", \"Cadillac\", 21, \"Las Vegas Strip\", \"PER\", \"BOT\", \"Q1\", 11, 6040, \"High\", 291, 289},",
+                "    {\"2026\", \"Cadillac\", 22, \"Lusail\", \"PER\", \"BOT\", \"Q1\", 1, 780, \"Medium\", 149, 152},",
+                "    {\"2026\", \"Cadillac\", 22, \"Lusail\", \"PER\", \"BOT\", \"Q1\", 2, 1085, \"Medium\", 159, 164},",
+                "    {\"2026\", \"Cadillac\", 22, \"Lusail\", \"PER\", \"BOT\", \"Q1\", 3, 1300, \"High\", 241, 243},",
+                "    {\"2026\", \"Cadillac\", 22, \"Lusail\", \"PER\", \"BOT\", \"Q1\", 4, 1730, \"Medium\", 184, 186},",
+                "    {\"2026\", \"Cadillac\", 22, \"Lusail\", \"PER\", \"BOT\", \"Q1\", 5, 1885, \"High\", 198, 197},",
+                "    {\"2026\", \"Cadillac\", 22, \"Lusail\", \"PER\", \"BOT\", \"Q1\", 6, 2185, \"Low\", 96, 98},",
+                "    {\"2026\", \"Cadillac\", 22, \"Lusail\", \"PER\", \"BOT\", \"Q1\", 7, 2590, \"Medium\", 132, 140},",
+                "    {\"2026\", \"Cadillac\", 22, \"Lusail\", \"PER\", \"BOT\", \"Q1\", 8, 2920, \"High\", 238, 238},",
+                "    {\"2026\", \"Cadillac\", 22, \"Lusail\", \"PER\", \"BOT\", \"Q1\", 9, 3140, \"Medium\", 137, 137},",
+                "    {\"2026\", \"Cadillac\", 22, \"Lusail\", \"PER\", \"BOT\", \"Q1\", 10, 3745, \"High\", 277, 278},",
+                "    {\"2026\", \"Cadillac\", 22, \"Lusail\", \"PER\", \"BOT\", \"Q1\", 11, 3960, \"High\", 257, 254},",
+                "    {\"2026\", \"Cadillac\", 22, \"Lusail\", \"PER\", \"BOT\", \"Q1\", 12, 4185, \"High\", 237, 233},",
+                "    {\"2026\", \"Cadillac\", 22, \"Lusail\", \"PER\", \"BOT\", \"Q1\", 13, 4510, \"High\", 229, 224},",
+                "    {\"2026\", \"Cadillac\", 22, \"Lusail\", \"PER\", \"BOT\", \"Q1\", 14, 4950, \"Medium\", 146, 149},",
+                "    {\"2026\", \"Cadillac\", 23, \"Yas Marina\", \"PER\", \"BOT\", \"Q1\", 1, 395, \"Medium\", 147, 145},",
+                "    {\"2026\", \"Cadillac\", 23, \"Yas Marina\", \"PER\", \"BOT\", \"Q1\", 2, 630, \"High\", 242, 242},",
+                "    {\"2026\", \"Cadillac\", 23, \"Yas Marina\", \"PER\", \"BOT\", \"Q1\", 3, 795, \"High\", 253, 254},",
+                "    {\"2026\", \"Cadillac\", 23, \"Yas Marina\", \"PER\", \"BOT\", \"Q1\", 4, 1435, \"Low\", 102, 102},",
+                "    {\"2026\", \"Cadillac\", 23, \"Yas Marina\", \"PER\", \"BOT\", \"Q1\", 5, 2630, \"Low\", 68, 73},",
+                "    {\"2026\", \"Cadillac\", 23, \"Yas Marina\", \"PER\", \"BOT\", \"Q1\", 6, 3680, \"Medium\", 155, 153},",
+                "    {\"2026\", \"Cadillac\", 23, \"Yas Marina\", \"PER\", \"BOT\", \"Q1\", 7, 4055, \"High\", 257, 253},",
+                "    {\"2026\", \"Cadillac\", 23, \"Yas Marina\", \"PER\", \"BOT\", \"Q1\", 8, 4195, \"High\", 217, 217},",
+                "    {\"2026\", \"Cadillac\", 23, \"Yas Marina\", \"PER\", \"BOT\", \"Q1\", 9, 4430, \"Medium\", 115, 122},",
+                "    {\"2026\", \"Cadillac\", 23, \"Yas Marina\", \"PER\", \"BOT\", \"Q1\", 10, 4830, \"High\", 248, 253},",
+                "    {\"2026\", \"Cadillac\", 23, \"Yas Marina\", \"PER\", \"BOT\", \"Q1\", 11, 5065, \"Medium\", 123, 125}",
+                "  })",
+                "in",
+                "  Source"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tyres",
+        "columns": [
+          {
+            "name": "Year",
+            "dataType": "string",
+            "sourceColumn": "Year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Team",
+            "dataType": "string",
+            "sourceColumn": "Team",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Round",
+            "dataType": "int64",
+            "sourceColumn": "Round",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Track",
+            "dataType": "string",
+            "sourceColumn": "Track",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Driver1",
+            "dataType": "string",
+            "sourceColumn": "Driver1",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Driver2",
+            "dataType": "string",
+            "sourceColumn": "Driver2",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Compound",
+            "dataType": "string",
+            "sourceColumn": "Compound",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Stint1",
+            "dataType": "int64",
+            "sourceColumn": "Stint1",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Stint2",
+            "dataType": "int64",
+            "sourceColumn": "Stint2",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Ages",
+            "dataType": "int64",
+            "sourceColumn": "Ages",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AgeFrom",
+            "dataType": "int64",
+            "sourceColumn": "AgeFrom",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AgeTo",
+            "dataType": "int64",
+            "sourceColumn": "AgeTo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Rate1",
+            "dataType": "int64",
+            "sourceColumn": "Rate1",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Rate2",
+            "dataType": "int64",
+            "sourceColumn": "Rate2",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "D1 seconds per 10 laps",
+            "expression": "DIVIDE(AVERAGE('Tyres'[Rate1]),1000)",
+            "formatString": "+0.000;-0.000;0.000"
+          },
+          {
+            "name": "D2 seconds per 10 laps",
+            "expression": "DIVIDE(AVERAGE('Tyres'[Rate2]),1000)",
+            "formatString": "+0.000;-0.000;0.000"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Tyres",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = #table(type table [Year=nullable text, Team=nullable text, Round=Int64.Type, Track=nullable text, Driver1=nullable text, Driver2=nullable text, Compound=nullable text, Stint1=Int64.Type, Stint2=Int64.Type, Ages=Int64.Type, AgeFrom=Int64.Type, AgeTo=Int64.Type, Rate1=Int64.Type, Rate2=Int64.Type], {",
+                "    {\"2026\", \"Cadillac\", 2, \"Shanghai International\", \"PER\", \"BOT\", \"Hard\", 2, 2, 40, 5, 44, -131, -198},",
+                "    {\"2026\", \"Cadillac\", 2, \"Shanghai International\", \"PER\", \"BOT\", \"Medium\", 1, 1, 8, 2, 9, 239, -516},",
+                "    {\"2026\", \"Cadillac\", 9, \"Silverstone\", \"PER\", \"BOT\", \"Medium\", 1, 1, 19, 2, 20, -128, 44},",
+                "    {\"2026\", \"Cadillac\", 9, \"Silverstone\", \"PER\", \"BOT\", \"Hard\", 2, 2, 12, 3, 16, 696, 98},",
+                "    {\"2026\", \"Cadillac\", 17, \"Marina Bay\", \"PER\", \"BOT\", \"Soft\", 3, 2, 15, 4, 21, 277, -279},",
+                "    {\"2026\", \"Cadillac\", 17, \"Marina Bay\", \"PER\", \"BOT\", \"Medium\", 2, 1, 12, 2, 16, 1227, -814},",
+                "    {\"2026\", \"Cadillac\", 22, \"Lusail\", \"PER\", \"BOT\", \"Hard\", 2, 3, 22, 2, 23, 709, -75},",
+                "    {\"2026\", \"Cadillac\", 22, \"Lusail\", \"PER\", \"BOT\", \"Hard\", 1, 2, 13, 5, 20, 429, 1105}",
+                "  })",
+                "in",
+                "  Source"
+              ]
+            }
+          }
+        ]
       }
     ]
   }

@@ -249,20 +249,31 @@ def dataset(year=2026):
 
 def build():
  years={year:dataset(year) for year in (2026,2025)}
+ import analysis_metrics
+ corners=[];tyres=[]
+ profiles={year:analysis_metrics.enrich(year,Championship(year),teams,corners,tyres) for year,teams in years.items()}
+ import field_metrics
+ rankings=[]
+ for year,teams in years.items():field_metrics.field(Championship(year),teams,profiles[year],rankings)
+ import tyre_metrics
+ management=[row for year,teams in years.items() for row in tyre_metrics.measure(year,teams,profiles[year])]
+ import classification
+ standings={year:classification.classify(year,profiles[year]) for year in years}
+ scores=[r for _,rows in standings.values() for r in rows]
  events=[e for teams in years.values() for t in teams for e in t['events']]
  rows=[r for e in events for r in e['race']]
  qual=[r for e in events for r in e['qualifying']]
  summary=[summary_row(e) for e in events]
- for name,data in [('qualifying',qual),('race',rows),('season',summary)]:
+ for name,data in [('qualifying',qual),('race',rows),('season',summary),('corners',corners),('tyre_life',tyres),('driver_rankings',rankings),('tyre_management',management),('season_rankings',scores)]:
   with open(name+'.csv','w',newline='',encoding='utf-8-sig') as f:
    writer=csv.DictWriter(f,fieldnames=list(data[0]));writer.writeheader();writer.writerows(data)
  import report
  unique={t['name']:t for teams in reversed(list(years.values())) for t in teams}
- report.build(rows,qual,summary,list(unique.values()))
+ report.build(rows,qual,summary,list(unique.values()),corners,tyres,rankings,management,scores)
  packed={}
  for year,teams in years.items():
   source=Championship(year)
-  season=dict(year=year,teams=teams,flags={k:source.urlfile(k+'.png') for k in sorted(set(source.codes))},
+  season=dict(year=year,standings=standings[year][0],fuelKg=tyre_metrics.BURN_KG[year],fuelPenalty=tyre_metrics.MS_PER_KG,profiles=profiles[year],teams=teams,flags={k:source.urlfile(k+'.png') for k in sorted(set(source.codes))},
               maps=[e['circuit'] for e in teams[0]['events']],fields={})
   for t in teams:
    for e in t['events']:
@@ -273,6 +284,6 @@ def build():
      e[key]=[[row[k] for k in cols] for row in e[key]]
   packed[year]=season
  html=Path('dashboard.html.in').read_text(encoding='utf-8')
- Path('Pitwall.html').write_text(html.replace('__CSS__',Path('season.css').read_text(encoding='utf8')).replace('__JS__',Path('season.js').read_text(encoding='utf8')).replace('__DATA__',json.dumps(packed,separators=(',',':'))),encoding='utf-8')
+ Path('Pitwall.html').write_text(html.replace('__CSS__',Path('season.css').read_text(encoding='utf8')).replace('__JS__',Path('tyres.js').read_text(encoding='utf8')+'\n'+Path('rankings.js').read_text(encoding='utf8')+'\n'+Path('performance.js').read_text(encoding='utf8')+'\n'+Path('season.js').read_text(encoding='utf8')).replace('__DATA__',json.dumps(packed,separators=(',',':'))),encoding='utf-8')
  print(len(events),'team weekends',len(rows),'race rows',sum(r['Gap']!=None for r in rows),'pairs')
 if __name__=='__main__':build()

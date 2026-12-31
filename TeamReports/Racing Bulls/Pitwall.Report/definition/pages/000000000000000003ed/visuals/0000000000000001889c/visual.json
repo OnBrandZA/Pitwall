@@ -1,0 +1,371 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "0000000000000001889c",
+  "position": {
+    "x": 16,
+    "y": 478,
+    "width": 1408,
+    "height": 316,
+    "z": 8,
+    "tabOrder": 8
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corners"
+                    }
+                  },
+                  "Property": "Year"
+                }
+              },
+              "queryRef": "Corners.Year",
+              "nativeQueryRef": "Year"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corners"
+                    }
+                  },
+                  "Property": "Round"
+                }
+              },
+              "queryRef": "Corners.Round",
+              "nativeQueryRef": "Round"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corners"
+                    }
+                  },
+                  "Property": "Track"
+                }
+              },
+              "queryRef": "Corners.Track",
+              "nativeQueryRef": "Track"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corners"
+                    }
+                  },
+                  "Property": "Team"
+                }
+              },
+              "queryRef": "Corners.Team",
+              "nativeQueryRef": "Team"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corners"
+                    }
+                  },
+                  "Property": "Driver1"
+                }
+              },
+              "queryRef": "Corners.Driver1",
+              "nativeQueryRef": "Driver1"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corners"
+                    }
+                  },
+                  "Property": "Driver2"
+                }
+              },
+              "queryRef": "Corners.Driver2",
+              "nativeQueryRef": "Driver2"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corners"
+                    }
+                  },
+                  "Property": "Session"
+                }
+              },
+              "queryRef": "Corners.Session",
+              "nativeQueryRef": "Session"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corners"
+                    }
+                  },
+                  "Property": "Zone"
+                }
+              },
+              "queryRef": "Corners.Zone",
+              "nativeQueryRef": "Zone"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corners"
+                    }
+                  },
+                  "Property": "Metres"
+                }
+              },
+              "queryRef": "Corners.Metres",
+              "nativeQueryRef": "Metres"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corners"
+                    }
+                  },
+                  "Property": "Band"
+                }
+              },
+              "queryRef": "Corners.Band",
+              "nativeQueryRef": "Band"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corners"
+                    }
+                  },
+                  "Property": "Speed1"
+                }
+              },
+              "queryRef": "Corners.Speed1",
+              "nativeQueryRef": "Speed1"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corners"
+                    }
+                  },
+                  "Property": "Speed2"
+                }
+              },
+              "queryRef": "Corners.Speed2",
+              "nativeQueryRef": "Speed2"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corners"
+                    }
+                  },
+                  "Property": "D1 mean minimum km/h"
+                }
+              },
+              "queryRef": "Corners.D1 mean minimum km/h",
+              "nativeQueryRef": "D1 mean minimum km/h"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Corners"
+                    }
+                  },
+                  "Property": "D2 mean minimum km/h"
+                }
+              },
+              "queryRef": "Corners.D2 mean minimum km/h",
+              "nativeQueryRef": "D2 mean minimum km/h"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Corners"
+                  }
+                },
+                "Property": "Year"
+              }
+            },
+            "direction": "Ascending"
+          },
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Corners"
+                  }
+                },
+                "Property": "Round"
+              }
+            },
+            "direction": "Ascending"
+          },
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Corners"
+                  }
+                },
+                "Property": "Zone"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Select one team to compare teammates across circuits'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#202C40'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#D8DFE9'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -24,7 +24,7 @@ with sync_playwright() as p:
  assert page.evaluate("Array.from(picker.options).every((o,i)=>{const x=season.teams[i].color;return getComputedStyle(o).color==='rgb('+x.slice(1).match(/../g).map(v=>parseInt(v,16)).join(', ')+')'})")
  snap(1)
  page.select_option('#lineup',value='LAW')
- assert page.locator('#overview tbody tr').count()==3
+ assert page.locator('#overview > .scroll tbody tr').count()==3
  page.locator('#openFirst').click()
  assert 'Lawson' in page.locator('.hero h1').inner_text()
  flags.nth(2).click();snap(2)
@@ -49,12 +49,103 @@ with sync_playwright() as p:
    assert page.locator('#teamWarning').is_visible()
    page.locator('#teamWarning button').click()
    teams.nth(3).click()
-   assert page.locator('#overview tbody tr').count()==24
+   assert page.locator('#overview > .scroll tbody tr').count()==24
    flags.nth(16).click()
    page.locator('nav button').nth(1).click()
    snap(7)
    with page.expect_download() as d:page.locator('#download').click()
    assert '2025-R17' in d.value.suggested_filename
+  if year=='2025':
+   page.select_option('#teamSwitch',index=3)
+   flags.nth(3).click()
+   page.locator('nav button').nth(3).click()
+   snap(9)
+   page.locator('#chooseRun').scroll_into_view_if_needed()
+   snap(10)
+   with page.expect_download() as d:page.locator('#download').click()
+   assert 'performance.csv' in d.value.suggested_filename
+   page.locator('#home').click()
+   page.locator('#year button').nth(1).click()
+   assert page.locator('#landing').is_hidden()
+   page.locator('.season-metrics').scroll_into_view_if_needed()
+   snap(11)
+   page.locator('.season-metrics tr[data-r] button').first.click()
+   assert page.locator('#performance').is_visible()
+  page.locator('#home').click()
+  page.locator('#year button').first.click()
+  page.locator('#year button').nth(2).click()
+  assert page.locator('#rankPage').is_visible() and page.locator('#landing').is_hidden()
+  assert page.locator('#paceMode').input_value()=='Green laps'
+  snap(12)
+  for tyre in ['Soft','Medium','Hard','Intermediate','Wet','Unknown','']:
+   page.select_option('#rankCompound',value=tyre)
+   for metric in range(3):
+    page.locator('.rankLeaders button').nth(metric).click()
+    assert page.evaluate('''()=>{
+     const shown=[...document.querySelectorAll('.rankBoard tbody tr')].map(row=>row.dataset.entry);
+     const ranked=driverList().filter(d=>d.classification[rankSort][0]!=null);
+     const top=ranked.sort((a,b)=>(a.classification[rankSort][1]-b.classification[rankSort][1])*(rankSort===0?-1:1))[0];
+     if(ranked.length!==document.querySelectorAll('.rankBoard > .scroll tbody tr').length)return false;
+     return (!top||shown[0]===top.id)&&driverList().every(d=>d.laps===d.events.reduce((n,[i,g])=>n+g.rows.filter(r=>(!compound||r[4]===compound)&&(!rankGreen||!r[6])).length,0))
+    }'''
+    )
+  page.select_option('#paceMode',index=0)
+  page.select_option('#paceMode',index=1)
+  page.locator('[data-focus="corners"]').click()
+  assert page.locator('.rankLeaders').inner_text().lower().find('low speed')>=0
+  page.locator('[data-focus="tyres"]').click()
+  page.locator('[data-driver="VER"]').click()
+  assert page.locator('#driverContent').inner_text().find('Direct comparisons')>=0
+  page.locator('#closeDriver').click()
+  page.evaluate("""()=>{for(let n=0;n<=season.maps.length;n++){
+    rankRound=n;
+    for(let k=0;k<4;k++){
+     rankSession=k;
+     rankSort=k;
+     rankings();
+     const board=$('rankPage');
+     if(!n){
+      for(const d of driverList()){
+       const row=board.querySelector('[data-entry="'+d.id+'"]');
+       if(!row||!!row.closest('#unranked')!==(d.classification[rankSort][0]==null))throw Error('eligibility '+d.id);
+       if(d.classification[rankSort][0]==null&&row.cells[0].textContent.trim()!=='—')throw Error('ineligible rank '+row.cells[0].outerHTML);
+      }
+      if(k===2&&season.year===2026){
+       if(!board.querySelector('#unranked [data-entry="ALB"]').textContent.includes('Needs 5 rounds'))throw Error('Q3 minimum');
+       if(!board.querySelector('button[data-sort="2"] strong').textContent.includes('ANT'))throw Error('Q3 high winner');
+      }
+      if(k===3&&season.year===2026&&!board.querySelector('button[data-sort="0"] strong').textContent.includes('HUL'))throw Error('relative winner');
+     }
+     if(n && board.querySelectorAll('tbody tr').length!==season.teams.length*2)throw Error('missing drivers '+n);
+     if(/NaN|undefined|null|Infinity/.test(board.innerText))throw Error('ranking '+n+'/'+k);
+     if(n){
+      raceTyres=false;rankSort=2;rankings();
+      if(driverList().filter(d=>d.values[2][0]!=null).length<2)throw Error('high speed '+n+' '+k);
+      raceTyres=true;
+     }
+     if(n && k===3 && !driverList().some(d=>d.used>0))throw Error('no speed '+n);
+    }
+   }rankRound=0;rankSort=0;rankings()}""")
+  flags.first.click()
+  assert page.locator('#rankPage tbody tr').count()==2*nt
+  for k in range(4):
+   page.locator('#rankSessions button').nth(k).click()
+   assert page.locator('#rankPage tbody tr').count()==2*nt
+  page.locator('[data-driver="HAM"]').click()
+  assert page.locator('#driverDetail').is_visible()
+  snap(13)
+  page.locator('#backSeason').click()
+  page.locator('#closeDriver').click()
+  with page.expect_download() as d:page.locator('#rankExport').click()
+  assert 'rankings.csv' in d.value.suggested_filename
+  header=d.value.path().read_text(encoding='utf8').splitlines()[0]
+  for field in ('RelativeSecondsPer10','RelativeAdjusted','RelativeWeight','RelativeCoverage','RelativeRank'):assert field in header
+  for width in (360,390,680,768,900,1000,1440):
+   page.set_viewport_size({'width':width,'height':900})
+   assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),width
+   if width==390:snap(14)
+  page.locator('#year button').first.click()
+  flags.first.click()
   for width in (360,390,680,768,900,1000,1440):
    page.set_viewport_size({'width':width,'height':900})
    page.select_option('#teamSwitch',index=2)
@@ -107,6 +198,9 @@ with sync_playwright() as p:
      nav[1].click();
      for(const el of qButtons){el.click();verifyMap(Q[qButtons.indexOf(el)]);check(!/NaN|undefined|null/.test($('quali').innerText),'invalid qualifying')}
     }
+     nav[3].click();
+     for(const b of $('speedTabs').children){b.click();check(!/NaN|undefined|null|Infinity/.test($('cornerPanel').innerText),'bad corner')}
+     if($('chooseRun'))for(const opt of $('chooseRun').options){plotLife(opt.value);check(!/NaN|undefined|null|Infinity/.test($('lifeGraph').innerHTML),'bad stint')}
     if(R.length){nav[0].click();verifyMap()}
     return [picker.value,races,paired]
    }""",i)
@@ -114,7 +208,13 @@ with sync_playwright() as p:
  page.select_option('#seasonSwitch','2026')
  assert teams.count()==11 and flags.count()==23 and 'Mercedes' in teams.first.inner_text()
  assert page.locator('#detail').is_hidden() and page.locator('.flag[aria-pressed=true]').count()==0
+ page.locator('#year button').nth(2).click()
+ flags.first.click()
+ assert page.locator('#teamWarning').is_hidden() and page.locator('#rankPage').is_visible()
  page.select_option('#seasonSwitch','2025')
+ assert page.locator('#rankPage').is_visible()
+ flags.nth(1).click()
+ assert 'DSQ' in page.locator('tr[data-entry="HAM"]').inner_text()
  page.reload()
  assert page.input_value('#seasonSwitch')=='2026'
  assert not errors,errors

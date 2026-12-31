@@ -68,9 +68,11 @@ footer{margin:21px 0 40px}summary{cursor:pointer;font-weight:600}details p{margi
 __CSS__
 </style></head>
 <body><dialog id="teamWarning" aria-labelledby="warningTitle" aria-describedby="warningBody"><form method="dialog"><h2 id="warningTitle">Select a team first</h2><p id="warningBody">Choose a team from the grid, then select a race flag.</p><button autofocus>Got it</button></form></dialog><header><div class="wrap"><div class="brand"><i class="logo"></i>PITWALL</div>
-<label class="seasonPick"><span>Season</span><select id="seasonSwitch" aria-label="Season" autocomplete="off"><option selected>2026</option><option>2025</option></select></label><span id="year">FORMULA 1 &nbsp; / &nbsp; TEAM COMPARISONS</span><button id="home" hidden>‹ &nbsp; Teams</button><select id="teamSwitch" aria-label="Switch team" hidden></select><nav hidden aria-label="Dashboard views"><button aria-pressed="true">Race pace</button><button>Qualifying</button><button>Lap log</button></nav>
+<label class="seasonPick"><span>Season</span><select id="seasonSwitch" aria-label="Season" autocomplete="off"><option selected>2026</option><option>2025</option></select></label><div id="year" class="seg" role="group" aria-label="Analysis section"><button aria-pressed="true">Head to head</button><button>Performance summary</button><button>Driver rankings</button></div><button id="home" hidden>‹ &nbsp; Teams</button><select id="teamSwitch" aria-label="Switch team" hidden></select><nav hidden aria-label="Dashboard views"><button aria-pressed="true">Race pace</button><button>Qualifying</button><button>Lap log</button><button>Performance</button></nav>
 <button id="download" aria-label="Export CSV" hidden><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>Export CSV</button></div></header>
 <main class="wrap"><div id="flags" role="group" aria-label="2026 Grands Prix"></div>
+<section id="summaryPage" hidden></section><section id="rankPage" hidden></section>
+<dialog id="driverDetail"><div class="row"><h2 id="driverHeading"></h2><button id="closeDriver" aria-label="Close driver details">Close</button></div><div id="driverContent"></div></dialog>
 <section id="landing"><div class="row intro"><div><div id="kicker" class="eyebrow round"></div><h1 id="landingTitle"></h1></div><div id="selection" aria-live="polite"></div></div>
 <div id="teamGrid" role="group" aria-label="Teams by championship position"></div><div id="teamHint"><span>23 Grands Prix &nbsp; · &nbsp; 11 teams &nbsp; · &nbsp; 23 qualifying weekends</span><a href="https://www.formula1.com/en/results/2026/team">Final constructors’ standings ↗</a></div><div id="overview" hidden class="card pad"></div></section>
 <div id="detail" hidden><div class="hero"><div><div class="eyebrow"><span class="round">2026 &nbsp; / &nbsp; ROUND 01</span> · Australian Grand Prix</div>
@@ -89,7 +91,7 @@ __CSS__
 <article class="card pad"><div class="row"><h2>Sector advantage</h2><div class="seg" id="sessions"><button>Q1</button><button>Q2</button><button aria-pressed="true">Q3</button></div></div><div id="qGraph" class="row" style="margin:14px 0"></div><small id="qCaption">Track colours show the faster driver in each sector.</small></article></div>
 <article class="card pad"><h2>Qualifying times by session</h2><p class="hint">Each sector comes from the driver’s classified lap. The difference rows name the faster driver and their advantage in seconds.</p>
 <div class="scroll"><table><thead><tr><th>Session</th><th>Driver</th><th>Rank</th><th>Lap no.</th><th>Sector 1</th><th>Sector 2</th><th>Sector 3</th><th>Lap time</th></tr></thead><tbody id="qTable"></tbody></table></div></article></section>
-<section id="laplog" hidden><div id="solo" class="note" hidden></div><div class="card pad"><div class="row"><h2>Lap log <small id="count"></small></h2><div class="row">
+<section id="performance" hidden></section><section id="laplog" hidden><div id="solo" class="note" hidden></div><div class="card pad"><div class="row"><h2>Lap log <small id="count"></small></h2><div class="row">
 <select id="driver" aria-label="Driver"><option value="">Both drivers</option><option>D1</option><option>D2</option></select>
 <select id="phase" aria-label="Lap range"><option>Full race</option><option>Opening · 1–24</option><option>Pit cycle · 25–29</option><option>30–38</option><option>Final 20 · 39–58</option></select>
 <select id="events" aria-label="Lap type"><option>All laps</option><option>Racing laps only</option><option>Pit in / out</option><option>SC / VSC / interruptions</option><option>D1 faster</option><option>D2 faster</option></select><button id="reset">Reset</button></div></div>
@@ -122,8 +124,8 @@ function buttons(container,onSelect){
  return list
 }
 const nav=buttons(document.querySelector('nav'),i=>{
- stop();view=i;updateCircuit();['race','quali','laplog'].forEach((id,j)=>$(id).hidden=i!==j);
- if(!i)draw();if(i===2)logRows()
+ stop();view=i;updateCircuit();['race','quali','laplog','performance'].forEach((id,j)=>$(id).hidden=i!==j);
+ if(!i)draw();if(i===2)logRows();if(i===3)performanceView()
 });
 const win=buttons($('windows'),i=>{
  stop();[first,last]=ranges[i];$('scrub').min=first;$('scrub').max=last;selectLap(last);
@@ -241,6 +243,7 @@ $('log').onclick=e=>{const tr=e.target.closest('[data-lap]');if(tr){nav[0].click
 const controls=['phase','events','driver'].map($);controls.forEach(s=>s.onchange=logRows);
 $('reset').onclick=()=>{controls.forEach(s=>s.selectedIndex=0);logRows()};
 $('download').onclick=()=>{
+ if(view===3)return exportPerformance();
  const rows=view===0?(first===1&&last===R.length?data.race:R.slice(first-1,last)):view===1?Q:filtered.slice();
  if(view===2&&controls.every(s=>s.selectedIndex===0))rows.push(...data.race.slice(R.length));
  const cols=Object.keys(view===1?Q[0]:R[0]).filter(c=>view!==2||!$('driver').value||!c.startsWith($('driver').value==='D1'?'D2':'D1'));

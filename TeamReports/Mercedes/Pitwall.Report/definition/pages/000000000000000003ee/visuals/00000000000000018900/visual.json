@@ -1,0 +1,371 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "00000000000000018900",
+  "position": {
+    "x": 16,
+    "y": 478,
+    "width": 1408,
+    "height": 316,
+    "z": 8,
+    "tabOrder": 8
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tyres"
+                    }
+                  },
+                  "Property": "Year"
+                }
+              },
+              "queryRef": "Tyres.Year",
+              "nativeQueryRef": "Year"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tyres"
+                    }
+                  },
+                  "Property": "Round"
+                }
+              },
+              "queryRef": "Tyres.Round",
+              "nativeQueryRef": "Round"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tyres"
+                    }
+                  },
+                  "Property": "Track"
+                }
+              },
+              "queryRef": "Tyres.Track",
+              "nativeQueryRef": "Track"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tyres"
+                    }
+                  },
+                  "Property": "Team"
+                }
+              },
+              "queryRef": "Tyres.Team",
+              "nativeQueryRef": "Team"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tyres"
+                    }
+                  },
+                  "Property": "Driver1"
+                }
+              },
+              "queryRef": "Tyres.Driver1",
+              "nativeQueryRef": "Driver1"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tyres"
+                    }
+                  },
+                  "Property": "Driver2"
+                }
+              },
+              "queryRef": "Tyres.Driver2",
+              "nativeQueryRef": "Driver2"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tyres"
+                    }
+                  },
+                  "Property": "Compound"
+                }
+              },
+              "queryRef": "Tyres.Compound",
+              "nativeQueryRef": "Compound"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tyres"
+                    }
+                  },
+                  "Property": "Stint1"
+                }
+              },
+              "queryRef": "Tyres.Stint1",
+              "nativeQueryRef": "Stint1"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tyres"
+                    }
+                  },
+                  "Property": "Stint2"
+                }
+              },
+              "queryRef": "Tyres.Stint2",
+              "nativeQueryRef": "Stint2"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tyres"
+                    }
+                  },
+                  "Property": "AgeFrom"
+                }
+              },
+              "queryRef": "Tyres.AgeFrom",
+              "nativeQueryRef": "AgeFrom"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tyres"
+                    }
+                  },
+                  "Property": "AgeTo"
+                }
+              },
+              "queryRef": "Tyres.AgeTo",
+              "nativeQueryRef": "AgeTo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tyres"
+                    }
+                  },
+                  "Property": "Ages"
+                }
+              },
+              "queryRef": "Tyres.Ages",
+              "nativeQueryRef": "Ages"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tyres"
+                    }
+                  },
+                  "Property": "D1 seconds per 10 laps"
+                }
+              },
+              "queryRef": "Tyres.D1 seconds per 10 laps",
+              "nativeQueryRef": "D1 seconds per 10 laps"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Tyres"
+                    }
+                  },
+                  "Property": "D2 seconds per 10 laps"
+                }
+              },
+              "queryRef": "Tyres.D2 seconds per 10 laps",
+              "nativeQueryRef": "D2 seconds per 10 laps"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Tyres"
+                  }
+                },
+                "Property": "Year"
+              }
+            },
+            "direction": "Ascending"
+          },
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Tyres"
+                  }
+                },
+                "Property": "Round"
+              }
+            },
+            "direction": "Ascending"
+          },
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Tyres"
+                  }
+                },
+                "Property": "Stint1"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Select one team to compare teammates across circuits'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#202C40'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#D8DFE9'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -82,7 +82,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Gap in seconds   /   Select one team and circuit   ·   Positive when D1 leads'"
+                  "Value": "'Gap in seconds   /   Select one team and circuit   Â·   Positive when D1 leads'"
                 }
               }
             },

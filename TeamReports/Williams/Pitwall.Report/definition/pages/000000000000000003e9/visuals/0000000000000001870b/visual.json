@@ -47,7 +47,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'D2 gain · seconds'"
+                  "Value": "'D2 gain Â· seconds'"
                 }
               }
             },

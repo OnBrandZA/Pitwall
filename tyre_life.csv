@@ -1,0 +1,598 @@
+﻿Year,Team,Round,Track,Driver1,Driver2,Compound,Stint1,Stint2,Ages,AgeFrom,AgeTo,Rate1,Rate2
+2026,Mercedes,1,Albert Park,RUS,ANT,Hard,2,2,37,5,47,-2,-122
+2026,Mercedes,1,Albert Park,RUS,ANT,Medium,1,1,10,2,11,-1119,-2290
+2026,Ferrari,1,Albert Park,LEC,HAM,Hard,2,2,25,3,31,-19,-160
+2026,Ferrari,1,Albert Park,LEC,HAM,Medium,1,1,15,2,24,-792,-614
+2026,Racing Bulls,1,Albert Park,LIN,LAW,Hard,2,2,11,6,22,120,19
+2026,Racing Bulls,1,Albert Park,LIN,LAW,Medium,1,1,9,2,10,-1092,-2615
+2026,Alpine,1,Albert Park,GAS,COL,Hard,2,2,23,12,46,-170,-153
+2026,Haas F1 Team,1,Albert Park,BEA,OCO,Hard,2,2,27,6,40,-101,243
+2026,Haas F1 Team,1,Albert Park,BEA,OCO,Medium,1,1,9,2,10,-1580,-2526
+2026,Williams,1,Albert Park,ALB,SAI,Hard,2,2,11,6,21,1334,1670
+2026,Williams,1,Albert Park,ALB,SAI,Soft,3,4,9,4,12,-60,184
+2026,Mercedes,2,Shanghai International,RUS,ANT,Hard,2,2,42,5,46,-362,-368
+2026,Mercedes,2,Shanghai International,RUS,ANT,Medium,1,1,8,2,9,-762,-1102
+2026,Ferrari,2,Shanghai International,LEC,HAM,Hard,2,2,42,5,46,-212,-250
+2026,Ferrari,2,Shanghai International,LEC,HAM,Medium,1,1,8,2,9,-833,-1116
+2026,Racing Bulls,2,Shanghai International,LIN,LAW,Hard,1,2,31,6,41,-491,-517
+2026,Alpine,2,Shanghai International,GAS,COL,Hard,2,1,22,5,31,-848,-319
+2026,Haas F1 Team,2,Shanghai International,BEA,OCO,Hard,2,1,19,5,28,-501,-284
+2026,Cadillac,2,Shanghai International,PER,BOT,Hard,2,2,40,5,44,-131,-198
+2026,Cadillac,2,Shanghai International,PER,BOT,Medium,1,1,8,2,9,239,-516
+2026,Mercedes,3,Suzuka,RUS,ANT,Hard,2,2,24,8,31,-227,10
+2026,Mercedes,3,Suzuka,RUS,ANT,Medium,1,1,19,2,20,150,-462
+2026,Ferrari,3,Suzuka,LEC,HAM,Hard,2,2,20,12,31,-282,335
+2026,Ferrari,3,Suzuka,LEC,HAM,Medium,1,1,15,2,16,155,-178
+2026,Red Bull Racing,3,Suzuka,VER,HAD,Hard,2,2,22,10,31,25,-172
+2026,Red Bull Racing,3,Suzuka,VER,HAD,Medium,1,1,17,2,18,-333,109
+2026,McLaren,3,Suzuka,NOR,PIA,Hard,2,2,25,2,35,-135,-197
+2026,McLaren,3,Suzuka,NOR,PIA,Medium,1,1,14,2,15,145,-32
+2026,Racing Bulls,3,Suzuka,LIN,LAW,Hard,2,2,21,11,31,-441,-183
+2026,Racing Bulls,3,Suzuka,LIN,LAW,Medium,1,1,16,2,17,327,147
+2026,Alpine,3,Suzuka,GAS,COL,Hard,2,2,20,12,31,107,-563
+2026,Alpine,3,Suzuka,GAS,COL,Medium,1,1,15,2,16,89,122
+2026,Audi,3,Suzuka,HUL,BOR,Hard,2,2,24,7,30,-564,-420
+2026,Audi,3,Suzuka,HUL,BOR,Medium,1,1,20,2,21,-1041,-324
+2026,Williams,3,Suzuka,ALB,SAI,Medium,1,1,20,2,21,-508,-558
+2026,Williams,3,Suzuka,ALB,SAI,Hard,2,2,16,7,22,-680,-571
+2026,Mercedes,4,Miami International,RUS,ANT,Hard,2,2,30,2,31,-183,44
+2026,Mercedes,4,Miami International,RUS,ANT,Medium,1,1,11,2,19,232,76
+2026,Ferrari,4,Miami International,LEC,HAM,Hard,2,2,29,2,30,-186,538
+2026,Ferrari,4,Miami International,LEC,HAM,Medium,1,1,12,2,20,83,221
+2026,McLaren,4,Miami International,NOR,PIA,Hard,2,2,28,2,29,111,-87
+2026,McLaren,4,Miami International,NOR,PIA,Medium,1,1,18,2,26,87,155
+2026,Haas F1 Team,4,Miami International,BEA,OCO,Hard,2,2,24,2,25,320,193
+2026,Haas F1 Team,4,Miami International,BEA,OCO,Medium,1,1,17,2,25,26,-55
+2026,Williams,4,Miami International,ALB,SAI,Hard,2,2,28,2,29,30,152
+2026,Williams,4,Miami International,ALB,SAI,Medium,1,1,18,2,26,-29,-120
+2026,Aston Martin,4,Miami International,ALO,STR,Soft,2,3,14,2,15,-505,-171
+2026,Aston Martin,4,Miami International,ALO,STR,Medium,1,1,12,2,20,-118,49
+2026,Ferrari,5,Gilles Villeneuve,LEC,HAM,Medium,2,2,30,4,38,188,-255
+2026,Ferrari,5,Gilles Villeneuve,LEC,HAM,Soft,1,1,28,6,33,-597,-315
+2026,Red Bull Racing,5,Gilles Villeneuve,VER,HAD,Soft,1,1,28,7,34,-503,-424
+2026,Red Bull Racing,5,Gilles Villeneuve,VER,HAD,Medium,2,2,16,4,21,-580,-490
+2026,Alpine,5,Gilles Villeneuve,GAS,COL,Hard,2,2,29,5,38,-399,-353
+2026,Alpine,5,Gilles Villeneuve,GAS,COL,Medium,1,1,28,2,29,-1150,-1041
+2026,Haas F1 Team,5,Gilles Villeneuve,BEA,OCO,Soft,1,1,9,7,15,-6615,-159
+2026,Audi,5,Gilles Villeneuve,HUL,BOR,Medium,3,3,31,3,47,-133,-308
+2026,Audi,5,Gilles Villeneuve,HUL,BOR,Soft,2,2,10,7,16,-3168,-906
+2026,Mercedes,6,Circuit de Monaco,RUS,ANT,Medium,1,1,29,2,30,680,-72
+2026,Mercedes,6,Circuit de Monaco,RUS,ANT,Hard,2,2,21,3,23,-246,-524
+2026,Mercedes,6,Circuit de Monaco,RUS,ANT,Soft,6,5,7,9,15,-9256,-2142
+2026,Racing Bulls,6,Circuit de Monaco,LIN,LAW,Medium,1,1,42,2,43,520,-20
+2026,Alpine,6,Circuit de Monaco,GAS,COL,Medium,1,1,33,2,34,-94,22
+2026,Alpine,6,Circuit de Monaco,GAS,COL,Hard,2,2,13,3,15,-926,2938
+2026,Audi,6,Circuit de Monaco,HUL,BOR,Hard,2,2,40,3,42,1551,-346
+2026,Audi,6,Circuit de Monaco,HUL,BOR,Soft,7,8,8,5,12,-7339,-3849
+2026,Red Bull Racing,7,Barcelona-Catalunya,VER,HAD,Hard,3,3,7,2,8,1103,2330
+2026,McLaren,7,Barcelona-Catalunya,NOR,PIA,Hard,3,3,21,2,26,1044,1045
+2026,McLaren,7,Barcelona-Catalunya,NOR,PIA,Hard,2,2,20,2,21,689,640
+2026,McLaren,7,Barcelona-Catalunya,NOR,PIA,Medium,1,1,11,2,12,1090,1582
+2026,Racing Bulls,7,Barcelona-Catalunya,LIN,LAW,Hard,3,3,19,2,25,1068,195
+2026,Racing Bulls,7,Barcelona-Catalunya,LIN,LAW,Hard,2,2,13,2,14,508,84
+2026,Racing Bulls,7,Barcelona-Catalunya,LIN,LAW,Medium,1,1,9,2,10,2889,2036
+2026,Alpine,7,Barcelona-Catalunya,GAS,COL,Hard,2,3,21,2,25,1070,111
+2026,Williams,7,Barcelona-Catalunya,ALB,SAI,Hard,2,2,14,2,15,1337,1060
+2026,Mercedes,8,Red Bull Ring,RUS,ANT,Hard,3,2,20,4,26,323,285
+2026,Mercedes,8,Red Bull Ring,RUS,ANT,Medium,1,1,17,2,18,876,296
+2026,Ferrari,8,Red Bull Ring,LEC,HAM,Hard,3,4,14,2,21,645,202
+2026,Ferrari,8,Red Bull Ring,LEC,HAM,Hard,2,2,10,2,11,-1073,-220
+2026,Ferrari,8,Red Bull Ring,LEC,HAM,Medium,1,1,10,2,11,1550,1353
+2026,Red Bull Racing,8,Red Bull Ring,VER,HAD,Hard,2,3,23,2,30,445,241
+2026,Red Bull Racing,8,Red Bull Ring,VER,HAD,Medium,1,1,16,2,17,724,627
+2026,McLaren,8,Red Bull Ring,NOR,PIA,Hard,3,3,17,2,24,769,429
+2026,McLaren,8,Red Bull Ring,NOR,PIA,Medium,1,1,17,2,18,292,528
+2026,McLaren,8,Red Bull Ring,NOR,PIA,Hard,2,2,16,2,22,107,426
+2026,Racing Bulls,8,Red Bull Ring,LIN,LAW,Hard,2,2,20,2,25,653,601
+2026,Racing Bulls,8,Red Bull Ring,LIN,LAW,Medium,3,3,19,2,24,430,270
+2026,Racing Bulls,8,Red Bull Ring,LIN,LAW,Medium,1,1,16,2,17,459,625
+2026,Alpine,8,Red Bull Ring,GAS,COL,Hard,2,2,17,2,24,383,450
+2026,Alpine,8,Red Bull Ring,GAS,COL,Medium,1,1,11,2,12,1550,1183
+2026,Haas F1 Team,8,Red Bull Ring,BEA,OCO,Medium,1,1,16,2,17,784,1289
+2026,Haas F1 Team,8,Red Bull Ring,BEA,OCO,Hard,2,3,15,4,18,690,470
+2026,Audi,8,Red Bull Ring,HUL,BOR,Hard,3,3,20,2,25,-26,310
+2026,Audi,8,Red Bull Ring,HUL,BOR,Medium,2,2,16,2,23,177,809
+2026,Mercedes,9,Silverstone,RUS,ANT,Medium,1,1,20,2,21,18,-176
+2026,Ferrari,9,Silverstone,LEC,HAM,Medium,1,1,20,2,21,196,191
+2026,Ferrari,9,Silverstone,LEC,HAM,Hard,2,2,17,2,22,12,92
+2026,McLaren,9,Silverstone,NOR,PIA,Hard,2,2,8,2,9,1191,1341
+2026,Racing Bulls,9,Silverstone,LIN,LAW,Medium,1,1,23,2,26,-167,-194
+2026,Racing Bulls,9,Silverstone,LIN,LAW,Hard,2,2,14,2,18,445,-236
+2026,Alpine,9,Silverstone,GAS,COL,Hard,2,2,20,2,24,235,34
+2026,Alpine,9,Silverstone,GAS,COL,Medium,1,1,20,2,21,-343,-405
+2026,Haas F1 Team,9,Silverstone,BEA,OCO,Medium,1,1,19,2,20,-210,-234
+2026,Haas F1 Team,9,Silverstone,BEA,OCO,Hard,2,2,13,3,17,884,718
+2026,Aston Martin,9,Silverstone,ALO,STR,Hard,2,2,16,6,25,784,-609
+2026,Aston Martin,9,Silverstone,ALO,STR,Medium,1,1,16,2,17,366,116
+2026,Cadillac,9,Silverstone,PER,BOT,Medium,1,1,19,2,20,-128,44
+2026,Cadillac,9,Silverstone,PER,BOT,Hard,2,2,12,3,16,696,98
+2026,Ferrari,10,Spa-Francorchamps,LEC,HAM,Hard,2,2,22,3,24,-90,16
+2026,Ferrari,10,Spa-Francorchamps,LEC,HAM,Medium,1,1,12,6,17,34,780
+2026,Red Bull Racing,10,Spa-Francorchamps,VER,HAD,Hard,2,4,20,6,25,103,-193
+2026,McLaren,10,Spa-Francorchamps,NOR,PIA,Hard,1,2,14,6,24,-794,226
+2026,Racing Bulls,10,Spa-Francorchamps,LIN,LAW,Hard,2,2,21,8,28,-63,-590
+2026,Racing Bulls,10,Spa-Francorchamps,LIN,LAW,Medium,1,1,9,6,14,830,-60
+2026,Alpine,10,Spa-Francorchamps,GAS,COL,Hard,2,2,22,2,29,-398,-478
+2026,Alpine,10,Spa-Francorchamps,GAS,COL,Medium,1,1,8,6,13,154,870
+2026,Haas F1 Team,10,Spa-Francorchamps,BEA,OCO,Hard,3,3,18,7,24,-150,-101
+2026,Haas F1 Team,10,Spa-Francorchamps,BEA,OCO,Hard,2,2,10,5,14,404,-96
+2026,Audi,10,Spa-Francorchamps,HUL,BOR,Hard,2,2,22,3,24,-778,130
+2026,Audi,10,Spa-Francorchamps,HUL,BOR,Medium,1,1,12,6,17,-633,98
+2026,Williams,10,Spa-Francorchamps,ALB,SAI,Hard,2,2,18,9,26,-375,-2
+2026,Mercedes,11,Hungaroring,RUS,ANT,Hard,2,2,25,2,26,454,-79
+2026,Mercedes,11,Hungaroring,RUS,ANT,Medium,1,1,20,2,21,-725,-54
+2026,Mercedes,11,Hungaroring,RUS,ANT,Hard,3,3,11,6,16,153,562
+2026,Ferrari,11,Hungaroring,LEC,HAM,Hard,3,3,18,2,19,347,258
+2026,Ferrari,11,Hungaroring,LEC,HAM,Hard,2,2,15,2,16,662,266
+2026,Ferrari,11,Hungaroring,LEC,HAM,Soft,4,4,12,6,17,699,-217
+2026,Ferrari,11,Hungaroring,LEC,HAM,Soft,1,1,8,5,12,-538,539
+2026,Red Bull Racing,11,Hungaroring,VER,HAD,Hard,2,2,21,2,22,228,1160
+2026,Red Bull Racing,11,Hungaroring,VER,HAD,Medium,1,1,12,2,13,278,751
+2026,Racing Bulls,11,Hungaroring,LIN,LAW,Hard,2,2,19,2,20,-146,234
+2026,Racing Bulls,11,Hungaroring,LIN,LAW,Medium,1,1,18,2,19,558,765
+2026,Alpine,11,Hungaroring,GAS,COL,Hard,2,2,20,2,21,671,332
+2026,Alpine,11,Hungaroring,GAS,COL,Hard,3,3,14,2,15,477,931
+2026,Alpine,11,Hungaroring,GAS,COL,Medium,1,1,13,2,14,513,307
+2026,Haas F1 Team,11,Hungaroring,BEA,OCO,Hard,3,3,19,2,26,757,-218
+2026,Haas F1 Team,11,Hungaroring,BEA,OCO,Hard,2,2,16,2,17,2508,570
+2026,Haas F1 Team,11,Hungaroring,BEA,OCO,Medium,1,1,15,2,16,151,688
+2026,Audi,11,Hungaroring,HUL,BOR,Hard,2,2,18,2,19,-410,415
+2026,Williams,11,Hungaroring,ALB,SAI,Medium,1,2,23,2,24,-193,645
+2026,Williams,11,Hungaroring,ALB,SAI,Soft,3,4,7,8,14,1810,530
+2026,Aston Martin,11,Hungaroring,ALO,STR,Soft,3,3,11,7,17,78,132
+2026,Aston Martin,11,Hungaroring,ALO,STR,Soft,1,1,6,2,7,-2070,-30
+2026,Mercedes,12,Zandvoort,RUS,ANT,Hard,3,3,17,2,18,284,556
+2026,Mercedes,12,Zandvoort,RUS,ANT,Hard,4,4,13,2,14,-68,131
+2026,Mercedes,12,Zandvoort,RUS,ANT,Medium,2,2,12,5,16,42,469
+2026,Ferrari,12,Zandvoort,LEC,HAM,Soft,2,2,13,6,18,240,-82
+2026,Ferrari,12,Zandvoort,LEC,HAM,Hard,4,3,10,2,11,-172,1076
+2026,McLaren,12,Zandvoort,NOR,PIA,Hard,3,3,24,2,25,326,563
+2026,Racing Bulls,12,Zandvoort,LIN,TSU,Hard,4,3,20,2,25,-513,-283
+2026,Alpine,12,Zandvoort,GAS,COL,Hard,3,4,22,2,23,-638,548
+2026,Alpine,12,Zandvoort,GAS,COL,Medium,2,3,11,8,18,410,1760
+2026,Audi,12,Zandvoort,HUL,BOR,Soft,2,2,6,6,11,-997,-4933
+2026,Red Bull Racing,13,Monza,VER,LAW,Medium,2,3,17,5,24,-222,-262
+2026,McLaren,13,Monza,NOR,PIA,Hard,2,2,45,3,50,-346,-190
+2026,Alpine,13,Monza,GAS,COL,Hard,2,2,45,3,50,-355,-547
+2026,Haas F1 Team,13,Monza,BEA,OCO,Hard,2,2,21,3,23,-159,-659
+2026,Audi,13,Monza,HUL,BOR,Medium,3,2,20,7,29,-570,-341
+2026,Williams,13,Monza,ALB,SAI,Hard,2,2,21,3,23,-758,-716
+2026,Mercedes,14,Madring,RUS,ANT,Hard,3,2,27,3,29,-628,-480
+2026,Red Bull Racing,14,Madring,VER,LAW,Hard,2,1,38,3,43,-520,-820
+2026,McLaren,14,Madring,NOR,PIA,Hard,2,1,37,2,41,-365,-1142
+2026,Racing Bulls,14,Madring,LIN,TSU,Hard,2,1,30,3,35,-450,-1449
+2026,Alpine,14,Madring,GAS,COL,Hard,1,2,37,3,42,-1110,-579
+2026,Haas F1 Team,14,Madring,BEA,OCO,Hard,1,2,27,3,32,-1945,-897
+2026,Audi,14,Madring,HUL,BOR,Hard,2,1,37,3,42,-363,-945
+2026,Mercedes,15,Baku City Circuit,RUS,ANT,Medium,1,1,28,4,31,-507,-934
+2026,Mercedes,15,Baku City Circuit,RUS,ANT,Soft,3,3,11,10,20,-594,-1830
+2026,Ferrari,15,Baku City Circuit,LEC,HAM,Soft,1,1,29,2,30,-593,-574
+2026,Ferrari,15,Baku City Circuit,LEC,HAM,Medium,3,3,12,9,20,168,-922
+2026,Racing Bulls,15,Baku City Circuit,LIN,LAW,Soft,3,3,6,10,15,-2975,1955
+2026,Haas F1 Team,15,Baku City Circuit,BEA,OCO,Soft,1,1,28,2,29,-448,-746
+2026,Haas F1 Team,15,Baku City Circuit,BEA,OCO,Medium,3,3,12,10,21,-268,130
+2026,Audi,15,Baku City Circuit,HUL,BOR,Medium,1,1,28,2,29,-378,-582
+2026,Audi,15,Baku City Circuit,HUL,BOR,Soft,3,3,10,10,19,892,-951
+2026,Red Bull Racing,16,Sepang International,VER,HAD,Soft,4,3,25,8,36,-178,-450
+2026,Racing Bulls,16,Sepang International,LIN,LAW,Hard,3,3,14,5,18,632,-537
+2026,Haas F1 Team,16,Sepang International,BEA,OCO,Hard,4,3,15,5,31,-262,-84
+2026,Audi,16,Sepang International,HUL,BOR,Soft,4,5,14,10,23,845,1883
+2026,Aston Martin,16,Sepang International,ALO,STR,Soft,4,5,13,5,27,-1267,-581
+2026,Mercedes,17,Marina Bay,RUS,ANT,Soft,2,3,18,6,23,-105,314
+2026,Mercedes,17,Marina Bay,RUS,ANT,Medium,1,2,11,2,15,-2193,-78
+2026,Ferrari,17,Marina Bay,LEC,HAM,Soft,3,2,18,6,23,605,45
+2026,Red Bull Racing,17,Marina Bay,VER,HAD,Soft,1,2,26,2,31,63,-220
+2026,McLaren,17,Marina Bay,NOR,PIA,Soft,1,1,27,2,31,62,88
+2026,Haas F1 Team,17,Marina Bay,BEA,OCO,Soft,1,1,23,2,27,-18,-32
+2026,Haas F1 Team,17,Marina Bay,BEA,OCO,Medium,2,2,21,2,28,337,108
+2026,Cadillac,17,Marina Bay,PER,BOT,Soft,3,2,15,4,21,277,-279
+2026,Cadillac,17,Marina Bay,PER,BOT,Medium,2,1,12,2,16,1227,-814
+2026,Mercedes,18,Circuit of the Americas,RUS,ANT,Hard,2,2,25,2,26,346,-102
+2026,Mercedes,18,Circuit of the Americas,RUS,ANT,Medium,1,1,18,4,21,558,304
+2026,Ferrari,18,Circuit of the Americas,LEC,HAM,Medium,2,2,22,2,23,216,69
+2026,Ferrari,18,Circuit of the Americas,LEC,HAM,Hard,3,3,11,2,17,690,-444
+2026,Ferrari,18,Circuit of the Americas,LEC,HAM,Soft,1,1,9,6,14,758,598
+2026,Red Bull Racing,18,Circuit of the Americas,VER,HAD,Soft,2,1,14,4,17,869,42
+2026,McLaren,18,Circuit of the Americas,NOR,PIA,Hard,2,2,34,2,40,74,-24
+2026,McLaren,18,Circuit of the Americas,NOR,PIA,Medium,1,1,11,4,14,542,693
+2026,Racing Bulls,18,Circuit of the Americas,LIN,LAW,Soft,1,1,14,4,17,570,755
+2026,Audi,18,Circuit of the Americas,HUL,BOR,Soft,1,1,22,4,25,-444,-513
+2026,Audi,18,Circuit of the Americas,HUL,BOR,Hard,2,2,20,2,21,-114,233
+2026,Williams,18,Circuit of the Americas,ALB,SAI,Hard,3,2,18,2,19,1469,660
+2026,Williams,18,Circuit of the Americas,ALB,SAI,Soft,1,1,12,4,15,849,-12
+2026,Aston Martin,18,Circuit of the Americas,ALO,STR,Soft,1,2,22,4,27,-534,-691
+2026,Mercedes,19,Hermanos Rodríguez,RUS,ANT,Soft,1,1,25,5,35,158,-147
+2026,Mercedes,19,Hermanos Rodríguez,RUS,ANT,Soft,4,3,19,7,30,165,0
+2026,Ferrari,19,Hermanos Rodríguez,LEC,HAM,Soft,3,4,19,6,29,319,-106
+2026,Ferrari,19,Hermanos Rodríguez,LEC,HAM,Soft,1,1,16,5,26,420,143
+2026,Ferrari,19,Hermanos Rodríguez,LEC,HAM,Medium,2,2,14,2,15,379,505
+2026,Red Bull Racing,19,Hermanos Rodríguez,VER,HAD,Medium,1,2,21,3,26,222,372
+2026,Red Bull Racing,19,Hermanos Rodríguez,VER,HAD,Soft,3,4,19,6,29,-72,-82
+2026,McLaren,19,Hermanos Rodríguez,NOR,PIA,Soft,1,1,21,2,25,-30,-171
+2026,McLaren,19,Hermanos Rodríguez,NOR,PIA,Soft,3,4,15,5,26,153,310
+2026,Alpine,19,Hermanos Rodríguez,GAS,COL,Medium,2,1,22,2,26,498,102
+2026,Alpine,19,Hermanos Rodríguez,GAS,COL,Soft,4,3,17,6,28,123,188
+2026,Audi,19,Hermanos Rodríguez,HUL,BOR,Medium,1,1,26,2,30,66,26
+2026,Audi,19,Hermanos Rodríguez,HUL,BOR,Soft,3,3,11,6,16,-782,183
+2026,Williams,19,Hermanos Rodríguez,ALB,SAI,Soft,2,1,18,2,22,298,-185
+2026,Williams,19,Hermanos Rodríguez,ALB,SAI,Soft,5,4,11,8,27,176,-436
+2026,Mercedes,20,Interlagos,RUS,ANT,Soft,2,2,34,2,35,-1803,-1188
+2026,Mercedes,20,Interlagos,RUS,ANT,Intermediate,1,1,14,2,15,-505,120
+2026,Mercedes,20,Interlagos,RUS,ANT,Intermediate,3,4,8,2,9,3393,6698
+2026,Ferrari,20,Interlagos,LEC,HAM,Soft,2,3,22,2,23,-2766,541
+2026,Ferrari,20,Interlagos,LEC,HAM,Intermediate,1,1,12,2,13,459,62
+2026,Ferrari,20,Interlagos,LEC,HAM,Intermediate,3,4,7,2,8,5077,8535
+2026,Red Bull Racing,20,Interlagos,VER,HAD,Soft,2,2,26,2,27,-1070,-1200
+2026,Red Bull Racing,20,Interlagos,VER,HAD,Intermediate,1,1,14,2,15,-822,-177
+2026,Red Bull Racing,20,Interlagos,VER,HAD,Soft,3,3,10,2,11,670,5180
+2026,Red Bull Racing,20,Interlagos,VER,HAD,Intermediate,4,4,8,2,9,4048,5281
+2026,McLaren,20,Interlagos,NOR,PIA,Soft,2,2,31,2,32,-996,-1239
+2026,McLaren,20,Interlagos,NOR,PIA,Intermediate,1,1,14,2,15,-485,-1253
+2026,McLaren,20,Interlagos,NOR,PIA,Soft,3,3,9,2,10,1775,7013
+2026,McLaren,20,Interlagos,NOR,PIA,Intermediate,4,4,8,2,9,2987,8822
+2026,Racing Bulls,20,Interlagos,LIN,LAW,Soft,2,2,27,2,28,-1996,-1763
+2026,Racing Bulls,20,Interlagos,LIN,LAW,Intermediate,1,1,14,2,15,-160,-153
+2026,Racing Bulls,20,Interlagos,LIN,LAW,Soft,3,3,11,2,12,-1730,3712
+2026,Racing Bulls,20,Interlagos,LIN,LAW,Intermediate,4,4,8,2,9,2005,5841
+2026,Alpine,20,Interlagos,GAS,COL,Soft,3,2,22,2,23,1309,-1477
+2026,Alpine,20,Interlagos,GAS,COL,Intermediate,1,1,15,2,16,-752,-156
+2026,Alpine,20,Interlagos,GAS,COL,Intermediate,4,4,8,2,9,9901,7901
+2026,Haas F1 Team,20,Interlagos,BEA,CAM,Soft,2,2,30,2,31,-1788,-2410
+2026,Haas F1 Team,20,Interlagos,BEA,CAM,Intermediate,1,1,13,2,14,282,1767
+2026,Haas F1 Team,20,Interlagos,BEA,CAM,Intermediate,4,4,8,2,9,4392,-3984
+2026,Haas F1 Team,20,Interlagos,BEA,CAM,Soft,3,3,8,2,9,5002,6071
+2026,Audi,20,Interlagos,HUL,BOR,Soft,2,3,26,2,27,-2075,154
+2026,Audi,20,Interlagos,HUL,BOR,Intermediate,1,1,14,2,15,400,-121
+2026,Audi,20,Interlagos,HUL,BOR,Intermediate,4,4,8,2,9,2507,1456
+2026,Williams,20,Interlagos,ALB,SAI,Soft,2,2,25,2,26,-2043,-2678
+2026,Williams,20,Interlagos,ALB,SAI,Soft,3,3,14,2,15,985,3882
+2026,Williams,20,Interlagos,ALB,SAI,Intermediate,1,1,12,2,13,362,341
+2026,Williams,20,Interlagos,ALB,SAI,Intermediate,4,4,7,2,8,965,8770
+2026,Ferrari,21,Las Vegas Strip,LEC,HAM,Medium,2,2,23,8,30,-580,-232
+2026,Ferrari,21,Las Vegas Strip,LEC,HAM,Soft,1,1,17,2,18,-719,-968
+2026,Red Bull Racing,21,Las Vegas Strip,VER,HAD,Soft,1,1,16,5,20,-1025,-911
+2026,McLaren,21,Las Vegas Strip,NOR,PIA,Medium,2,2,24,8,31,-718,-484
+2026,McLaren,21,Las Vegas Strip,NOR,PIA,Soft,1,1,17,2,18,-1599,-966
+2026,Alpine,21,Las Vegas Strip,GAS,COL,Medium,2,2,24,8,31,-810,-636
+2026,Alpine,21,Las Vegas Strip,GAS,COL,Soft,1,1,17,6,22,-541,-902
+2026,Haas F1 Team,21,Las Vegas Strip,BEA,CAM,Soft,2,3,22,8,29,-546,-380
+2026,Audi,21,Las Vegas Strip,HUL,BOR,Medium,2,2,24,8,31,-741,-721
+2026,Audi,21,Las Vegas Strip,HUL,BOR,Soft,1,1,17,2,18,-1218,-1107
+2026,Mercedes,22,Lusail,RUS,ANT,Hard,3,3,21,2,22,396,-36
+2026,Mercedes,22,Lusail,RUS,ANT,Hard,2,2,20,3,22,654,356
+2026,Mercedes,22,Lusail,RUS,ANT,Medium,1,1,9,2,10,-74,205
+2026,Ferrari,22,Lusail,LEC,HAM,Hard,3,3,19,2,20,-168,223
+2026,Ferrari,22,Lusail,LEC,HAM,Hard,2,2,13,2,14,782,255
+2026,Ferrari,22,Lusail,LEC,HAM,Medium,1,1,10,2,14,625,164
+2026,Red Bull Racing,22,Lusail,VER,HAD,Hard,3,3,25,2,26,-273,-224
+2026,Red Bull Racing,22,Lusail,VER,HAD,Hard,2,2,17,3,19,502,193
+2026,Red Bull Racing,22,Lusail,VER,HAD,Medium,1,1,9,2,10,-470,1246
+2026,McLaren,22,Lusail,NOR,PIA,Hard,2,2,19,3,21,494,-34
+2026,McLaren,22,Lusail,NOR,PIA,Medium,3,3,18,2,19,221,423
+2026,McLaren,22,Lusail,NOR,PIA,Medium,1,1,9,2,10,852,78
+2026,Alpine,22,Lusail,GAS,COL,Hard,2,1,22,2,26,-450,-573
+2026,Haas F1 Team,22,Lusail,BEA,CAM,Hard,3,2,22,4,25,-160,-125
+2026,Haas F1 Team,22,Lusail,BEA,CAM,Medium,1,1,8,2,9,-136,341
+2026,Audi,22,Lusail,HUL,BOR,Medium,3,3,18,2,19,756,-298
+2026,Audi,22,Lusail,HUL,BOR,Hard,2,2,16,5,20,-6,-318
+2026,Audi,22,Lusail,HUL,BOR,Medium,1,1,7,2,8,-23,-25
+2026,Williams,22,Lusail,ALB,SAI,Hard,3,3,21,2,22,-8,-512
+2026,Williams,22,Lusail,ALB,SAI,Hard,2,2,14,3,16,1316,-110
+2026,Williams,22,Lusail,ALB,SAI,Medium,1,1,9,2,10,727,419
+2026,Cadillac,22,Lusail,PER,BOT,Hard,2,3,22,2,23,709,-75
+2026,Cadillac,22,Lusail,PER,BOT,Hard,1,2,13,5,20,429,1105
+2026,Mercedes,23,Yas Marina,RUS,ANT,Soft,3,3,21,5,29,476,45
+2026,Mercedes,23,Yas Marina,RUS,ANT,Medium,2,2,11,2,12,774,691
+2026,Mercedes,23,Yas Marina,RUS,ANT,Soft,1,1,11,7,17,686,890
+2026,Ferrari,23,Yas Marina,LEC,HAM,Soft,3,3,16,8,23,558,538
+2026,Ferrari,23,Yas Marina,LEC,HAM,Medium,2,2,15,2,16,537,1128
+2026,Ferrari,23,Yas Marina,LEC,HAM,Soft,1,1,12,4,15,941,939
+2026,Red Bull Racing,23,Yas Marina,VER,HAD,Medium,2,2,18,2,19,962,1422
+2026,Red Bull Racing,23,Yas Marina,VER,HAD,Soft,3,3,16,9,24,413,549
+2026,Red Bull Racing,23,Yas Marina,VER,HAD,Soft,1,1,8,7,14,1095,778
+2026,McLaren,23,Yas Marina,NOR,PIA,Soft,1,1,27,7,33,168,251
+2026,McLaren,23,Yas Marina,NOR,PIA,Medium,2,2,17,2,24,593,418
+2026,Haas F1 Team,23,Yas Marina,BEA,CAM,Soft,1,1,17,4,20,405,905
+2026,Haas F1 Team,23,Yas Marina,BEA,CAM,Soft,3,3,14,3,16,273,544
+2026,Haas F1 Team,23,Yas Marina,BEA,CAM,Medium,2,2,12,2,13,167,1462
+2026,Williams,23,Yas Marina,ALB,SAI,Soft,2,3,18,2,22,452,-198
+2026,Aston Martin,23,Yas Marina,ALO,STR,Soft,3,3,16,5,20,-24,408
+2026,Aston Martin,23,Yas Marina,ALO,STR,Medium,2,2,11,2,12,1146,812
+2026,Aston Martin,23,Yas Marina,ALO,STR,Soft,1,1,11,4,14,1458,1395
+2025,McLaren,1,Albert Park,NOR,PIA,Intermediate,4,4,25,10,34,-1878,-1765
+2025,McLaren,1,Albert Park,NOR,PIA,Intermediate,6,6,6,3,14,-7160,-14920
+2025,Mercedes,1,Albert Park,RUS,ANT,Intermediate,4,4,24,10,33,-1899,-2647
+2025,Mercedes,1,Albert Park,RUS,ANT,Intermediate,6,6,6,3,14,-4310,-3980
+2025,Ferrari,1,Albert Park,LEC,HAM,Intermediate,4,4,24,10,33,-2095,-2016
+2025,McLaren,2,Shanghai International,NOR,PIA,Hard,2,2,40,2,41,-450,-442
+2025,McLaren,2,Shanghai International,NOR,PIA,Medium,1,1,12,2,13,692,433
+2025,Mercedes,2,Shanghai International,RUS,ANT,Hard,2,2,41,2,42,-458,-637
+2025,Mercedes,2,Shanghai International,RUS,ANT,Medium,1,1,10,2,11,1219,993
+2025,Red Bull Racing,2,Shanghai International,VER,LAW,Hard,2,3,25,2,26,-531,347
+2025,Williams,2,Shanghai International,ALB,SAI,Hard,2,2,35,2,36,-616,-401
+2025,Williams,2,Shanghai International,ALB,SAI,Medium,1,1,15,2,16,-502,6
+2025,Racing Bulls,2,Shanghai International,HAD,TSU,Hard,2,2,19,2,20,-320,-245
+2025,Racing Bulls,2,Shanghai International,HAD,TSU,Hard,3,3,9,2,10,-413,-33
+2025,Racing Bulls,2,Shanghai International,HAD,TSU,Medium,1,1,9,2,10,28,579
+2025,Haas F1 Team,2,Shanghai International,BEA,OCO,Hard,1,2,24,2,25,-385,-368
+2025,Kick Sauber,2,Shanghai International,HUL,BOR,Hard,2,3,28,2,29,220,462
+2025,McLaren,3,Suzuka,NOR,PIA,Hard,2,2,31,2,32,-426,-485
+2025,McLaren,3,Suzuka,NOR,PIA,Medium,1,1,18,2,19,-439,-359
+2025,Mercedes,3,Suzuka,RUS,ANT,Hard,2,2,21,2,22,-806,-313
+2025,Mercedes,3,Suzuka,RUS,ANT,Medium,1,1,17,2,18,-177,-196
+2025,Red Bull Racing,3,Suzuka,VER,TSU,Hard,2,2,29,2,30,-465,-472
+2025,Red Bull Racing,3,Suzuka,VER,TSU,Medium,1,1,19,2,20,-252,-301
+2025,Ferrari,3,Suzuka,LEC,HAM,Hard,2,1,28,2,29,-334,-366
+2025,Williams,3,Suzuka,ALB,SAI,Medium,1,1,22,2,23,-283,-368
+2025,Racing Bulls,3,Suzuka,HAD,LAW,Medium,1,1,23,2,24,-338,-388
+2025,Aston Martin,3,Suzuka,ALO,STR,Hard,2,2,19,3,21,-490,-503
+2025,Haas F1 Team,3,Suzuka,BEA,OCO,Hard,2,1,29,3,31,-416,-530
+2025,Kick Sauber,3,Suzuka,HUL,BOR,Hard,2,1,29,2,30,-50,-627
+2025,Alpine,3,Suzuka,GAS,DOO,Hard,2,2,28,2,29,-370,-301
+2025,McLaren,4,Bahrain International,NOR,PIA,Medium,3,3,21,5,25,790,117
+2025,McLaren,4,Bahrain International,NOR,PIA,Medium,2,2,16,2,17,368,-130
+2025,McLaren,4,Bahrain International,NOR,PIA,Soft,1,1,8,5,12,1482,1403
+2025,Mercedes,4,Bahrain International,RUS,ANT,Soft,3,4,21,8,28,859,908
+2025,Mercedes,4,Bahrain International,RUS,ANT,Medium,2,2,13,2,14,-148,737
+2025,Mercedes,4,Bahrain International,RUS,ANT,Soft,1,1,10,5,14,1106,1644
+2025,Red Bull Racing,4,Bahrain International,VER,TSU,Medium,3,2,14,2,20,387,1072
+2025,Red Bull Racing,4,Bahrain International,VER,TSU,Soft,1,1,8,5,12,1723,2254
+2025,Ferrari,4,Bahrain International,LEC,HAM,Hard,3,3,21,5,25,920,993
+2025,Ferrari,4,Bahrain International,LEC,HAM,Medium,1,1,15,2,16,542,440
+2025,Ferrari,4,Bahrain International,LEC,HAM,Medium,2,2,13,2,14,763,-273
+2025,Racing Bulls,4,Bahrain International,HAD,LAW,Medium,2,1,12,2,13,752,344
+2025,Aston Martin,4,Bahrain International,ALO,STR,Hard,3,3,21,5,25,171,360
+2025,Aston Martin,4,Bahrain International,ALO,STR,Medium,2,2,14,2,15,512,71
+2025,Haas F1 Team,4,Bahrain International,BEA,OCO,Soft,1,1,6,2,7,-943,1410
+2025,Alpine,4,Bahrain International,GAS,DOO,Hard,3,3,23,2,29,994,724
+2025,Alpine,4,Bahrain International,GAS,DOO,Medium,2,2,16,2,17,708,1146
+2025,McLaren,5,Jeddah Corniche,NOR,PIA,Hard,1,2,27,5,31,-650,-75
+2025,Mercedes,5,Jeddah Corniche,RUS,ANT,Hard,2,2,29,2,30,221,-426
+2025,Mercedes,5,Jeddah Corniche,RUS,ANT,Medium,1,1,14,5,18,445,485
+2025,Ferrari,5,Jeddah Corniche,LEC,HAM,Hard,2,2,20,2,21,-80,-679
+2025,Ferrari,5,Jeddah Corniche,LEC,HAM,Medium,1,1,18,5,22,-40,269
+2025,Williams,5,Jeddah Corniche,ALB,SAI,Hard,2,2,27,2,28,-336,-346
+2025,Williams,5,Jeddah Corniche,ALB,SAI,Medium,1,1,16,5,20,248,283
+2025,Racing Bulls,5,Jeddah Corniche,HAD,LAW,Hard,1,2,27,5,31,-282,-885
+2025,Aston Martin,5,Jeddah Corniche,ALO,STR,Hard,2,1,26,6,31,-785,-319
+2025,Haas F1 Team,5,Jeddah Corniche,BEA,OCO,Hard,2,2,29,4,32,-787,-185
+2025,Kick Sauber,5,Jeddah Corniche,HUL,BOR,Hard,1,2,28,5,32,-199,-143
+2025,McLaren,6,Miami International,NOR,PIA,Medium,1,1,29,2,32,-723,-455
+2025,McLaren,6,Miami International,NOR,PIA,Hard,2,2,25,1,25,222,120
+2025,Red Bull Racing,6,Miami International,VER,TSU,Medium,1,1,28,2,32,-203,-229
+2025,Red Bull Racing,6,Miami International,VER,TSU,Hard,2,2,25,1,25,-49,-108
+2025,Williams,6,Miami International,ALB,SAI,Hard,2,2,25,1,25,-359,-289
+2025,Williams,6,Miami International,ALB,SAI,Medium,1,1,21,8,30,-486,-380
+2025,Aston Martin,6,Miami International,ALO,STR,Hard,1,2,29,3,33,-263,-270
+2025,McLaren,7,Imola,NOR,PIA,Hard,2,3,14,2,15,-774,73
+2025,McLaren,7,Imola,NOR,PIA,Medium,1,1,11,2,12,838,176
+2025,Ferrari,7,Imola,LEC,HAM,Hard,2,1,17,2,18,420,478
+2025,Ferrari,7,Imola,LEC,HAM,Hard,3,3,8,9,16,58,-1491
+2025,Williams,7,Imola,ALB,SAI,Hard,2,3,15,2,16,-264,-237
+2025,Williams,7,Imola,ALB,SAI,Medium,1,1,9,2,10,342,762
+2025,Racing Bulls,7,Imola,HAD,LAW,Hard,2,3,15,2,16,-129,487
+2025,Racing Bulls,7,Imola,HAD,LAW,Medium,1,1,8,2,9,-272,-1221
+2025,Aston Martin,7,Imola,ALO,STR,Hard,2,2,30,3,32,252,307
+2025,Aston Martin,7,Imola,ALO,STR,Medium,1,1,10,5,14,1095,782
+2025,Aston Martin,7,Imola,ALO,STR,Medium,3,3,7,15,21,-35,-965
+2025,Kick Sauber,7,Imola,HUL,BOR,Hard,1,2,15,2,16,30,417
+2025,Alpine,7,Imola,GAS,COL,Hard,2,2,18,2,19,852,462
+2025,Alpine,7,Imola,GAS,COL,Hard,3,3,8,9,16,1316,-644
+2025,Alpine,7,Imola,GAS,COL,Medium,1,1,7,2,8,-1370,-1748
+2025,McLaren,8,Circuit de Monaco,NOR,PIA,Hard,3,3,27,3,29,412,774
+2025,McLaren,8,Circuit de Monaco,NOR,PIA,Hard,2,2,26,3,28,-415,-378
+2025,McLaren,8,Circuit de Monaco,NOR,PIA,Medium,1,1,17,2,18,-7305,-5286
+2025,Mercedes,8,Circuit de Monaco,RUS,ANT,Hard,1,1,51,2,52,-829,-484
+2025,Red Bull Racing,8,Circuit de Monaco,VER,TSU,Hard,1,2,25,3,27,-2796,-1594
+2025,Ferrari,8,Circuit de Monaco,LEC,HAM,Hard,2,2,24,4,27,-182,201
+2025,Ferrari,8,Circuit de Monaco,LEC,HAM,Medium,3,3,21,6,26,775,-123
+2025,Williams,8,Circuit de Monaco,ALB,SAI,Hard,3,1,35,3,37,-1516,-734
+2025,Racing Bulls,8,Circuit de Monaco,HAD,LAW,Hard,3,3,36,4,39,486,406
+2025,Racing Bulls,8,Circuit de Monaco,HAD,LAW,Medium,1,1,12,2,13,-11930,-16833
+2025,Haas F1 Team,8,Circuit de Monaco,BEA,OCO,Medium,3,2,10,7,16,3964,941
+2025,Kick Sauber,8,Circuit de Monaco,HUL,BOR,Hard,2,2,23,3,25,1048,334
+2025,McLaren,9,Barcelona-Catalunya,NOR,PIA,Medium,2,2,25,2,26,58,-175
+2025,McLaren,9,Barcelona-Catalunya,NOR,PIA,Soft,1,1,19,2,20,162,337
+2025,Red Bull Racing,9,Barcelona-Catalunya,VER,TSU,Soft,2,2,14,2,15,710,1302
+2025,Ferrari,9,Barcelona-Catalunya,LEC,HAM,Medium,2,2,21,2,22,576,-150
+2025,Ferrari,9,Barcelona-Catalunya,LEC,HAM,Soft,1,1,13,5,17,530,997
+2025,Racing Bulls,9,Barcelona-Catalunya,HAD,LAW,Medium,2,2,24,2,25,-94,-154
+2025,Racing Bulls,9,Barcelona-Catalunya,HAD,LAW,Soft,1,1,13,5,17,185,-626
+2025,Haas F1 Team,9,Barcelona-Catalunya,BEA,OCO,Medium,2,2,21,2,22,-80,564
+2025,Haas F1 Team,9,Barcelona-Catalunya,BEA,OCO,Medium,3,3,10,2,11,-775,1640
+2025,Haas F1 Team,9,Barcelona-Catalunya,BEA,OCO,Soft,1,1,6,2,7,-2130,-1020
+2025,Kick Sauber,9,Barcelona-Catalunya,HUL,BOR,Medium,2,2,28,2,29,-284,71
+2025,Alpine,9,Barcelona-Catalunya,GAS,COL,Medium,3,2,22,2,23,-559,795
+2025,Alpine,9,Barcelona-Catalunya,GAS,COL,Soft,1,1,8,4,11,670,989
+2025,Mercedes,10,Gilles Villeneuve,RUS,ANT,Hard,3,3,23,3,25,-563,-438
+2025,Mercedes,10,Gilles Villeneuve,RUS,ANT,Hard,2,2,22,4,25,-222,-398
+2025,Mercedes,10,Gilles Villeneuve,RUS,ANT,Medium,1,1,8,8,15,1183,-227
+2025,Red Bull Racing,10,Gilles Villeneuve,VER,TSU,Hard,3,1,28,3,30,-388,-35
+2025,Ferrari,10,Gilles Villeneuve,LEC,HAM,Hard,1,2,25,3,27,-601,-498
+2025,Ferrari,10,Gilles Villeneuve,LEC,HAM,Hard,2,3,20,3,22,-54,-374
+2025,Aston Martin,10,Gilles Villeneuve,ALO,STR,Hard,2,2,25,4,28,-351,415
+2025,Haas F1 Team,10,Gilles Villeneuve,BEA,OCO,Hard,2,1,46,3,48,-190,-208
+2025,Kick Sauber,10,Gilles Villeneuve,HUL,BOR,Hard,2,1,45,3,47,-471,-179
+2025,Alpine,10,Gilles Villeneuve,GAS,COL,Hard,1,2,50,3,52,-209,-140
+2025,McLaren,11,Red Bull Ring,NOR,PIA,Hard,2,2,27,2,28,80,305
+2025,McLaren,11,Red Bull Ring,NOR,PIA,Medium,3,3,16,2,17,539,1033
+2025,McLaren,11,Red Bull Ring,NOR,PIA,Medium,1,1,15,5,19,1255,1255
+2025,Ferrari,11,Red Bull Ring,LEC,HAM,Hard,2,2,22,2,23,-214,236
+2025,Ferrari,11,Red Bull Ring,LEC,HAM,Medium,1,1,20,5,24,688,393
+2025,Ferrari,11,Red Bull Ring,LEC,HAM,Medium,3,3,19,2,20,83,403
+2025,Racing Bulls,11,Red Bull Ring,HAD,LAW,Hard,3,2,36,2,37,357,-28
+2025,Racing Bulls,11,Red Bull Ring,HAD,LAW,Medium,2,1,21,5,25,391,254
+2025,Aston Martin,11,Red Bull Ring,ALO,STR,Hard,2,2,25,3,27,46,248
+2025,Aston Martin,11,Red Bull Ring,ALO,STR,Medium,1,1,21,6,26,162,619
+2025,Haas F1 Team,11,Red Bull Ring,BEA,OCO,Hard,2,2,26,2,27,-2,9
+2025,Kick Sauber,11,Red Bull Ring,HUL,BOR,Medium,3,2,26,2,27,-176,82
+2025,Kick Sauber,11,Red Bull Ring,HUL,BOR,Medium,2,1,16,5,20,268,423
+2025,McLaren,12,Silverstone,NOR,PIA,Intermediate,2,2,21,2,31,-2184,-2618
+2025,McLaren,12,Silverstone,NOR,PIA,Intermediate,1,1,9,2,10,-30795,-31142
+2025,McLaren,12,Silverstone,NOR,PIA,Medium,3,3,7,2,8,585,-4968
+2025,Red Bull Racing,12,Silverstone,VER,TSU,Intermediate,2,2,19,2,29,-2728,-655
+2025,Red Bull Racing,12,Silverstone,VER,TSU,Medium,3,3,9,2,10,-9315,-12325
+2025,Red Bull Racing,12,Silverstone,VER,TSU,Intermediate,1,1,9,2,10,-31280,-34871
+2025,Ferrari,12,Silverstone,LEC,HAM,Intermediate,2,2,18,2,29,-2059,-2892
+2025,Ferrari,12,Silverstone,LEC,HAM,Soft,3,3,9,5,13,-2929,-7733
+2025,Williams,12,Silverstone,ALB,SAI,Intermediate,2,2,18,12,29,-1515,-1118
+2025,Williams,12,Silverstone,ALB,SAI,Medium,3,3,9,2,10,-6063,-8316
+2025,Williams,12,Silverstone,ALB,SAI,Intermediate,1,1,9,2,10,-35638,-34338
+2025,Aston Martin,12,Silverstone,ALO,STR,Intermediate,2,3,14,2,25,-920,604
+2025,Haas F1 Team,12,Silverstone,BEA,OCO,Intermediate,2,2,11,13,23,-1455,-2624
+2025,Haas F1 Team,12,Silverstone,BEA,OCO,Medium,3,3,9,2,10,-6372,-2909
+2025,Mercedes,13,Spa-Francorchamps,RUS,ANT,Medium,3,3,29,2,32,-412,-689
+2025,Mercedes,13,Spa-Francorchamps,RUS,ANT,Medium,2,2,8,3,10,3267,3332
+2025,Red Bull Racing,13,Spa-Francorchamps,VER,TSU,Medium,3,3,30,2,31,-457,-509
+2025,Red Bull Racing,13,Spa-Francorchamps,VER,TSU,Medium,2,2,8,3,10,4055,3778
+2025,Ferrari,13,Spa-Francorchamps,LEC,HAM,Medium,3,3,31,2,32,-351,-496
+2025,Ferrari,13,Spa-Francorchamps,LEC,HAM,Medium,2,2,7,3,9,4980,-5335
+2025,Williams,13,Spa-Francorchamps,ALB,SAI,Medium,2,2,8,3,10,3544,3716
+2025,Aston Martin,13,Spa-Francorchamps,ALO,STR,Medium,3,3,29,2,32,-1018,-623
+2025,Aston Martin,13,Spa-Francorchamps,ALO,STR,Medium,2,2,7,3,9,5220,2532
+2025,Haas F1 Team,13,Spa-Francorchamps,BEA,OCO,Medium,3,3,24,9,32,-566,-897
+2025,Kick Sauber,13,Spa-Francorchamps,HUL,BOR,Medium,3,3,29,2,32,-1067,-474
+2025,Kick Sauber,13,Spa-Francorchamps,HUL,BOR,Medium,2,2,7,3,9,4552,2402
+2025,Alpine,13,Spa-Francorchamps,GAS,COL,Medium,3,3,29,2,32,-782,-1144
+2025,Alpine,13,Spa-Francorchamps,GAS,COL,Medium,2,2,7,3,9,3416,2952
+2025,McLaren,14,Hungaroring,NOR,PIA,Hard,2,2,25,3,27,-281,80
+2025,McLaren,14,Hungaroring,NOR,PIA,Medium,1,1,16,2,17,-514,-659
+2025,Mercedes,14,Hungaroring,RUS,ANT,Hard,3,2,25,2,26,416,-314
+2025,Mercedes,14,Hungaroring,RUS,ANT,Medium,1,1,17,2,18,-431,-409
+2025,Red Bull Racing,14,Hungaroring,VER,TSU,Hard,2,3,29,2,30,-235,202
+2025,Red Bull Racing,14,Hungaroring,VER,TSU,Medium,1,1,15,2,16,-602,-516
+2025,Ferrari,14,Hungaroring,LEC,HAM,Hard,2,1,19,2,20,230,-353
+2025,Williams,14,Hungaroring,ALB,SAI,Hard,3,2,30,2,31,394,318
+2025,Williams,14,Hungaroring,ALB,SAI,Soft,1,1,12,2,13,-1061,-872
+2025,Racing Bulls,14,Hungaroring,HAD,LAW,Medium,1,1,31,2,32,75,-203
+2025,Racing Bulls,14,Hungaroring,HAD,LAW,Hard,2,2,28,2,29,-281,-102
+2025,Aston Martin,14,Hungaroring,ALO,STR,Medium,1,1,34,3,36,-180,-117
+2025,Aston Martin,14,Hungaroring,ALO,STR,Hard,2,2,30,3,32,-422,-324
+2025,Kick Sauber,14,Hungaroring,HUL,BOR,Medium,2,1,34,2,35,286,-179
+2025,Alpine,14,Hungaroring,GAS,COL,Hard,1,2,20,2,21,-281,984
+2025,Mercedes,15,Zandvoort,RUS,ANT,Hard,2,2,23,5,27,167,-163
+2025,Mercedes,15,Zandvoort,RUS,ANT,Medium,1,1,21,2,22,156,-3
+2025,Mercedes,15,Zandvoort,RUS,ANT,Soft,3,4,9,9,22,-27,-10
+2025,Red Bull Racing,15,Zandvoort,VER,TSU,Soft,1,1,17,2,18,230,137
+2025,Red Bull Racing,15,Zandvoort,VER,TSU,Soft,3,3,9,9,22,-393,-542
+2025,Williams,15,Zandvoort,ALB,SAI,Medium,1,1,21,2,22,-101,68
+2025,Racing Bulls,15,Zandvoort,HAD,LAW,Medium,1,1,21,2,22,379,275
+2025,Aston Martin,15,Zandvoort,ALO,STR,Hard,3,2,19,2,32,460,352
+2025,Aston Martin,15,Zandvoort,ALO,STR,Medium,1,1,6,2,7,-1032,-1400
+2025,Haas F1 Team,15,Zandvoort,BEA,OCO,Hard,1,1,45,2,51,-124,-192
+2025,Haas F1 Team,15,Zandvoort,BEA,OCO,Medium,2,2,7,7,19,-843,-1305
+2025,Kick Sauber,15,Zandvoort,HUL,BOR,Hard,2,2,22,9,30,-708,170
+2025,Alpine,15,Zandvoort,GAS,COL,Hard,2,2,21,9,29,465,33
+2025,McLaren,16,Monza,NOR,PIA,Medium,1,1,43,2,44,-314,-450
+2025,Mercedes,16,Monza,RUS,ANT,Medium,1,1,25,2,26,-454,-718
+2025,Mercedes,16,Monza,RUS,ANT,Hard,2,2,24,2,25,-329,-347
+2025,Red Bull Racing,16,Monza,VER,TSU,Medium,1,1,17,2,18,-481,-292
+2025,Red Bull Racing,16,Monza,VER,TSU,Hard,2,2,15,2,16,-167,-620
+2025,Ferrari,16,Monza,LEC,HAM,Medium,1,1,31,2,32,-597,-400
+2025,Ferrari,16,Monza,LEC,HAM,Hard,2,2,14,2,15,-594,-376
+2025,Williams,16,Monza,ALB,SAI,Hard,1,2,22,2,23,-583,-274
+2025,Racing Bulls,16,Monza,HAD,LAW,Hard,1,2,30,3,32,-585,-177
+2025,Haas F1 Team,16,Monza,BEA,OCO,Hard,2,1,33,2,34,-620,-439
+2025,Alpine,16,Monza,GAS,COL,Hard,1,2,18,2,19,-707,-121
+2025,Mercedes,17,Baku City Circuit,RUS,ANT,Hard,1,2,28,6,33,-815,-436
+2025,Red Bull Racing,17,Baku City Circuit,VER,TSU,Hard,1,1,32,6,37,-637,-658
+2025,Red Bull Racing,17,Baku City Circuit,VER,TSU,Medium,2,2,8,8,15,1509,428
+2025,Ferrari,17,Baku City Circuit,LEC,HAM,Hard,2,1,27,6,32,-444,-612
+2025,Williams,17,Baku City Circuit,ALB,SAI,Hard,3,2,23,2,24,-294,-447
+2025,Racing Bulls,17,Baku City Circuit,HAD,LAW,Hard,2,2,21,3,23,-471,-526
+2025,Racing Bulls,17,Baku City Circuit,HAD,LAW,Medium,1,1,14,12,25,-670,-641
+2025,Aston Martin,17,Baku City Circuit,ALO,STR,Medium,1,1,15,9,23,-902,-850
+2025,Aston Martin,17,Baku City Circuit,ALO,STR,Hard,2,2,13,2,14,-262,-218
+2025,Haas F1 Team,17,Baku City Circuit,BEA,OCO,Hard,1,3,22,6,27,-678,-647
+2025,Kick Sauber,17,Baku City Circuit,HUL,BOR,Hard,1,1,20,6,25,-904,-419
+2025,Kick Sauber,17,Baku City Circuit,HUL,BOR,Medium,2,2,11,5,15,-162,-490
+2025,Alpine,17,Baku City Circuit,GAS,COL,Hard,1,2,29,6,34,-614,-169
+2025,McLaren,18,Marina Bay,NOR,PIA,Hard,2,2,34,2,35,229,178
+2025,McLaren,18,Marina Bay,NOR,PIA,Medium,1,1,24,2,25,-453,-698
+2025,Mercedes,18,Marina Bay,RUS,ANT,Hard,2,2,36,2,37,165,163
+2025,Mercedes,18,Marina Bay,RUS,ANT,Medium,1,1,23,2,24,106,-478
+2025,Red Bull Racing,18,Marina Bay,VER,TSU,Hard,2,2,41,2,42,110,340
+2025,Red Bull Racing,18,Marina Bay,VER,TSU,Soft,1,1,8,5,12,-2892,-406
+2025,Ferrari,18,Marina Bay,LEC,HAM,Hard,2,2,20,2,21,-163,-155
+2025,Ferrari,18,Marina Bay,LEC,HAM,Medium,1,1,19,2,20,-456,-380
+2025,Williams,18,Marina Bay,ALB,SAI,Medium,1,1,40,2,41,-417,-358
+2025,Williams,18,Marina Bay,ALB,SAI,Soft,2,2,10,2,11,250,-517
+2025,Aston Martin,18,Marina Bay,ALO,STR,Soft,1,1,25,5,29,-358,-224
+2025,Aston Martin,18,Marina Bay,ALO,STR,Medium,2,2,22,3,24,-379,-1467
+2025,Haas F1 Team,18,Marina Bay,BEA,OCO,Hard,2,2,30,2,31,257,299
+2025,Haas F1 Team,18,Marina Bay,BEA,OCO,Medium,1,1,21,2,22,-540,-698
+2025,Kick Sauber,18,Marina Bay,HUL,BOR,Hard,2,2,17,2,18,300,962
+2025,Kick Sauber,18,Marina Bay,HUL,BOR,Medium,1,1,11,2,12,-1990,-1680
+2025,Alpine,18,Marina Bay,GAS,COL,Medium,1,2,22,2,23,-725,556
+2025,McLaren,19,Circuit of the Americas,NOR,PIA,Medium,1,1,28,2,29,-401,-54
+2025,McLaren,19,Circuit of the Americas,NOR,PIA,Soft,2,2,22,8,29,-32,-165
+2025,Mercedes,19,Circuit of the Americas,RUS,ANT,Medium,1,1,29,2,30,-175,-207
+2025,Mercedes,19,Circuit of the Americas,RUS,ANT,Soft,2,2,22,5,26,132,-147
+2025,Red Bull Racing,19,Circuit of the Americas,VER,TSU,Medium,1,1,27,2,28,-149,56
+2025,Red Bull Racing,19,Circuit of the Americas,VER,TSU,Soft,2,2,22,4,25,-71,-335
+2025,Ferrari,19,Circuit of the Americas,LEC,HAM,Medium,2,1,29,2,30,-261,-95
+2025,Racing Bulls,19,Circuit of the Americas,HAD,LAW,Soft,2,2,25,2,26,58,-343
+2025,Haas F1 Team,19,Circuit of the Americas,BEA,OCO,Medium,1,2,28,2,29,-38,48
+2025,Kick Sauber,19,Circuit of the Americas,HUL,BOR,Medium,1,2,20,2,21,-581,765
+2025,Kick Sauber,19,Circuit of the Americas,HUL,BOR,Soft,2,3,15,5,19,-420,766
+2025,Alpine,19,Circuit of the Americas,GAS,COL,Medium,1,1,25,2,26,-201,-275
+2025,Alpine,19,Circuit of the Americas,GAS,COL,Soft,2,2,22,4,25,345,281
+2025,McLaren,20,Hermanos Rodríguez,NOR,PIA,Soft,1,1,22,5,26,96,-10
+2025,McLaren,20,Hermanos Rodríguez,NOR,PIA,Medium,2,2,21,2,22,-184,365
+2025,Mercedes,20,Hermanos Rodríguez,RUS,ANT,Soft,3,3,22,5,26,975,255
+2025,Mercedes,20,Hermanos Rodríguez,RUS,ANT,Medium,2,2,21,2,22,119,-125
+2025,Mercedes,20,Hermanos Rodríguez,RUS,ANT,Soft,1,1,20,5,24,184,202
+2025,Red Bull Racing,20,Hermanos Rodríguez,VER,TSU,Medium,1,1,34,2,35,148,116
+2025,Red Bull Racing,20,Hermanos Rodríguez,VER,TSU,Soft,2,2,31,5,35,32,169
+2025,Ferrari,20,Hermanos Rodríguez,LEC,HAM,Medium,2,2,22,2,23,-240,115
+2025,Ferrari,20,Hermanos Rodríguez,LEC,HAM,Soft,1,1,21,5,25,371,222
+2025,Haas F1 Team,20,Hermanos Rodríguez,BEA,OCO,Medium,2,2,22,2,23,-179,-127
+2025,Haas F1 Team,20,Hermanos Rodríguez,BEA,OCO,Soft,1,1,22,5,26,143,64
+2025,Alpine,20,Hermanos Rodríguez,GAS,COL,Soft,2,2,21,2,22,-138,550
+2025,McLaren,21,Interlagos,NOR,PIA,Medium,1,1,23,7,29,191,177
+2025,McLaren,21,Interlagos,NOR,PIA,Medium,3,3,19,11,29,-144,505
+2025,McLaren,21,Interlagos,NOR,PIA,Soft,2,2,10,5,14,290,740
+2025,Mercedes,21,Interlagos,RUS,ANT,Medium,3,3,20,7,26,345,274
+2025,Mercedes,21,Interlagos,RUS,ANT,Medium,1,2,15,11,25,335,-82
+2025,Red Bull Racing,21,Interlagos,VER,TSU,Medium,2,3,21,2,22,181,568
+2025,Red Bull Racing,21,Interlagos,VER,TSU,Medium,3,4,18,2,19,303,475
+2025,Williams,21,Interlagos,ALB,SAI,Medium,3,3,15,2,16,2037,1174
+2025,Williams,21,Interlagos,ALB,SAI,Medium,1,2,8,13,20,-6200,411
+2025,Racing Bulls,21,Interlagos,HAD,LAW,Medium,3,2,33,2,34,277,58
+2025,Racing Bulls,21,Interlagos,HAD,LAW,Soft,1,1,11,10,20,130,133
+2025,Aston Martin,21,Interlagos,ALO,STR,Hard,1,1,21,7,27,239,398
+2025,Aston Martin,21,Interlagos,ALO,STR,Medium,3,2,18,8,25,41,228
+2025,Haas F1 Team,21,Interlagos,BEA,OCO,Medium,2,2,23,2,24,84,406
+2025,Haas F1 Team,21,Interlagos,BEA,OCO,Medium,3,3,17,8,24,169,699
+2025,Alpine,21,Interlagos,GAS,COL,Medium,3,3,21,8,28,179,127
+2025,Alpine,21,Interlagos,GAS,COL,Medium,2,1,14,7,20,123,-337
+2025,Mercedes,22,Las Vegas Strip,RUS,ANT,Hard,3,2,31,2,32,-193,-749
+2025,Racing Bulls,22,Las Vegas Strip,HAD,LAW,Hard,2,2,24,2,25,-520,-436
+2025,Haas F1 Team,22,Las Vegas Strip,BEA,OCO,Hard,2,2,22,2,23,-437,-506
+2025,Haas F1 Team,22,Las Vegas Strip,BEA,OCO,Medium,1,1,15,2,16,-1946,-1136
+2025,Alpine,22,Las Vegas Strip,GAS,COL,Hard,2,1,23,2,24,-494,-1212
+2025,McLaren,23,Lusail,NOR,PIA,Medium,1,1,17,2,23,-637,-534
+2025,McLaren,23,Lusail,NOR,PIA,Medium,2,2,16,2,17,-136,-374
+2025,McLaren,23,Lusail,NOR,PIA,Hard,3,3,12,2,13,254,728
+2025,Mercedes,23,Lusail,RUS,ANT,Hard,3,3,24,2,25,-790,-324
+2025,Mercedes,23,Lusail,RUS,ANT,Medium,2,2,20,5,24,-563,-467
+2025,Red Bull Racing,23,Lusail,VER,TSU,Hard,3,3,24,2,25,-205,-812
+2025,Red Bull Racing,23,Lusail,VER,TSU,Medium,2,2,20,5,24,-518,-328
+2025,Ferrari,23,Lusail,LEC,HAM,Medium,2,2,20,5,24,-401,-434
+2025,Williams,23,Lusail,ALB,SAI,Medium,2,2,20,5,24,-323,-289
+2025,Alpine,23,Lusail,GAS,COL,Medium,3,3,23,2,24,-165,-16
+2025,McLaren,24,Yas Marina,NOR,PIA,Hard,2,1,22,2,23,-800,-45
+2025,Mercedes,24,Yas Marina,RUS,ANT,Hard,2,1,30,2,31,-259,135
+2025,Red Bull Racing,24,Yas Marina,VER,TSU,Hard,2,1,30,2,31,-38,-49
+2025,Ferrari,24,Yas Marina,LEC,HAM,Hard,2,2,21,2,22,-560,422
+2025,Ferrari,24,Yas Marina,LEC,HAM,Medium,3,3,18,5,22,852,531
+2025,Williams,24,Yas Marina,ALB,SAI,Hard,2,2,23,2,24,485,238
+2025,Racing Bulls,24,Yas Marina,HAD,LAW,Hard,2,2,35,2,36,-148,-83
+2025,Racing Bulls,24,Yas Marina,HAD,LAW,Medium,1,1,12,2,13,458,332
+2025,Aston Martin,24,Yas Marina,ALO,STR,Hard,2,1,40,3,42,-435,-172
+2025,Haas F1 Team,24,Yas Marina,BEA,OCO,Hard,2,2,38,2,39,-168,-242
+2025,Haas F1 Team,24,Yas Marina,BEA,OCO,Medium,1,1,12,2,13,470,375
+2025,Kick Sauber,24,Yas Marina,HUL,BOR,Hard,2,2,33,2,34,305,-230
+2025,Alpine,24,Yas Marina,GAS,COL,Hard,2,2,23,2,24,328,432
+2025,Alpine,24,Yas Marina,GAS,COL,Medium,3,3,13,5,17,558,732
+2025,Alpine,24,Yas Marina,GAS,COL,Medium,1,1,11,2,12,-170,-524

@@ -132,4 +132,16 @@ MEASURE 'Season'[D2 qualifying wins] =
 MEASURE 'Season'[Shared laps] =
     SUM('Season'[Paired])
 
+MEASURE 'Corners'[D1 mean minimum km/h] =
+    AVERAGE('Corners'[Speed1])
+
+MEASURE 'Corners'[D2 mean minimum km/h] =
+    AVERAGE('Corners'[Speed2])
+
+MEASURE 'Tyres'[D1 seconds per 10 laps] =
+    DIVIDE(AVERAGE('Tyres'[Rate1]),1000)
+
+MEASURE 'Tyres'[D2 seconds per 10 laps] =
+    DIVIDE(AVERAGE('Tyres'[Rate2]),1000)
+
 EVALUATE VALUES('Season')

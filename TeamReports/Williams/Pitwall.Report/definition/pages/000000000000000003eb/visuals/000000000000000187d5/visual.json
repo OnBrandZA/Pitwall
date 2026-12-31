@@ -110,7 +110,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Mean sector margins   /   Seconds   ·   Positive favours D1'"
+                  "Value": "'Mean sector margins   /   Seconds   Â·   Positive favours D1'"
                 }
               }
             },

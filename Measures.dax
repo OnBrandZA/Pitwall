@@ -1,4 +1,41 @@
 DEFINE
+MEASURE 'Standings'[Weighted score] =
+    VAR PositionNumber = SELECTEDVALUE('Standings'[Place])
+    VAR ReferenceValue = SELECTEDVALUE('Standings'[Baseline])
+    VAR ObservedValue = SELECTEDVALUE('Standings'[Measured])
+    VAR SampleWeight = SELECTEDVALUE('Standings'[Weight])
+    RETURN IF(NOT ISBLANK(PositionNumber) && COUNTROWS('Standings') = 1, ReferenceValue + (ObservedValue - ReferenceValue) * SampleWeight)
+
+MEASURE 'Management'[Relative management] =
+    VAR ModeName = SELECTEDVALUE('Management'[Sample], "Green")
+    VAR ByTrack = ADDCOLUMNS(VALUES('Management'[Round]), "PaceValue", CALCULATE(MEDIAN('Management'[RelativeMs10]), 'Management'[Sample] = ModeName))
+    VAR Comparable = FILTER(ByTrack, NOT ISBLANK([PaceValue]))
+    RETURN IF(ISFILTERED('Management'[Track]) || MAX('Management'[SeasonStarts]) >= 10, DIVIDE(MEDIANX(Comparable, [PaceValue]),1000))
+
+MEASURE 'Management'[Raw change] =
+    VAR ModeName = SELECTEDVALUE('Management'[Sample], "Green")
+    VAR ByTrack = ADDCOLUMNS(VALUES('Management'[Round]), "PaceValue", CALCULATE(MEDIAN('Management'[RawMs10]), 'Management'[Sample] = ModeName))
+    VAR Comparable = FILTER(ByTrack, NOT ISBLANK([PaceValue]))
+    RETURN IF(ISFILTERED('Management'[Track]) || MAX('Management'[SeasonStarts]) >= 10, DIVIDE(MEDIANX(Comparable, [PaceValue]),1000))
+
+MEASURE 'Management'[Fuel corrected] =
+    VAR ModeName = SELECTEDVALUE('Management'[Sample], "Green")
+    VAR ByTrack = ADDCOLUMNS(VALUES('Management'[Round]), "PaceValue", CALCULATE(MEDIAN('Management'[FuelAdjustedMs10]), 'Management'[Sample] = ModeName))
+    VAR Comparable = FILTER(ByTrack, NOT ISBLANK([PaceValue]))
+    RETURN IF(ISFILTERED('Management'[Track]) || MAX('Management'[SeasonStarts]) >= 10, DIVIDE(MEDIANX(Comparable, [PaceValue]),1000))
+
+MEASURE 'Grid'[Low vs field] =
+    IF(HASONEVALUE('Grid'[Round]) || MAX('Grid'[SeasonStarts]) >= 10, AVERAGE('Grid'[LowDelta]))
+
+MEASURE 'Grid'[Medium vs field] =
+    IF(HASONEVALUE('Grid'[Round]) || MAX('Grid'[SeasonStarts]) >= 10, AVERAGE('Grid'[MediumDelta]))
+
+MEASURE 'Grid'[High vs field] =
+    IF(HASONEVALUE('Grid'[Round]) || MAX('Grid'[SeasonStarts]) >= 10, AVERAGE('Grid'[HighDelta]))
+
+MEASURE 'Grid'[Pace per 10 laps] =
+    IF(HASONEVALUE('Grid'[Round]) || MAX('Grid'[SeasonStarts]) >= 10, DIVIDE(MEDIAN('Grid'[AllMs10]),1000))
+
 MEASURE 'Race'[Laps compared] =
     COUNTROWS('Race') + 0
 
@@ -131,5 +168,17 @@ MEASURE 'Season'[D2 qualifying wins] =
 
 MEASURE 'Season'[Shared laps] =
     SUM('Season'[Paired])
+
+MEASURE 'Corners'[D1 mean minimum km/h] =
+    AVERAGE('Corners'[Speed1])
+
+MEASURE 'Corners'[D2 mean minimum km/h] =
+    AVERAGE('Corners'[Speed2])
+
+MEASURE 'Tyres'[D1 seconds per 10 laps] =
+    DIVIDE(AVERAGE('Tyres'[Rate1]),1000)
+
+MEASURE 'Tyres'[D2 seconds per 10 laps] =
+    DIVIDE(AVERAGE('Tyres'[Rate2]),1000)
 
 EVALUATE VALUES('Season')

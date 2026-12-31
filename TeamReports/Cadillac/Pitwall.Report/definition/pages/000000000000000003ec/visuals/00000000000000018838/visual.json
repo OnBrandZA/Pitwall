@@ -245,7 +245,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Official results   ·   D1 is Driver1 and D2 is Driver2 for each weekend'"
+                  "Value": "'Official results   Â·   D1 is Driver1 and D2 is Driver2 for each weekend'"
                 }
               }
             },

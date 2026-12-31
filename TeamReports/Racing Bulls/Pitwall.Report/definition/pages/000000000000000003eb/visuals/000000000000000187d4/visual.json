@@ -82,7 +82,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Mean teammate margin   /   Seconds   ·   Positive favours D1'"
+                  "Value": "'Mean teammate margin   /   Seconds   Â·   Positive favours D1'"
                 }
               }
             },
