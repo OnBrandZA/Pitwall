@@ -2,7 +2,9 @@
 
 Compare Formula 1 teammates across 47 Grands Prix with interactive lap charts, sector maps and Power BI reports.
 
-[Download Pitwall.html](https://github.com/OnBrandZA/Pitwall/raw/refs/heads/main/Pitwall.html) and open the saved file in your browser. The standalone file includes its data, circuit diagrams, team badges and flag images. It works without a server or network connection.
+[**Open the interactive dashboard**](https://onbrandza.github.io/Pitwall/) — explore both seasons in your browser. No download or sign-in required.
+
+For offline use, [download Pitwall.html](https://github.com/OnBrandZA/Pitwall/raw/refs/heads/main/Pitwall.html) and open the saved file in your browser. The standalone file includes its data, circuit diagrams, team badges and flag images. It works without a server or network connection.
 
 ## Explore the season
 
